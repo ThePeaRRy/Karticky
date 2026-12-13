@@ -2,15 +2,16 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Železniční stavby II – kartičky</title>
-<meta name="claude:search" content="Mobilní aplikace na učení ke zkoušce z železničních staveb: kartičky otázka a odpověď s hodnocením Umím a Neumím a kvíz s výběrem ze čtyř možností a hra s padajícími kostkami, ve které mezi tahy vyskakují otázky. Také video s otázkami a odpověďmi do plovoucího okna. Okruhy železniční spodek, svršek, výhybky a vstupní otázky, s filtry a přehledem, co už umíš. Flashcards, drill, opakování.">
+<meta name="claude:search" content="Mobilní aplikace na učení ke zkoušce z železničních staveb: kartičky otázka a odpověď s hodnocením Umím a Neumím a kvíz s výběrem ze čtyř možností a hra s padajícími kostkami, ve které mezi tahy vyskakují otázky. Také šachy proti počítači, kde před každým tahem odpovíš na otázku, a video s otázkami do plovoucího okna. Okruhy železniční spodek, svršek, výhybky a vstupní otázky, s filtry a přehledem, co už umíš. Flashcards, drill, opakování.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#eceae4,#141617);--card:light-dark(#ffffff,#202426);--ink:light-dark(#16191b,#eef0f0);--mut:light-dark(#5b6266,#a3abaf);--line:light-dark(#d4d1c8,#33393c);--rail:light-dark(#2e3a43,#c9d3d9);--acc:#d6372b;--ok:light-dark(#1f7a4d,#4fc48a);--no:light-dark(#c0322a,#ff7a6e);--chip:light-dark(#dedbd3,#2a2f32)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+html,body,button,a,canvas,.reveal{touch-action:manipulation}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -18,8 +19,8 @@ button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-
 header{background:var(--rail);color:var(--bg);padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
 header h1{font:800 22px/1.1 Archivo,sans-serif;margin:0 0 2px;letter-spacing:-.01em}
 header p{margin:0 0 8px;font-size:13px;opacity:.8}
-nav{display:flex;gap:4px}
-nav a{flex:1;text-align:center;padding:10px 2px;font-size:14px !important;color:inherit;text-decoration:none;font:700 15px Archivo,sans-serif;border-bottom:4px solid transparent;opacity:.75}
+nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:1 0 auto;text-align:center;padding:10px 6px;font-size:14px !important;color:inherit;text-decoration:none;font:700 15px Archivo,sans-serif;border-bottom:4px solid transparent;opacity:.75}
 nav a[aria-current=page]{border-color:var(--acc);opacity:1}
 main{max-width:720px;margin:0 auto;padding:14px 16px calc(24px + env(safe-area-inset-bottom,0px))}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
@@ -72,6 +73,21 @@ dialog::backdrop{background:#0007}
 .gover{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:10px}
 .gover .card{min-height:0;width:100%;max-height:100%;overflow:auto}
 .gq .q{font-size:19px}.gq .opt{padding:9px 12px;min-height:44px;font-size:15px}
+.board{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));width:min(100%,62vh,560px);margin:0 auto;aspect-ratio:1;border-radius:8px;overflow:hidden;border:3px solid var(--rail);user-select:none;-webkit-user-select:none}
+.sq{border:0;padding:0;aspect-ratio:1;display:flex;align-items:center;justify-content:center;font-size:min(9.2vw,52px);line-height:1;position:relative;font-family:"DejaVu Sans","Segoe UI Symbol","Apple Symbols",serif}
+.sq.l{background:#eae3cf}.sq.d{background:#8a9a70}
+.sq.last{box-shadow:inset 0 0 0 100px rgba(230,190,60,.45)}
+.sq.sel{box-shadow:inset 0 0 0 100px rgba(214,55,43,.45)}
+.sq.chk{box-shadow:inset 0 0 0 100px rgba(214,55,43,.7)}
+.sq.mv::after{content:"";position:absolute;width:30%;height:30%;border-radius:50%;background:rgba(0,0,0,.28)}
+.sq.cap::after{content:"";position:absolute;inset:6%;border-radius:50%;border:4px solid rgba(0,0,0,.3)}
+.pw{color:#fff;text-shadow:0 0 1px #000,0 0 1px #000,1px 1px 0 #000,-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000}
+.pb{color:#111}
+.crd{position:absolute;font:600 10px Inter,sans-serif;color:rgba(0,0,0,.45);left:3px;bottom:2px}
+.cbar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:8px 0;font-size:15px}
+.cbar b{font:800 18px Archivo,sans-serif}
+.cmoves{font-size:13px;color:var(--mut);margin-top:6px;max-height:3.2em;overflow:auto}
+.cwrap{position:relative}
 video{display:block;width:100%;border-radius:12px;background:#000;aspect-ratio:16/9}
 .vsteps{padding-left:20px;font-size:15px}.vsteps li{margin:4px 0}
 .ghelp{font-size:13px;color:var(--mut);margin-top:8px;text-align:center}
@@ -85,7 +101,8 @@ video{display:block;width:100%;border-radius:12px;background:#000;aspect-ratio:1
   <nav>
     <a href="#karticky" id="n-karticky">Kartičky</a>
     <a href="#kviz" id="n-kviz">Kvíz</a>
-    <a href="#hra" id="n-hra">Hra</a>
+    <a href="#hra" id="n-hra">Kostky</a>
+    <a href="#sachy" id="n-sachy">Šachy</a>
     <a href="#video" id="n-video">Video</a>
     <a href="#prehled" id="n-prehled">Přehled</a>
   </nav>
@@ -300,6 +317,115 @@ function vHra(){
 }
 
 
+
+/* ---------- Šachy proti Stockfishi s otázkami ---------- */
+/*CHESSJS*/
+const LV = [['800','≈ 800',0,2,150],['1200','≈ 1200',2,5,300],['1500','≈ 1500',4,8,500],['1900','≈ 1900',8,12,800]];
+const PC = {k:'♚',q:'♛',r:'♜',b:'♝',n:'♞',p:'♟'};
+const CH = {g:null, sel:null, stage:'quiz', quiz:null, qa:null, tries:0, eng:null, ready:false, think:false, msg:''};
+if (!S.ch) S.ch = {pgn:'', col:'w', lv:'1500', pen:'znovu', w:0, l:0, d:0};
+function chEngine(){
+  if (CH.eng) return;
+  try {
+    CH.eng = new Worker('chess/stockfish.js');
+    CH.eng.onmessage = e => { const l = String(e.data);
+      if (l === 'uciok') { const v = LV.find(x=>x[0]===S.ch.lv)||LV[2]; CH.eng.postMessage('setoption name Skill Level value '+v[2]); CH.eng.postMessage('isready'); }
+      else if (l === 'readyok') { CH.ready = true; if (CH.stage === 'bot') chBot(); else if (view()==='sachy') vSachy(); }
+      else if (l.startsWith('bestmove')) chBotMove(l.split(' ')[1]); };
+    CH.eng.onerror = () => { CH.eng = null; CH.ready = false; CH.think = false; CH.msg = 'Engine se nepodařilo spustit, hraje náhradní jednoduchý bot.'; if (CH.stage === 'bot') chBot(); };
+    CH.eng.postMessage('uci');
+  } catch(e) { CH.eng = null; CH.msg = 'Engine se nepodařilo spustit, hraje náhradní jednoduchý bot.'; }
+}
+function chNew(){
+  CH.g = new Chess(); CH.sel = null; CH.qa = null; CH.quiz = null; CH.tries = 0; CH.msg = ''; S.ch.pgn = ''; save();
+  if (CH.eng && CH.ready) { const v = LV.find(x=>x[0]===S.ch.lv)||LV[2]; CH.eng.postMessage('ucinewgame'); CH.eng.postMessage('setoption name Skill Level value '+v[2]); }
+  chTurn();
+}
+function chLoad(){ CH.g = new Chess(); if (S.ch.pgn) { try { CH.g.load_pgn(S.ch.pgn); } catch(e) { CH.g = new Chess(); } } chTurn(); }
+function chTurn(){
+  if (CH.g.game_over()) { CH.stage = 'over'; chResult(); }
+  else if (CH.g.turn() === S.ch.col) { CH.stage = 'quiz'; CH.quiz = qpick(); CH.qa = null; if (!CH.quiz) CH.stage = 'move'; }
+  else { CH.stage = 'bot'; chBot(); }
+  if (view()==='sachy') vSachy();
+}
+function chResult(){
+  if (CH.done === S.ch.pgn) return; CH.done = S.ch.pgn;
+  const g = CH.g;
+  if (g.in_checkmate()) { if (g.turn() === S.ch.col) S.ch.l++; else S.ch.w++; } else S.ch.d++;
+  save();
+}
+function chBot(){
+  if (CH.think) return;
+  const v = LV.find(x=>x[0]===S.ch.lv)||LV[2];
+  if (CH.eng && CH.ready) { CH.think = true; CH.eng.postMessage('position fen '+CH.g.fen()); CH.eng.postMessage(`go depth ${v[3]} movetime ${v[4]}`); }
+  else if (!CH.eng) { CH.think = true; setTimeout(() => { const m = chFallback(); CH.think = false; chApply(m); }, 300); }
+}
+function chFallback(){
+  const val = {p:1,n:3,b:3,r:5,q:9,k:0}, g = CH.g;
+  const ev = () => { let s = 0; for (const r of g.board()) for (const p of r) if (p) s += (p.color===g.turn()?1:-1)*val[p.type]; return s; };
+  let best = null, bs = -1e9;
+  for (const m of g.moves({verbose:true})) { g.move(m); let w = -1e9; if (g.in_checkmate()) w = 1e6; else { let worst = 1e9; for (const r of g.moves({verbose:true})) { g.move(r); worst = Math.min(worst, -ev()); g.undo(); } w = g.moves().length ? worst : 0; } g.undo(); w += Math.random()*0.5; if (w > bs) { bs = w; best = m; } }
+  return best;
+}
+function chBotMove(uci){ CH.think = false; if (!uci || uci === '(none)') return; chApply({from:uci.slice(0,2), to:uci.slice(2,4), promotion:uci[4]||'q'}); }
+function chApply(m){ if (!m) return; const r = CH.g.move(m); if (!r) return; CH.last = [r.from, r.to]; S.ch.pgn = CH.g.pgn(); save(); chTurn(); }
+function chAnswer(i){
+  const q = CH.quiz; CH.qa = i; const ok = i === q.spravne; CH.tries++;
+  const r = S.quiz[q.id] || [0,0,false]; S.quiz[q.id] = [r[0]+(ok?1:0), r[1]+1, ok]; save();
+  vSachy();
+}
+function chAfterQuiz(){
+  const ok = CH.qa === CH.quiz.spravne;
+  if (!ok && S.ch.pen === 'znovu' && CH.tries < 3) { CH.quiz = qpick(); CH.qa = null; }
+  else { CH.stage = 'move'; CH.tries = 0; CH.quiz = null; CH.qa = null; }
+  vSachy();
+}
+function chTap(sq){
+  if (CH.stage !== 'move') return;
+  const g = CH.g, p = g.get(sq);
+  if (CH.sel) {
+    const m = g.moves({square:CH.sel, verbose:true}).find(x => x.to === sq);
+    if (m) { CH.sel = null; chApply({from:m.from, to:m.to, promotion:'q'}); return; }
+  }
+  CH.sel = p && p.color === S.ch.col ? sq : null; vSachy();
+}
+function vSachy(){
+  if (view() !== 'sachy') return;
+  chEngine();
+  if (!CH.g) chLoad();
+  const g = CH.g, col = S.ch.col, B = g.board();
+  const tgt = CH.sel ? g.moves({square:CH.sel, verbose:true}) : [];
+  let kchk = null;
+  if (g.in_check()) B.forEach((r,ri) => r.forEach((p,ci) => { if (p && p.type==='k' && p.color===g.turn()) kchk = 'abcdefgh'[ci] + (8-ri); }));
+  let cells = '';
+  for (let i=0;i<8;i++) for (let j=0;j<8;j++) {
+    const ri = col==='w'?i:7-i, ci = col==='w'?j:7-j, sq = 'abcdefgh'[ci] + (8-ri), p = B[ri][ci];
+    const t = tgt.find(m => m.to === sq);
+    const cls = ['sq', (ri+ci)%2 ? 'd':'l', CH.last && CH.last.includes(sq) ? 'last':'', CH.sel===sq?'sel':'', kchk===sq?'chk':'', t ? (p?'cap':'mv') : ''].join(' ');
+    const crd = (j===0 ? `<span class="crd" style="top:2px;bottom:auto">${8-ri}</span>` : '') + (i===7 ? `<span class="crd" style="left:auto;right:3px">${'abcdefgh'[ci]}</span>` : '');
+    cells += `<button class="${cls}" data-sq="${sq}" aria-label="${sq}">${p ? `<span class="${p.color==='w'?'pw':'pb'}">${PC[p.type]}︎</span>` : ''}${crd}</button>`;
+  }
+  let over = '';
+  if (CH.stage === 'quiz' && CH.quiz) {
+    const q = CH.quiz, ok = CH.qa === q.spravne;
+    over = `<div class="gover"><article class="card gq"><div class="tag"><span>Než potáhneš · ${esc(OKR.find(o=>o[0]===q.okruh)?.[1]||'')}</span><b>${S.ch.pen==='znovu'?'špatně = další otázka':'pak táhneš'}</b></div><p class="q">${esc(q.q)}</p><div class="opts">` +
+      q.moznosti.map((m,i) => `<button class="opt${CH.qa===null?'':(i===q.spravne?' ok':(i===CH.qa?' no':''))}" data-ci="${i}" ${CH.qa!==null?'disabled':''}>${esc(m)}</button>`).join('') + '</div>' +
+      (CH.qa!==null ? `<p class="expl"><b>${ok?'Správně, táhni.':'Špatně.'}</b> ${esc(q.vysvetleni||'')}</p><div class="row"><span></span><button class="big b-ok" id="c-go">${ok || S.ch.pen!=='znovu' || CH.tries>=3 ? 'Táhnout' : 'Další otázka'}</button></div>` : '') + '</article></div>';
+  } else if (CH.stage === 'over') {
+    const res = g.in_checkmate() ? (g.turn()===col ? 'Prohrál jsi, mat.' : 'Vyhrál jsi, mat!') : 'Remíza.';
+    over = `<div class="gover"><article class="card"><p class="q">${res}</p><p>Bilance: ${S.ch.w} výher · ${S.ch.d} remíz · ${S.ch.l} proher</p><div class="row"><span></span><button class="big b-ok" id="c-new">Nová partie</button></div></article></div>`;
+  }
+  const status = CH.stage==='bot' ? (CH.eng && !CH.ready ? 'Načítám engine…' : 'Bot přemýšlí…') : CH.stage==='move' ? (g.in_check() ? 'Šach! Tvůj tah' : 'Tvůj tah') : CH.stage==='quiz' ? 'Nejdřív otázka' : 'Konec partie';
+  const hist = g.history(); let mv = ''; for (let k=0;k<hist.length;k+=2) mv += `${k/2+1}. ${hist[k]} ${hist[k+1]||''}  `;
+  app.innerHTML = `<div class="cbar"><b>${status}</b><span>bot ${esc((LV.find(x=>x[0]===S.ch.lv)||LV[2])[1])} Elo</span></div>
+    <div class="cwrap"><div class="board" id="board">${cells}</div>${over}</div>
+    <div class="cmoves">${esc(mv) || 'Hraješ ' + (col==='w'?'bílými':'černými') + '. Před každým tahem odpovíš na otázku z kvízu.'}</div>
+    ${CH.msg ? `<p class="expl">${esc(CH.msg)}</p>` : ''}
+    <div class="chips" style="margin-top:10px">${LV.map(x => `<button class="chip" data-lv="${x[0]}" aria-pressed="${S.ch.lv===x[0]}">${x[1]}</button>`).join('')}</div>
+    <div class="chips"><button class="chip" id="c-col">Hrát ${col==='w'?'černými':'bílými'}</button><button class="chip" id="c-pen" aria-pressed="${S.ch.pen==='znovu'}">Špatně = další otázka</button><button class="chip" id="c-new">Nová partie</button></div>
+    <p class="meter">Síla bota v Elo je jen přibližná (Stockfish se sníženou úrovní). Bilance ${S.ch.w}–${S.ch.d}–${S.ch.l}.</p>`;
+}
+
 const VID = [['spodek','Spodek',15],['svrsek','Svršek',16],['vyhybky','Výhybky',7],['vstupni','Vstupní',4]];
 function vVideo(){
   const v = VID.find(x => x[0] === S.vid) || VID[0];
@@ -315,17 +441,24 @@ function vVideo(){
   <ol class="vsteps"><li>Spusť video a ťukni na <b>Plovoucí okno</b>, nebo video otevři na celou obrazovku a jdi na plochu.</li><li>Otevři hru, okno zůstane nahoře.</li></ol>`;
 }
 
-function view(){ const h = location.hash.slice(1); return ['karticky','kviz','hra','video','prehled'].includes(h) ? h : 'karticky'; }
+function view(){ const h = location.hash.slice(1); return ['karticky','kviz','hra','sachy','video','prehled'].includes(h) ? h : 'karticky'; }
 function render(){
   const v = view();
-  for (const n of ['karticky','kviz','hra','video','prehled']) { const a = document.getElementById('n-'+n); if (v===n) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); }
+  for (const n of ['karticky','kviz','hra','sachy','video','prehled']) { const a = document.getElementById('n-'+n); if (v===n) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); }
   if (v !== 'hra' && G.run) gPause(true);
-  if (v === 'karticky') vKarty(); else if (v === 'kviz') vKviz(); else if (v === 'hra') vHra(); else if (v === 'video') vVideo(); else vPrehled();
+  if (v === 'karticky') vKarty(); else if (v === 'kviz') vKviz(); else if (v === 'hra') vHra(); else if (v === 'sachy') vSachy(); else if (v === 'video') vVideo(); else vPrehled();
 }
 app.addEventListener('click', e => {
   const t = e.target.closest('button,#rev'); if (!t) return;
   if (t.dataset.okr) { S.okr = t.dataset.okr; save(); cur = null; qcur = null; return render(); }
   if (t.dataset.gi !== undefined) { if (G.qa === null) gAnswer(+t.dataset.gi); return; }
+  if (t.dataset.sq) return chTap(t.dataset.sq);
+  if (t.dataset.ci !== undefined) { if (CH.qa === null) chAnswer(+t.dataset.ci); return; }
+  if (t.dataset.lv) { S.ch.lv = t.dataset.lv; save(); if (CH.eng && CH.ready) CH.eng.postMessage('setoption name Skill Level value '+(LV.find(x=>x[0]===S.ch.lv)||LV[2])[2]); return vSachy(); }
+  if (t.id === 'c-go') return chAfterQuiz();
+  if (t.id === 'c-new') return chNew();
+  if (t.id === 'c-col') { S.ch.col = S.ch.col==='w'?'b':'w'; save(); return chNew(); }
+  if (t.id === 'c-pen') { S.ch.pen = S.ch.pen==='znovu'?'ne':'znovu'; save(); return vSachy(); }
   if (t.id && t.id.startsWith('v-') && t.id !== 'v-pip') { S.vid = t.id.slice(2); save(); return vVideo(); }
   if (t.id === 'v-pip') {
     const v = document.getElementById('vp'), m = document.getElementById('v-msg');

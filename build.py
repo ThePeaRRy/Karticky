@@ -15,6 +15,6 @@ for k in karty:
         imgs[n] = 'data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode()
 data = json.dumps({'karty': karty, 'kviz': kviz, 'img': imgs}, ensure_ascii=False).replace('</', '<\\/')
 tpl = pathlib.Path('/tmp/app/template.html').read_text(encoding='utf-8')
-out = tpl.replace('/*DATA*/null', data)
+out = tpl.replace('/*DATA*/null', data).replace('/*CHESSJS*/', pathlib.Path('/tmp/app/chess/chess.js').read_text(encoding='utf-8').replace('</','<\\/'))
 pathlib.Path('/tmp/app/build/index.html').write_text(out, encoding='utf-8')
 print(len(karty), len(kviz), len(imgs), len(out)//1024, 'KB')
