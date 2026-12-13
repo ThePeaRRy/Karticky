@@ -90,6 +90,12 @@ dialog::backdrop{background:#0007}
 .cwrap{position:relative}
 video{display:block;width:100%;border-radius:12px;background:#000;aspect-ratio:16/9}
 .vsteps{padding-left:20px;font-size:15px}.vsteps li{margin:4px 0}
+.full{margin-top:10px;border-top:2px solid var(--line)}.full summary{font:700 16px Archivo,sans-serif;padding:10px 0;min-height:44px}
+.ptase{border:2px solid var(--acc);border-radius:10px;padding:8px 10px;margin:4px 0 8px;font-size:15px}
+.ans table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}.ans td,.ans th{border:1px solid var(--line);padding:4px 6px;vertical-align:top}
+.ans img.nacrt{display:block;max-width:100%;margin:8px auto;border-radius:8px;background:#fff}.ans .popis{font-size:13px;color:var(--mut);text-align:center}
+.ans .pozn{font-size:14px;color:var(--mut)}
+.gover .card{max-height:100%;overflow:auto}
 .ghelp{font-size:13px;color:var(--mut);margin-top:8px;text-align:center}
 @media(prefers-reduced-motion:no-preference){.card{animation:in .18s ease-out}@keyframes in{from{transform:translateY(6px);opacity:.4}}}
 </style>
@@ -112,7 +118,9 @@ video{display:block;width:100%;border-radius:12px;background:#000;aspect-ratio:1
 <script>
 {
 const D = /*DATA*/null;
-const BIG = D.karty.filter(k => /osnova/i.test(k.q)).map(k => ({id:'V-'+k.id, okruh:k.okruh, typ:'velka', otazka:k.otazka, q:k.otazka.replace(/^[^–]*–\s*/, ''), a:k.a}));
+const fkey = id => { const m = id.match(/^(sp|sv|vy)(\d+)/); return m ? (m[1]==='vy' ? 'vy'+(+m[2]) : m[1]+String(+m[2]).padStart(2,'0')) : ''; };
+const withImg = h => h.replace(/data-img="([^"]+)"/g, (_, n) => 'src="' + (D.img[n]||'') + '"');
+const BIG = D.karty.filter(k => /osnova/i.test(k.q)).map(k => ({id:'V-'+k.id, okruh:k.okruh, typ:'velka', otazka:k.otazka, q:k.otazka.replace(/^[^–]*–\s*/, ''), a:k.a, full: D.full[fkey(k.id)] || ''}));
 const OBT = [['mix','Mix'],['tezke','Jen těžké a velké'],['velke','Jen velké otázky'],['lehke','Jen lehké']];
 const OKR = [['vse','Vše'],['spodek','Spodek'],['svrsek','Svršek'],['vyhybky','Výhybky'],['vstupni','Vstupní']];
 const KEY = 'zs2-karticky-v1';
@@ -151,7 +159,7 @@ function vKarty(){
   const st = b === undefined ? 'nová' : ['neumím','neumím','umím','umím jistě'][Math.min(b,3)];
   h += `<article class="card${cur.dulezite?' imp':''}"><div class="tag"><span>${esc(cur.otazka)}</span>${cur.dulezite?'<b>ptá se</b>':''}</div>
   <div class="reveal" id="rev" role="button" tabindex="0" aria-expanded="${shown}"><p class="q">${esc(cur.q)}</p>
-  ${shown ? `<div class="ans">${cur.a}${cur.img && D.img[cur.img] ? `<img alt="náčrt k otázce" src="${D.img[cur.img]}">` : ''}</div>` : '<span class="hint">Klepni pro odpověď</span>'}</div></article>
+  ${shown ? `<div class="ans">${cur.a}${cur.img && D.img[cur.img] ? `<img alt="náčrt k otázce" src="${D.img[cur.img]}">` : ''}</div>` + (/osnova/i.test(cur.q) && D.full[fkey(cur.id)] ? `<details class="full"><summary>Celé vypracování</summary><div class="ans">${withImg(D.full[fkey(cur.id)])}</div></details>` : '') : '<span class="hint">Klepni pro odpověď</span>'}</div></article>
   ${shown ? '<div class="row"><button class="big b-no" id="b-no">Neumím</button><button class="big b-ok" id="b-ok">Umím</button></div>' : '<div class="row"><button class="ghost" id="b-back"'+(hist.length?'':' disabled')+'>Zpět</button><button class="big b-ok" id="b-show">Ukázat odpověď</button></div>'}
   <div class="sub"><span class="meter">Stav: ${st}</span><button class="ghost" id="b-skip">Přeskočit</button></div>`;
   app.innerHTML = h;
@@ -187,8 +195,8 @@ function obtChips(){ return S.okr === 'vstupni' ? '' : '<div class="chips">' + O
 function qBlock(q, st, pre, label, nextBtn){
   if (q.typ === 'velka') {
     let h = `<div class="tag"><span>${label} · velká otázka</span><b>${esc(q.otazka.split('–')[0].trim())}</b></div><p class="q">${esc(q.q)}</p>`;
-    if (!st.show) return h + `<p class="expl">Odpověz si nahlas nebo v duchu celou odpověď, pak si ji zkontroluj podle osnovy.</p><div class="row"><span></span><button class="big b-ok" data-${pre}show="1">Ukázat osnovu</button></div>`;
-    h += `<div class="ans">${q.a}</div>`;
+    if (!st.show) return h + `<p class="expl">Odpověz si nahlas nebo v duchu celou odpověď, pak si ji zkontroluj podle osnovy a celého vypracování.</p><div class="row"><span></span><button class="big b-ok" data-${pre}show="1">Ukázat odpověď</button></div>`;
+    h += `<div class="ans"><b>Osnova:</b>${q.a}</div>` + (q.full ? `<details class="full" open><summary>Celé vypracování</summary><div class="ans">${withImg(q.full)}</div></details>` : '');
     if (st.qa === null) return h + `<div class="row"><button class="big b-no" data-${pre}="0" data-big="1">Neuměl jsem</button><button class="big b-ok" data-${pre}="1" data-big="1">Uměl jsem</button></div>`;
     return h + nextBtn(st.qa === 1);
   }
