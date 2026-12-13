@@ -119,6 +119,7 @@ try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch(e
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fx = s => esc(s).replace(/&lt;(\/?)(sub|sup|b|i)&gt;/g, '<$1$2>');
 const inOkr = x => S.okr === 'vse' || x.okruh === S.okr;
 let cur = null, shown = false, qcur = null, qans = null, hist = [], qhist = [];
 
@@ -174,9 +175,9 @@ function vKviz(){
   const good = p.filter(q => { const r = S.quiz[q.id]; return r && r[2]; }).length;
   let h = chips() + `<div class="meter"><span>Naposledy správně ${good} z ${p.length}</span><div class="bar"><i style="width:${p.length?good/p.length*100:0}%"></i></div></div>`;
   if (!qcur) return app.innerHTML = h + '<p class="empty">Pro tento okruh nejsou kvízové otázky.</p>';
-  h += `<article class="card"><div class="tag"><span>Kvíz · ${esc(OKR.find(o=>o[0]===qcur.okruh)?.[1]||'')}</span><b>${done.length}/${p.length} zkoušeno</b></div><p class="q">${esc(qcur.q)}</p><div class="opts">` +
-    qcur.moznosti.map((m,i) => `<button class="opt${qans===null?'':(i===qcur.spravne?' ok':(i===qans?' no':''))}" data-i="${i}" ${qans!==null?'disabled':''}>${esc(m)}</button>`).join('') + '</div>' +
-    (qans!==null ? `<p class="expl"><b>${qans===qcur.spravne?'Správně.':'Špatně.'}</b> ${esc(qcur.vysvetleni||'')}</p>` : '') + '</article>' +
+  h += `<article class="card"><div class="tag"><span>Kvíz · ${esc(OKR.find(o=>o[0]===qcur.okruh)?.[1]||'')}</span><b>${done.length}/${p.length} zkoušeno</b></div><p class="q">${fx(qcur.q)}</p><div class="opts">` +
+    qcur.moznosti.map((m,i) => `<button class="opt${qans===null?'':(i===qcur.spravne?' ok':(i===qans?' no':''))}" data-i="${i}" ${qans!==null?'disabled':''}>${fx(m)}</button>`).join('') + '</div>' +
+    (qans!==null ? `<p class="expl"><b>${qans===qcur.spravne?'Správně.':'Špatně.'}</b> ${fx(qcur.vysvetleni||'')}</p>` : '') + '</article>' +
     (qans!==null ? '<div class="row"><span></span><button class="big b-ok" id="q-next">Další otázka</button></div>' : '');
   app.innerHTML = h;
 }
@@ -294,9 +295,9 @@ function vHra(){
   let over = '';
   if (G.quiz) {
     const q = G.quiz;
-    over = `<div class="gover"><article class="card gq"><div class="tag"><span>Otázka · ${esc(OKR.find(o=>o[0]===q.okruh)?.[1]||'')}</span><b>správně = bonus</b></div><p class="q">${esc(q.q)}</p><div class="opts">` +
-      q.moznosti.map((m,i) => `<button class="opt${G.qa===null?'':(i===q.spravne?' ok':(i===G.qa?' no':''))}" data-gi="${i}" ${G.qa!==null?'disabled':''}>${esc(m)}</button>`).join('') + '</div>' +
-      (G.qa!==null ? `<p class="expl"><b>${esc(G.bonus)}</b> ${esc(q.vysvetleni||'')}</p><div class="row"><span></span><button class="big b-ok" id="g-go">Hrát dál</button></div>` : '') + '</article></div>';
+    over = `<div class="gover"><article class="card gq"><div class="tag"><span>Otázka · ${esc(OKR.find(o=>o[0]===q.okruh)?.[1]||'')}</span><b>správně = bonus</b></div><p class="q">${fx(q.q)}</p><div class="opts">` +
+      q.moznosti.map((m,i) => `<button class="opt${G.qa===null?'':(i===q.spravne?' ok':(i===G.qa?' no':''))}" data-gi="${i}" ${G.qa!==null?'disabled':''}>${fx(m)}</button>`).join('') + '</div>' +
+      (G.qa!==null ? `<p class="expl"><b>${fx(G.bonus)}</b> ${fx(q.vysvetleni||'')}</p><div class="row"><span></span><button class="big b-ok" id="g-go">Hrát dál</button></div>` : '') + '</article></div>';
   } else if (!G.board || G.over) {
     over = `<div class="gover"><article class="card"><p class="q">${G.over ? 'Konec hry' : 'Kostky s otázkami'}</p>
       ${G.over ? `<p>Skóre <b>${G.score}</b> · řady ${G.lines} · rekord ${S.best||0}</p>` : `<p>Skládej kostky a mezi tahy odpovídej na otázky z kvízu. Správná odpověď dá body a smaže spodní řadu.</p>
@@ -2399,9 +2400,9 @@ function vSachy(){
   let over = '';
   if (CH.stage === 'quiz' && CH.quiz) {
     const q = CH.quiz, ok = CH.qa === q.spravne;
-    over = `<div class="gover"><article class="card gq"><div class="tag"><span>Než potáhneš · ${esc(OKR.find(o=>o[0]===q.okruh)?.[1]||'')}</span><b>${S.ch.pen==='znovu'?'špatně = další otázka':'pak táhneš'}</b></div><p class="q">${esc(q.q)}</p><div class="opts">` +
-      q.moznosti.map((m,i) => `<button class="opt${CH.qa===null?'':(i===q.spravne?' ok':(i===CH.qa?' no':''))}" data-ci="${i}" ${CH.qa!==null?'disabled':''}>${esc(m)}</button>`).join('') + '</div>' +
-      (CH.qa!==null ? `<p class="expl"><b>${ok?'Správně, táhni.':'Špatně.'}</b> ${esc(q.vysvetleni||'')}</p><div class="row"><span></span><button class="big b-ok" id="c-go">${ok || S.ch.pen!=='znovu' || CH.tries>=3 ? 'Táhnout' : 'Další otázka'}</button></div>` : '') + '</article></div>';
+    over = `<div class="gover"><article class="card gq"><div class="tag"><span>Než potáhneš · ${esc(OKR.find(o=>o[0]===q.okruh)?.[1]||'')}</span><b>${S.ch.pen==='znovu'?'špatně = další otázka':'pak táhneš'}</b></div><p class="q">${fx(q.q)}</p><div class="opts">` +
+      q.moznosti.map((m,i) => `<button class="opt${CH.qa===null?'':(i===q.spravne?' ok':(i===CH.qa?' no':''))}" data-ci="${i}" ${CH.qa!==null?'disabled':''}>${fx(m)}</button>`).join('') + '</div>' +
+      (CH.qa!==null ? `<p class="expl"><b>${ok?'Správně, táhni.':'Špatně.'}</b> ${fx(q.vysvetleni||'')}</p><div class="row"><span></span><button class="big b-ok" id="c-go">${ok || S.ch.pen!=='znovu' || CH.tries>=3 ? 'Táhnout' : 'Další otázka'}</button></div>` : '') + '</article></div>';
   } else if (CH.stage === 'over') {
     const res = g.in_checkmate() ? (g.turn()===col ? 'Prohrál jsi, mat.' : 'Vyhrál jsi, mat!') : 'Remíza.';
     over = `<div class="gover"><article class="card"><p class="q">${res}</p><p>Bilance: ${S.ch.w} výher · ${S.ch.d} remíz · ${S.ch.l} proher</p><div class="row"><span></span><button class="big b-ok" id="c-new">Nová partie</button></div></article></div>`;
