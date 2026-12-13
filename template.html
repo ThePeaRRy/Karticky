@@ -112,6 +112,8 @@ video{display:block;width:100%;border-radius:12px;background:#000;aspect-ratio:1
 <script>
 {
 const D = /*DATA*/null;
+const BIG = D.karty.filter(k => /osnova/i.test(k.q)).map(k => ({id:'V-'+k.id, okruh:k.okruh, typ:'velka', otazka:k.otazka, q:k.otazka.replace(/^[^–]*–\s*/, ''), a:k.a}));
+const OBT = [['mix','Mix'],['tezke','Jen těžké a velké'],['velke','Jen velké otázky'],['lehke','Jen lehké']];
 const OKR = [['vse','Vše'],['spodek','Spodek'],['svrsek','Svršek'],['vyhybky','Výhybky'],['vstupni','Vstupní']];
 const KEY = 'zs2-karticky-v1';
 let S = {box:{}, quiz:{}, okr:'vse', jenNe:false, jenDul:false};
@@ -160,25 +162,50 @@ function grade(ok){
   save(); next();
 }
 function next(){ if (cur) { hist.push(cur.id); if (hist.length > 15) hist.shift(); } cur = pick(); shown = false; render(); window.scrollTo(0,0); }
-function qpool(){ return D.kviz.filter(inOkr); }
+function qpool(){
+  const o = S.obt || 'mix';
+  const fit = q => S.okr === 'vstupni' ? q.okruh === 'vstupni' : (q.okruh !== 'vstupni' && inOkr(q));
+  const easy = D.kviz.filter(q => fit(q) && q.obt !== 'tezka'), hard = D.kviz.filter(q => fit(q) && q.obt === 'tezka'), big = BIG.filter(fit);
+  if (S.okr === 'vstupni' || o === 'lehke') return easy;
+  if (o === 'velke') return big;
+  if (o === 'tezke') return hard.concat(big);
+  return easy.concat(hard, big);
+}
+function qweight(q){ const o = S.obt || 'mix'; if (o !== 'mix' || S.okr === 'vstupni') return 1; return q.typ === 'velka' ? 2.2 : q.obt === 'tezka' ? 1.6 : 0.6; }
 function qpick(){
   const p = qpool(); if (!p.length) return null;
-  const w = p.map(q => { const r = S.quiz[q.id]; let x = !r ? 2 : (r[0] < r[1] ? 3 : 0.6); if (qhist.includes(q.id)) x *= 0.05; return x; });
+  const pk = qpick0(p); if (pk) { qhist.push(pk.id); if (qhist.length > 12) qhist.shift(); } return pk;
+}
+function qpick0(p){
+  const w = p.map(q => { const r = S.quiz[q.id]; let x = !r ? 2 : (r[2] ? 0.6 : 3); if (qhist.includes(q.id)) x *= 0.05; return x * qweight(q); });
   let r = Math.random() * w.reduce((a,b)=>a+b,0);
   for (let i=0;i<p.length;i++){ r -= w[i]; if (r <= 0) return p[i]; }
   return p[0];
 }
+function obtChips(){ return S.okr === 'vstupni' ? '' : '<div class="chips">' + OBT.map(([k,l]) => `<button class="chip" data-obt="${k}" aria-pressed="${(S.obt||'mix')===k}">${l}</button>`).join('') + '</div>'; }
+/* one question block: q = item, st = {qa, show}, pre = data-attr prefix, label */
+function qBlock(q, st, pre, label, nextBtn){
+  if (q.typ === 'velka') {
+    let h = `<div class="tag"><span>${label} · velká otázka</span><b>${esc(q.otazka.split('–')[0].trim())}</b></div><p class="q">${esc(q.q)}</p>`;
+    if (!st.show) return h + `<p class="expl">Odpověz si nahlas nebo v duchu celou odpověď, pak si ji zkontroluj podle osnovy.</p><div class="row"><span></span><button class="big b-ok" data-${pre}show="1">Ukázat osnovu</button></div>`;
+    h += `<div class="ans">${q.a}</div>`;
+    if (st.qa === null) return h + `<div class="row"><button class="big b-no" data-${pre}="0" data-big="1">Neuměl jsem</button><button class="big b-ok" data-${pre}="1" data-big="1">Uměl jsem</button></div>`;
+    return h + nextBtn(st.qa === 1);
+  }
+  return `<div class="tag"><span>${label}${q.obt==='tezka'?' · těžká':''}</span><b>${esc(OKR.find(o=>o[0]===q.okruh)?.[1]||'')}</b></div><p class="q">${fx(q.q)}</p><div class="opts">` +
+    q.moznosti.map((m,i) => `<button class="opt${st.qa===null?'':(i===q.spravne?' ok':(i===st.qa?' no':''))}" data-${pre}="${i}" ${st.qa!==null?'disabled':''}>${fx(m)}</button>`).join('') + '</div>' +
+    (st.qa !== null ? `<p class="expl"><b>${st.qa===q.spravne?'Správně.':'Špatně.'}</b> ${fx(q.vysvetleni||'')}</p>` + nextBtn(st.qa===q.spravne) : '');
+}
+function qRecord(q, ok){ const r = S.quiz[q.id] || [0,0,false]; S.quiz[q.id] = [r[0]+(ok?1:0), r[1]+1, ok]; save(); }
+function qOk(q, a){ return q.typ === 'velka' ? a === 1 : a === q.spravne; }
+let qshow = false;
 function vKviz(){
-  if (!qcur || !inOkr(qcur)) { qcur = qpick(); qans = null; }
+  if (!qcur || !qpool().some(q => q.id === qcur.id)) { qcur = qpick(); qans = null; qshow = false; }
   const p = qpool();
-  const done = p.filter(q => S.quiz[q.id]);
-  const good = p.filter(q => { const r = S.quiz[q.id]; return r && r[2]; }).length;
-  let h = chips() + `<div class="meter"><span>Naposledy správně ${good} z ${p.length}</span><div class="bar"><i style="width:${p.length?good/p.length*100:0}%"></i></div></div>`;
-  if (!qcur) return app.innerHTML = h + '<p class="empty">Pro tento okruh nejsou kvízové otázky.</p>';
-  h += `<article class="card"><div class="tag"><span>Kvíz · ${esc(OKR.find(o=>o[0]===qcur.okruh)?.[1]||'')}</span><b>${done.length}/${p.length} zkoušeno</b></div><p class="q">${fx(qcur.q)}</p><div class="opts">` +
-    qcur.moznosti.map((m,i) => `<button class="opt${qans===null?'':(i===qcur.spravne?' ok':(i===qans?' no':''))}" data-i="${i}" ${qans!==null?'disabled':''}>${fx(m)}</button>`).join('') + '</div>' +
-    (qans!==null ? `<p class="expl"><b>${qans===qcur.spravne?'Správně.':'Špatně.'}</b> ${fx(qcur.vysvetleni||'')}</p>` : '') + '</article>' +
-    (qans!==null ? '<div class="row"><span></span><button class="big b-ok" id="q-next">Další otázka</button></div>' : '');
+  const good = p.filter(q => S.quiz[q.id]?.[2]).length;
+  let h = chips() + obtChips() + `<div class="meter"><span>Naposledy správně ${good} z ${p.length}</span><div class="bar"><i style="width:${p.length?good/p.length*100:0}%"></i></div></div>`;
+  if (!qcur) return app.innerHTML = h + '<p class="empty">Pro tento výběr nejsou otázky.</p>';
+  h += '<article class="card">' + qBlock(qcur, {qa:qans, show:qshow}, 'i', 'Kvíz', () => '<div class="row"><span></span><button class="big b-ok" id="q-next">Další otázka</button></div>') + '</article>';
   app.innerHTML = h;
 }
 function vPrehled(){
@@ -236,17 +263,16 @@ function gLock(){
 function gEnd(){ G.run = false; G.over = true; cancelAnimationFrame(G.raf); if (G.score > (S.best||0)) { S.best = G.score; save(); } vHra(); }
 function gAsk(){
   const q = qpick(); if (!q) return;
-  G.quiz = q; G.qa = null; G.sinceQ = 0; G.qTime = 0; G.run = false; cancelAnimationFrame(G.raf); vHra();
+  G.quiz = q; G.qa = null; G.show = false; G.sinceQ = 0; G.qTime = 0; G.run = false; cancelAnimationFrame(G.raf); vHra();
 }
 function gAnswer(i){
-  const q = G.quiz; G.qa = i; const ok = i === q.spravne;
-  const r = S.quiz[q.id] || [0,0,false]; S.quiz[q.id] = [r[0]+(ok?1:0), r[1]+1, ok]; save();
+  const q = G.quiz; G.qa = i; const ok = qOk(q, i); qRecord(q, ok);
   if (ok) {
     G.score += 250 * G.lvl;
     let k = -1; for (let r2=H-1;r2>=0;r2--) if (G.board[r2].some(v=>v)) { k = r2; break; }
     if (k >= 0) { G.board.splice(H-1,1); G.board.unshift(Array(W).fill(0)); }
     G.bonus = 'Správně: +' + (250*G.lvl) + ' bodů a spodní řada zmizela.';
-  } else G.bonus = 'Špatně. Správně je: ' + q.moznosti[q.spravne];
+  } else G.bonus = q.typ === 'velka' ? 'Nevadí, osnovu máš nahoře.' : 'Špatně. Správně je: ' + q.moznosti[q.spravne];
   vHra();
 }
 function gResume(){ G.quiz = null; G.qa = null; G.run = true; G.last = performance.now(); vHra(); gLoop(); }
@@ -294,14 +320,11 @@ function vHra(){
   const s = Math.max(14, Math.floor(Math.min(avail/W, hAvail/H)));
   let over = '';
   if (G.quiz) {
-    const q = G.quiz;
-    over = `<div class="gover"><article class="card gq"><div class="tag"><span>Otázka · ${esc(OKR.find(o=>o[0]===q.okruh)?.[1]||'')}</span><b>správně = bonus</b></div><p class="q">${fx(q.q)}</p><div class="opts">` +
-      q.moznosti.map((m,i) => `<button class="opt${G.qa===null?'':(i===q.spravne?' ok':(i===G.qa?' no':''))}" data-gi="${i}" ${G.qa!==null?'disabled':''}>${fx(m)}</button>`).join('') + '</div>' +
-      (G.qa!==null ? `<p class="expl"><b>${fx(G.bonus)}</b> ${fx(q.vysvetleni||'')}</p><div class="row"><span></span><button class="big b-ok" id="g-go">Hrát dál</button></div>` : '') + '</article></div>';
+    over = `<div class="gover"><article class="card gq">` + qBlock(G.quiz, {qa:G.qa, show:G.show}, 'gi', 'Otázka', ok => `<p class="expl"><b>${fx(G.bonus)}</b></p><div class="row"><span></span><button class="big b-ok" id="g-go">Hrát dál</button></div>`) + '</article></div>';
   } else if (!G.board || G.over) {
     over = `<div class="gover"><article class="card"><p class="q">${G.over ? 'Konec hry' : 'Kostky s otázkami'}</p>
       ${G.over ? `<p>Skóre <b>${G.score}</b> · řady ${G.lines} · rekord ${S.best||0}</p>` : `<p>Skládej kostky a mezi tahy odpovídej na otázky z kvízu. Správná odpověď dá body a smaže spodní řadu.</p>
-      <p><b>Otázka:</b></p><div class="chips"><button class="chip" id="g-m-kus" aria-pressed="${(S.gmode||'kus')==='kus'}">po každém dílku</button><button class="chip" id="g-m-rady" aria-pressed="${S.gmode==='rady'}">po ${QEVERY} řadách / ${QTIME/1000} s</button></div><p class="meter">Otázky se berou z okruhu vybraného v Kvízu. Rekord ${S.best||0}.</p>`}
+      <p><b>Otázka:</b></p><div class="chips"><button class="chip" id="g-m-kus" aria-pressed="${(S.gmode||'kus')==='kus'}">po každém dílku</button><button class="chip" id="g-m-rady" aria-pressed="${S.gmode==='rady'}">po ${QEVERY} řadách / ${QTIME/1000} s</button></div><p class="meter">Okruh a obtížnost otázek se berou z nastavení v Kvízu. Rekord ${S.best||0}.</p>`}
       <div class="row"><span></span><button class="big b-ok" id="g-start">${G.over ? 'Hrát znovu' : 'Začít hrát'}</button></div></article></div>`;
   } else if (G.paused) {
     over = `<div class="gover"><article class="card"><p class="q">Pauza</p><div class="row"><button class="ghost" id="g-new">Nová hra</button><button class="big b-ok" id="g-pause">Pokračovat</button></div></article></div>`;
@@ -345,7 +368,7 @@ function chNew(){
 function chLoad(){ CH.g = new Chess(); if (S.ch.pgn) { try { CH.g.load_pgn(S.ch.pgn); } catch(e) { CH.g = new Chess(); } } chTurn(); }
 function chTurn(){
   if (CH.g.game_over()) { CH.stage = 'over'; chResult(); }
-  else if (CH.g.turn() === S.ch.col) { CH.stage = 'quiz'; CH.quiz = qpick(); CH.qa = null; if (!CH.quiz) CH.stage = 'move'; }
+  else if (CH.g.turn() === S.ch.col) { CH.stage = 'quiz'; CH.quiz = qpick(); CH.qa = null; CH.show = false; if (!CH.quiz) CH.stage = 'move'; }
   else { CH.stage = 'bot'; chBot(); }
   if (view()==='sachy') vSachy();
 }
@@ -371,13 +394,12 @@ function chFallback(){
 function chBotMove(uci){ CH.think = false; if (!uci || uci === '(none)') return; chApply({from:uci.slice(0,2), to:uci.slice(2,4), promotion:uci[4]||'q'}); }
 function chApply(m){ if (!m) return; const r = CH.g.move(m); if (!r) return; CH.last = [r.from, r.to]; S.ch.pgn = CH.g.pgn(); save(); chTurn(); }
 function chAnswer(i){
-  const q = CH.quiz; CH.qa = i; const ok = i === q.spravne; CH.tries++;
-  const r = S.quiz[q.id] || [0,0,false]; S.quiz[q.id] = [r[0]+(ok?1:0), r[1]+1, ok]; save();
+  const q = CH.quiz; CH.qa = i; const ok = qOk(q, i); CH.tries++; qRecord(q, ok);
   vSachy();
 }
 function chAfterQuiz(){
-  const ok = CH.qa === CH.quiz.spravne;
-  if (!ok && S.ch.pen === 'znovu' && CH.tries < 3) { CH.quiz = qpick(); CH.qa = null; }
+  const ok = qOk(CH.quiz, CH.qa);
+  if (!ok && S.ch.pen === 'znovu' && CH.tries < 3) { CH.quiz = qpick(); CH.qa = null; CH.show = false; }
   else { CH.stage = 'move'; CH.tries = 0; CH.quiz = null; CH.qa = null; }
   vSachy();
 }
@@ -408,10 +430,8 @@ function vSachy(){
   }
   let over = '';
   if (CH.stage === 'quiz' && CH.quiz) {
-    const q = CH.quiz, ok = CH.qa === q.spravne;
-    over = `<div class="gover"><article class="card gq"><div class="tag"><span>Než potáhneš · ${esc(OKR.find(o=>o[0]===q.okruh)?.[1]||'')}</span><b>${S.ch.pen==='znovu'?'špatně = další otázka':'pak táhneš'}</b></div><p class="q">${fx(q.q)}</p><div class="opts">` +
-      q.moznosti.map((m,i) => `<button class="opt${CH.qa===null?'':(i===q.spravne?' ok':(i===CH.qa?' no':''))}" data-ci="${i}" ${CH.qa!==null?'disabled':''}>${fx(m)}</button>`).join('') + '</div>' +
-      (CH.qa!==null ? `<p class="expl"><b>${ok?'Správně, táhni.':'Špatně.'}</b> ${fx(q.vysvetleni||'')}</p><div class="row"><span></span><button class="big b-ok" id="c-go">${ok || S.ch.pen!=='znovu' || CH.tries>=3 ? 'Táhnout' : 'Další otázka'}</button></div>` : '') + '</article></div>';
+    const q = CH.quiz;
+    over = `<div class="gover"><article class="card gq">` + qBlock(q, {qa:CH.qa, show:CH.show}, 'ci', 'Než potáhneš', ok => `<div class="row"><span></span><button class="big b-ok" id="c-go">${ok || S.ch.pen!=='znovu' || CH.tries>=3 ? 'Táhnout' : 'Další otázka'}</button></div>`) + '</article></div>';
   } else if (CH.stage === 'over') {
     const res = g.in_checkmate() ? (g.turn()===col ? 'Prohrál jsi, mat.' : 'Vyhrál jsi, mat!') : 'Remíza.';
     over = `<div class="gover"><article class="card"><p class="q">${res}</p><p>Bilance: ${S.ch.w} výher · ${S.ch.d} remíz · ${S.ch.l} proher</p><div class="row"><span></span><button class="big b-ok" id="c-new">Nová partie</button></div></article></div>`;
@@ -478,10 +498,11 @@ app.addEventListener('click', e => {
     if (id === 'g-rot') gRot(); else if (id === 'g-l') gMove(-1); else if (id === 'g-r') gMove(1); else if (id === 'g-d') { gDown(); G.score++; } else if (id === 'g-drop') gDrop();
     return gDraw();
   }
-  if (t.dataset.i !== undefined && qans === null) {
-    qans = +t.dataset.i; const ok = qans === qcur.spravne;
-    const r = S.quiz[qcur.id] || [0,0,false]; S.quiz[qcur.id] = [r[0]+(ok?1:0), r[1]+1, ok]; save(); return render();
-  }
+  if (t.dataset.obt) { S.obt = t.dataset.obt; save(); qcur = null; return render(); }
+  if (t.dataset.ishow) { qshow = true; return render(); }
+  if (t.dataset.i !== undefined && qans === null) { qans = +t.dataset.i; qRecord(qcur, qOk(qcur, qans)); return render(); }
+  if (t.dataset.gishow) { G.show = true; return vHra(); }
+  if (t.dataset.cishow) { CH.show = true; return vSachy(); }
   switch (t.id) {
     case 'rev': case 'b-show': if (!shown) { shown = true; render(); } break;
     case 'b-ok': grade(true); break;
@@ -490,7 +511,7 @@ app.addEventListener('click', e => {
     case 'b-back': { const id = hist.pop(); const k = D.karty.find(x => x.id === id); if (k) { cur = k; shown = false; render(); } break; }
     case 'f-ne': S.jenNe = !S.jenNe; save(); cur = null; render(); break;
     case 'f-dul': S.jenDul = !S.jenDul; save(); cur = null; render(); break;
-    case 'q-next': qhist.push(qcur.id); if (qhist.length > 8) qhist.shift(); qcur = qpick(); qans = null; render(); window.scrollTo(0,0); break;
+    case 'q-next': qcur = qpick(); qans = null; qshow = false; render(); window.scrollTo(0,0); break;
     case 'reset': document.getElementById('dlg').showModal(); break;
   }
 });

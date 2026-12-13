@@ -1,0 +1,932 @@
+[
+ {
+  "id": "sp-t01",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 1 – Konstrukce železničního spodku, základní části",
+  "q": "Co všechno patří do odpovědi na otázku „Jaké jsou části železničního spodku?“",
+  "moznosti": [
+   "těleso ž. spodku, stavby ž. spodku, dopravní plochy a komunikace, drobné stavby a zařízení ž. spodku",
+   "těleso ž. spodku, stavby ž. spodku, dopravní plochy a komunikace, odvodňovací a záchytná zařízení ž. spodku",
+   "těleso ž. spodku, stavby ž. spodku, kolejové lože a pražcové podloží, drobné stavby a zařízení ž. spodku",
+   "zemní těleso, konstrukční a odvodňovací vrstvy, stavby ž. spodku, nástupiště a nákladiště s rampami"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Části ž. spodku: těleso, stavby, dopravní plochy a komunikace, drobné stavby a zařízení. Kolejové lože patří do pražcového podloží nad PTŽS; zemní těleso + konstrukční + odvodňovací vrstvy jsou jen části tělesa."
+ },
+ {
+  "id": "sp-t02",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 1 – Konstrukce železničního spodku, základní části",
+  "q": "Přiřaď: A těleso ž. spodku, B stavby ž. spodku, C dopravní plochy a komunikace, D drobné stavby — 1 propustky, mosty, tunely, galerie, zdi; 2 zemní těleso, konstrukční a odvodňovací vrstvy; 3 nástupiště, nákladiště, rampy; 4 prohlídkové a čisticí jámy.",
+  "moznosti": [
+   "A–2, B–1, C–4, D–3",
+   "A–2, B–1, C–3, D–4",
+   "A–1, B–2, C–3, D–4",
+   "A–2, B–3, C–1, D–4"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Těleso = zemní těleso + konstrukční + odvodňovací vrstvy; stavby = propustky, mosty, tunely, galerie, zdi; dopravní plochy = nástupiště, nákladiště, rampy, příjezdy; drobné stavby = prohlídkové a čisticí jámy."
+ },
+ {
+  "id": "sp-t03",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 1 – Konstrukce železničního spodku, základní části",
+  "q": "Které tvrzení o železničním spodku je NESPRÁVNÉ?",
+  "moznosti": [
+   "Kolejový rošt tvoří kolejnice, upevňovadla a pražce.",
+   "Ž. spodek je konstrukce vybudovaná z velké části stavební úpravou terénu pod plání tělesa ž. spodku.",
+   "Stavby ž. spodku zčásti nebo zcela nahrazují těleso ž. spodku, zvyšují jeho stabilitu nebo jej chrání.",
+   "Zarážedla, oplocení a zábradlí patří mezi dopravní plochy a komunikace."
+  ],
+  "spravne": 3,
+  "vysvetleni": "Zarážedla, oplocení a zábradlí jsou <b>zařízení</b> ž. spodku. Dopravní plochy a komunikace = nástupiště, nákladiště, rampy, příjezdy na nákladiště."
+ },
+ {
+  "id": "sp-t04",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 1 – Konstrukce železničního spodku, základní části",
+  "q": "Čím se liší stavby ž. spodku od tělesa ž. spodku?",
+  "moznosti": [
+   "Těleso = zemní těleso + konstrukční a odvodňovací vrstvy; stavby = konstrukce, které těleso nahrazují, zvyšují stabilitu nebo chrání.",
+   "Těleso tvoří zemní těleso, propustky a odvodňovací vrstvy; stavby jsou jen mosty a tunely, které těleso přemosťují, a to nad 20 m délky.",
+   "Těleso tvoří kolejové lože a konstrukční vrstvy; stavby jsou plochy a komunikace pro nastupování, vystupování, manipulaci a skladování.",
+   "Těleso je pouze zemní těleso po zemní pláň; stavby zahrnují konstrukční vrstvy, propustky, zdi a odvodňovací vrstvy."
+  ],
+  "spravne": 0,
+  "vysvetleni": "Těleso ž. spodku = zemní těleso, konstrukční vrstvy, odvodňovací vrstvy. Stavby ž. spodku (propustky, mosty, tunely, galerie, zdi) těleso zčásti/zcela nahrazují, zvyšují stabilitu, chrání."
+ },
+ {
+  "id": "sp-t05",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 2 – Těleso železničního spodku, terminologie, šířkové uspořádání pláně tělesa železničního spodku",
+  "q": "Která kombinace hodnot platí pro PTŽS jednokolejné trati v přímé?",
+  "moznosti": [
+   "vodorovná min 6,0 m; skloněná (4 %) min 6,4 m; stezka min 0,55 m; svahy 1:1,5",
+   "vodorovná min 5,5 m; skloněná (5 %) min 6,2 m; stezka min 0,40 m; svahy 1:1,75",
+   "vodorovná min 6,0 m; skloněná (5 %) min 6,2 m; stezka min 0,40 m; svahy 1:1,25",
+   "vodorovná min 6,2 m; skloněná (5 %) min 6,0 m; stezka min 0,40 m; svahy 1:1,25"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Vodorovná PTŽS min 6,0 m (2×3,0), skloněná 5 % min 6,2 m (2×3,10); stezka min 0,40 m; svahy 1:1,25."
+ },
+ {
+  "id": "sp-t06",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 2 – Těleso železničního spodku, terminologie, šířkové uspořádání pláně tělesa železničního spodku",
+  "q": "Kdy je pláň tělesa ž. spodku (PTŽS) totožná se zemní plání?",
+  "moznosti": [
+   "Když je PTŽS v příčném sklonu 5 % z nepropustných materiálů.",
+   "Když je na zemní pláni vyrovnávací vrstva ve skalním zářezu.",
+   "Když je kolejové lože zapuštěné a stezka je v úrovni úložné plochy pražců.",
+   "Když těleso ž. spodku nemá konstrukční vrstvu (např. podkladní)."
+  ],
+  "spravne": 3,
+  "vysvetleni": "Nemá-li TŽS konstrukční vrstvu (např. podkladní), pak PTŽS = zemní pláň (např. typ podloží 1)."
+ },
+ {
+  "id": "sp-t07",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 2 – Těleso železničního spodku, terminologie, šířkové uspořádání pláně tělesa železničního spodku",
+  "q": "Které tvrzení o šířkovém uspořádání PTŽS je NESPRÁVNÉ?",
+  "moznosti": [
+   "U bezstykové koleje v oblouku se rozšíření určuje přímo (x<sub>a</sub>, x<sub>b</sub>, x<sub>c</sub>).",
+   "Při zapuštěném kolejovém loži je stezka v úrovni úložné plochy pražců.",
+   "Šířka PTŽS je součet vzdáleností os kolejí a vzdáleností okrajů PTŽS od os krajních kolejí.",
+   "U stykované koleje v oblouku se PTŽS rozšiřuje na vnitřní stranu oblouku podle převýšení."
+  ],
+  "spravne": 3,
+  "vysvetleni": "Stykovaná kolej v oblouku: rozšíření na <b>vnější</b> stranu podle D (30–80 mm → +0,1 m; 80–160 mm → +0,2 m)."
+ },
+ {
+  "id": "sp-t08",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 2 – Těleso železničního spodku, terminologie, šířkové uspořádání pláně tělesa železničního spodku",
+  "q": "Co všechno patří do odpovědi na otázku „Jaké jsou tvary zemního tělesa?“ (důležité pro odvod vody)",
+  "moznosti": [
+   "násep, zářez, zářez a násep, galerie",
+   "násep, zářez, odřez, zářez a násep",
+   "násep, zářez, přísypávka, odřez",
+   "násep, zářez, odřez, lavička"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Podle přednášek 4 druhy: násep, zářez, odřez, zářez a násep. Tvar zemního tělesa pomáhá určit odvod vody."
+ },
+ {
+  "id": "sp-t09",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 2 – Těleso železničního spodku, terminologie, šířkové uspořádání pláně tělesa železničního spodku",
+  "q": "Přiřaď: A lavička, B přísypávka, C vyrovnávací vrstva ZP, D izolace ZP — 1 ochrana před srážkovou vodou; 2 rozšíření zemního tělesa přisypáním vhodného materiálu; 3 vodorovná nebo skloněná plocha ve svahu; 4 tenká vrstva k vyrovnání nerovností ZP ve skalním zářezu.",
+  "moznosti": [
+   "A–3, B–2, C–4, D–1",
+   "A–4, B–2, C–3, D–1",
+   "A–2, B–3, C–4, D–1",
+   "A–3, B–2, C–1, D–4"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Lavička = plocha ve svahu; přísypávka = rozšíření přisypáním; vyrovnávací vrstva = vyrovnání nerovností ZP; izolace ZP = ochrana před srážkovou vodou."
+ },
+ {
+  "id": "sp-t10",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 3 – Konstrukční vrstvy, typy pražcového podloží",
+  "q": "Co všechno patří do odpovědi na otázku „Jaké jsou funkce ochranné vrstvy zemní pláně?“",
+  "moznosti": [
+   "ochrana ZP před mrazem (tepelná izolace), drenážní (odvod podzemní vody), vyztužovací (přenos tahových napětí do ZP)",
+   "ochrana ZP před mrazem, drenážní (odvod povrchové vody), separační (brání promíchání materiálu KL a zeminy ZP)",
+   "ochrana ZP před mrazem, separační (brání promíchání KL a zeminy ZP), vyrovnání nerovností ZP ve skalním zářezu",
+   "drenážní (odvod povrchové vody), separační (brání promíchání materiálů), hydroizolační (nepropustná fólie na ZP)"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Ochranná vrstva ZP – nenamrzavý, nesoudržný, propustný materiál; funkce: ochrana proti mrazu, drenážní, separační."
+ },
+ {
+  "id": "sp-t11",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 3 – Konstrukční vrstvy, typy pražcového podloží",
+  "q": "Přiřaď typy pražcového podloží: A typ 1, B typ 3, C typ 5, D typ 6 — 1 konstrukční vrstva na zlepšené/stabilizované zemině; 2 svršek přímo na PTŽS totožné se ZP; 3 asfaltová vrstva na snadno zvětrávající hornině; 4 konstrukční vrstva na geosyntetickém prvku na ZP.",
+  "moznosti": [
+   "A–2, B–4, C–3, D–1",
+   "A–4, B–2, C–3, D–1",
+   "A–2, B–1, C–3, D–4",
+   "A–2, B–4, C–1, D–3"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Typ 1 – svršek přímo na PTŽS = ZP; typ 3 – konstr. vrstva na geotextilii/geomřížce/geomembráně; typ 5 – asfaltový beton / obalované kamenivo ve skal. zářezech; typ 6 – zlepšená nebo stabilizovaná zemina."
+ },
+ {
+  "id": "sp-t12",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 3 – Konstrukční vrstvy, typy pražcového podloží",
+  "q": "„Co je lepší – zlepšení zeminy, nebo drcené kamenivo?“ Jaká je očekávaná odpověď?",
+  "moznosti": [
+   "Vždy zlepšení zeminy, protože je levnější, rychlejší a nevyžaduje ověření statickou zatěžovací zkouškou.",
+   "Záleží na podmínkách (cena, dostupnost, voda…) – každé řešení má výhodu; je třeba říct, kdy je co lepší.",
+   "Vždy drcené kamenivo, protože ze zlepšených zemin se konstrukční vrstvy nenavrhují a zlepšení nelze ověřit.",
+   "Drcené kamenivo jen při rekonstrukci, zlepšení zeminy jen u novostaveb – rozhoduje druh stavby."
+  ],
+  "spravne": 1,
+  "vysvetleni": "Podle přednášek: záleží na podmínkách (cena, dostupnost, voda…), každé má svou výhodu; zdůvodnit, kdy je co lepší."
+ },
+ {
+  "id": "sp-t13",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 3 – Konstrukční vrstvy, typy pražcového podloží",
+  "q": "Která kombinace hodnot ke konstrukčním vrstvám je správná?",
+  "moznosti": [
+   "stezka 550 mm (stávající tratě, malé opravy) / 400 mm (nové tratě, rekonstrukce); šířka konstr. vrstev min 2,5 m od osy; dovezená stabilizace min 2 m od osy",
+   "stezka 400 mm (nové tratě, rekonstrukce) / 550 mm (stávající, malé opravy); šířka konstr. vrstev min 2 m od osy; dovezená stabilizace min 2,5 m od osy",
+   "stezka 550 mm (nové tratě, rekonstrukce) / 400 mm (stávající, malé opravy); šířka konstr. vrstev min 3 m od osy; dovezená stabilizace min 3,5 m od osy",
+   "stezka 550 mm (nové tratě, rekonstrukce) / 400 mm (stávající, malé opravy); šířka konstr. vrstev min 2 m od osy; dovezená stabilizace min 2,5 m od osy"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Stezka 550 mm nové tratě a rekonstrukce, 400 mm stávající a malé opravy; konstr. vrstvy min 2 m od osy, sklony 1:1,5–1:1,75; stabilizace z dovozu min 2,5 m od osy (na místě v celé šířce ZP)."
+ },
+ {
+  "id": "sp-t14",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 3 – Konstrukční vrstvy, typy pražcového podloží",
+  "q": "Které tvrzení o typech pražcového podloží je NESPRÁVNÉ?",
+  "moznosti": [
+   "U typu 4 leží deska na vyrovnávací vrstvě písku tl. 100 mm a geosyntetiku na ZP.",
+   "U typu 5 se asfaltová vrstva pokládá finišerem v jedno- nebo oboustranném sklonu 3 % na vyrovnávací vrstvu 50–150 mm.",
+   "Typ 4 (betonová deska) se posuzuje z hlediska deformační odolnosti i ochrany ZP proti mrazu.",
+   "PTŽS je vodorovná, je-li podkladní vrstva z propustných materiálů; skloněná u méně propustných minerálních směsí."
+  ],
+  "spravne": 2,
+  "vysvetleni": "Typ 4 se z hlediska def. odolnosti ani ochrany ZP vůči mrazu <b>neposuzuje</b>; při rekonstrukci se nenavrhuje (degradace kameniva KL na desce)."
+ },
+ {
+  "id": "sp-t15",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 5 – Geosyntetické prvky v konstrukci železničního spodku",
+  "q": "Přiřaď funkce geosyntetik: A separační, B filtrační, C ochranná, D zabezpečovací — 1 zamezuje vyplavování jemných částic na styku s hrubším materiálem; 2 zamezuje promíchání dvou materiálů; 3 proti erozi; 4 chrání jiné geosyntetikum.",
+  "moznosti": [
+   "A–1, B–2, C–4, D–3",
+   "A–2, B–4, C–1, D–3",
+   "A–2, B–1, C–3, D–4",
+   "A–2, B–1, C–4, D–3"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Separační – nepromíchání; filtrační – zamezí vyplavování jemných částic; ochranná – chrání jiné geosyntetikum; zabezpečovací – proti erozi."
+ },
+ {
+  "id": "sp-t16",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 5 – Geosyntetické prvky v konstrukci železničního spodku",
+  "q": "Co všechno patří do odpovědi na otázku „Co ovlivňuje působení geomřížky?“",
+  "moznosti": [
+   "fyz.-mech. vlastnosti geomřížky; spolupůsobící kamenivo (poměr otvoru k průměru částic); kvalita výrobku a prostředí; technologie (zhutnění, způsob aplikace)",
+   "fyz.-mech. vlastnosti geomřížky (tuhost, tahová a creepová pevnost); kvalita výrobku a prostředí; technologie (míra zhutnění); plošná hmotnost 300–400 g·m⁻²",
+   "fyz.-mech. vlastnosti geomřížky; spolupůsobící kamenivo (poměr otvoru k průměru částic); kvalita výrobku a prostředí; index plasticity a vlhkost zeminy ZP",
+   "spolupůsobící kamenivo (zrnitost, tvar zrn); technologie pokládky; filtrační kritérium geotextilie; odolnost proti protlačení razníkem (CBR)"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Geomřížku ovlivňují: její fyz.-mech. vlastnosti (tuhost, tahová a creepová pevnost, tvar otvoru), spolupůsobící kamenivo (interakce, zrnitost, tvar), kvalita a prostředí, technologie (míra zhutnění, podmínky aplikace)."
+ },
+ {
+  "id": "sp-t17",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 5 – Geosyntetické prvky v konstrukci železničního spodku",
+  "q": "Které tvrzení o geosyntetikách je NESPRÁVNÉ?",
+  "moznosti": [
+   "Při spojování svařením se volí přesah 0,15–0,2 m; geotextilii je třeba co nejdříve překrýt konstrukční vrstvou.",
+   "Separační geotextilie musí vždy splňovat filtrační kritérium.",
+   "Geomembrány se strukturálním povrchem mají větší tření; funkce geomembrán jsou hydroizolační, separační, výztužná.",
+   "Netkaná geotextilie je rouno zpevněné prošitím, vpichováním nebo termickou úpravou."
+  ],
+  "spravne": 1,
+  "vysvetleni": "Materiál separační geotextilie (300–400 g·m⁻²) <b>nemusí</b> splňovat filtrační kritérium; přispívá k odvodnění ZP."
+ },
+ {
+  "id": "sp-t18",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 5 – Geosyntetické prvky v konstrukci železničního spodku",
+  "q": "Který výčet obsahuje jen technické parametry geotextilií uvedené v podkladech?",
+  "moznosti": [
+   "tloušťka, plošná hmotnost, index plasticity, pevnost v tahu (podélně i příčně), odolnost proti protlačení (CBR), velikost pórů",
+   "šířka, plošná hmotnost, pevnost v tlaku (podélně i příčně), odolnost proti protlačení razníkem (CBR), poměry TBR a BCR",
+   "tloušťka, šířka, plošná hmotnost, pevnost v tahu (podélně i příčně), modul přetvárnosti ze statické zatěžovací zkoušky, velikost pórů",
+   "tloušťka, šířka, plošná hmotnost, pevnost v tahu (podélně i příčně), odolnost proti protlačení razníkem (CBR), velikost pórů"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Tech. parametry: tloušťka [mm], šířka [m], hmotnost [g·m⁻²], pevnost v tahu (podélně/příčně), odolnost proti protlačení válcovým razníkem (CBR), velikost pórů [mm]. TBR a BCR kvantifikují účinek výztužných geosyntetik."
+ },
+ {
+  "id": "sp-t19",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 5 – Geosyntetické prvky v konstrukci železničního spodku",
+  "q": "Přiřaď druh geosyntetika k uvedenému použití/funkci: A geotextilie, B geomřížka, C geobuňka, D geomembrána — 1 nepropustná hydroizolační fólie; 2 letištní plochy (nákladné, malé využití); 3 výztužný prvek; 4 ochrana před erozí, filtrační funkce.",
+  "moznosti": [
+   "A–1, B–3, C–2, D–4",
+   "A–4, B–3, C–2, D–1",
+   "A–4, B–3, C–1, D–2",
+   "A–3, B–4, C–2, D–1"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Geotextilie – eroze, filtrace; geomřížka – výztuž; geobuňky – letištní plochy, nákladné; geomembrána – nepropustná hydroizolační fólie."
+ },
+ {
+  "id": "sp-t20",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 6 – Stabilizace a zlepšování zemin",
+  "q": "Jaký je rozdíl mezi stabilizací a zlepšením zeminy?",
+  "moznosti": [
+   "Stabilizace (pojivo / chem. stabilizátor) dává pevnost v tlaku a odolnost; zlepšení (promísení s jinou zeminou či pojivem) usnadní zpracování málo vhodných zemin.",
+   "Stabilizace se provádí jen mechanicky promísením s jinou zeminou; zlepšení vždy cementem nebo vápnem a dosahuje požadované pevnosti v tlaku a odolnosti.",
+   "Oba pojmy jsou totožné (úprava zeminy pojivem nebo jinou zeminou), liší se jen minimální tloušťkou vrstvy po zhutnění a šířkou provedení.",
+   "Stabilizace (promísení s jinou zeminou) usnadní zpracování málo vhodných zemin; zlepšení (pojivo či chem. stabilizátor) dává požadovanou pevnost v tlaku a odolnost."
+  ],
+  "spravne": 0,
+  "vysvetleni": "Stabilizace – pojivo/chem. stabilizátor → pevnost v tlaku a odolnost. Zlepšení – promísení s pojivem nebo mechanicky jinou zeminou → umožnit a usnadnit zpracování, lepší zatřídění."
+ },
+ {
+  "id": "sp-t21",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 6 – Stabilizace a zlepšování zemin",
+  "q": "Která kombinace pro zlepšenou a stabilizovanou zeminu je správná?",
+  "moznosti": [
+   "zlepšení tl. min 0,30 m po zhutnění, stabilizace min 0,25 m; obě min 2,5 m šířky; výsledná únosnost obou statickou zatěžovací zkouškou",
+   "zlepšení tl. min 0,30 m po zhutnění, stabilizace min 0,25 m; obě min 2,0 m od osy; výsledná únosnost obou ověřena laboratorní zkouškou CBR",
+   "zlepšení tl. min 0,50 m po zhutnění, stabilizace min 0,30 m; obě min 3,0 m šířky; výsledná únosnost obou měřením georadarem",
+   "zlepšení tl. min 0,25 m po zhutnění, stabilizace min 0,30 m; obě min 2,5 m šířky; výsledná únosnost obou statickou zatěžovací zkouškou"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Zlepšení: návrh na základě CBR, tl. min 0,3 m; stabilizace: druh z počátečních lab. zkoušek, tl. min 0,25 m. Obojí v celé šířce ZP k příkopu, min 2,5 m / k trativodní rýze; výsledek prokázat statickou zatěžovací zkouškou."
+ },
+ {
+  "id": "sp-t22",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 6 – Stabilizace a zlepšování zemin",
+  "q": "Které tvrzení o stabilizaci a zlepšování zemin je NESPRÁVNÉ?",
+  "moznosti": [
+   "Druh stabilizace se stanoví z výsledků počátečních zkoušek danou laboratoří.",
+   "Mechanické zlepšení = mísení se zeminou odlišné granulometrie → lepší mech. vlastnosti a zpracovatelnost.",
+   "Zlepšení zeminy se navrhuje na základě indexu mrazu a ověřuje georadarem.",
+   "Pojivy pro zlepšení mohou být vápno, cement, popílek nebo odprašky."
+  ],
+  "spravne": 2,
+  "vysvetleni": "Zlepšení se navrhuje na základě <b>CBR</b>, výsledná def. odolnost se prokazuje <b>statickou zatěžovací zkouškou</b>."
+ },
+ {
+  "id": "sp-t23",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 6 – Stabilizace a zlepšování zemin",
+  "q": "Kam lze použít STABILIZOVANÉ zeminy (úplný výčet podle podkladů)?",
+  "moznosti": [
+   "podloží zemního tělesa, aktivní zóna, ochranná vrstva ZP z nenamrzavého materiálu",
+   "zemní těleso, konstrukční vrstvy, kolejové lože",
+   "podloží zemního tělesa, zemní těleso, konstrukční vrstvy tělesa ž. spodku",
+   "podloží zemního tělesa, zemní těleso, aktivní zóna"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Stabilizace: podloží zemního tělesa, zemní těleso, konstrukční vrstvy. Zlepšení: podloží, zemní těleso, aktivní zóna – konstrukční vrstvy ze zlepšených zemin se nenavrhují."
+ },
+ {
+  "id": "sp-t24",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 7 – Zemní těleso v náspu",
+  "q": "Co všechno patří do úpravy podloží náspu?",
+  "moznosti": [
+   "odstranění vegetace, odhumusování, stabilizace celého podloží cementem; při sklonu terénu > 1:6 stupně",
+   "odstranění vegetace, odhumusování, položení geomembrány na podloží; při sklonu terénu > 1:6 opěrná zeď v patě",
+   "odstranění vegetace, odhumusování, odstranění nevhodné zeminy; při sklonu terénu > 1:6 vytvoření stupňů",
+   "odstranění vegetace, odstranění nevhodné zeminy, hutnění podloží; při sklonu terénu > 1:3 vytvoření laviček"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Podloží náspu: odstranění vegetace, odhumusování, odstranění nevhodné zeminy; sklon terénu > 1:6 → stupně (stabilita)."
+ },
+ {
+  "id": "sp-t25",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 7 – Zemní těleso v náspu",
+  "q": "Která kombinace parametrů stupňovitého podloží náspu je správná?",
+  "moznosti": [
+   "sklon stupně 1–2 %, výška 0,3–0,5 m, šířka 3–6 m",
+   "sklon stupně 1–2 %, výška 0,75–1,5 m, šířka 1,5–3 m",
+   "sklon stupně 1–2 %, výška 0,5–0,75 m, šířka 1–3 m",
+   "sklon stupně 4–5 %, výška 0,5–0,75 m, šířka 1–3 m"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Stupně (terén > 1:6): sklon 1–2 %, výška min 0,5 / max 0,75 m, šířka 1–3 m; předtím skrývka ornice."
+ },
+ {
+  "id": "sp-t26",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 7 – Zemní těleso v náspu",
+  "q": "Proč se zřizuje konsolidační vrstva pod náspem?",
+  "moznosti": [
+   "Slouží jako separační vrstva mezi kolejovým ložem a zemní plání, zvyšuje deformační odolnost PTŽS a chrání zemní pláň před účinky mrazu.",
+   "Při poddolování vyrovnává celkový pokles terénu; zřizuje se proto z betonu, aby přitížení náspu roznesla rovnoměrně do podloží.",
+   "Při nesoudržném propustném podloží brání vzlínání podzemní vody do náspu, a tím jeho namrzání a poklesu únosnosti při přitížení.",
+   "Při soudržném, namrzavém, nepropustném podloží odvádí vodu; při přitížení umožní vyrovnání pórového tlaku a růst efektivního napětí."
+  ],
+  "spravne": 3,
+  "vysvetleni": "Konsolidační vrstva z nesoudržného propustného materiálu odvádí vodu z podloží a zemního tělesa → vyrovnání pórového tlaku a efektivního napětí; lze doplnit geotextilií/geomřížkou."
+ },
+ {
+  "id": "sp-t27",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 7 – Zemní těleso v náspu",
+  "q": "Které tvrzení o technologii zřizování náspu je NESPRÁVNÉ?",
+  "moznosti": [
+   "Na svazích je vrstva nesoudržné nenamrzavé zeminy (štěrkopískový přísyp) min 0,6 m, celkem s ornicí min 0,75 m.",
+   "Je-li v náspu nepropustná zemina, zřizuje se v patě náspu odvodňovací rýha s odvodem do odvodňovacího zařízení.",
+   "Z nesoudržné propustné zeminy se tvoří jen jádro náspu a vrstvy se hutní ve sklonu min 4 %.",
+   "Na stlačitelném podloží se zohlední sedání – buduje se nadvýšení a rozšíření dle geotech. vlastností."
+  ],
+  "spravne": 2,
+  "vysvetleni": "Jen jádro náspu a sklon vrstev min 4 % platí pro <b>soudržné/nepropustné/namrzavé</b> zeminy. Nesoudržné propustné se hutní vodorovně nebo v 5 %."
+ },
+ {
+  "id": "sp-t28",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 7 – Zemní těleso v náspu",
+  "q": "Co určuje tvar a rozměry náspu (úplný výčet)?",
+  "moznosti": [
+   "šířka PTŽS, výška náspu, druh materiálu, vlastnosti podloží (sedání, poddolování)",
+   "šířka PTŽS, výška náspu, druh materiálu, převýšení koleje v oblouku (rozšíření PTŽS)",
+   "šířka PTŽS, druh materiálu, vlastnosti podloží (sedání, poddolování), typ upevnění kolejnic",
+   "výška náspu, druh materiálu, vlastnosti podloží (sedání), délka náspu a sklon nivelety"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Tvar a rozměry náspu: šířka PTŽS, výška náspu, druh materiálu, podloží (stlačitelnost → sedání, poddolování → pokles)."
+ },
+ {
+  "id": "sp-t29",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 8 – Zemní těleso v zářezu",
+  "q": "Co všechno určuje tvar zářezu?",
+  "moznosti": [
+   "hloubka zářezu, druh horniny/zeminy, stupeň zvětrání hornin, sklon a směr vrstev vzhledem k ose zářezu",
+   "hloubka zářezu, druh horniny/zeminy, stupeň zvětrání hornin, šířka PTŽS v oblouku a převýšení koleje",
+   "hloubka zářezu, stupeň zvětrání hornin, sklon a směr vrstev k ose zářezu, výška náspu na sousedním úseku",
+   "druh horniny/zeminy, sklon a směr vrstev vzhledem k ose zářezu, typ kolejového lože a traťová rychlost"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Tvar zářezu: hloubka, druh horniny/zeminy, stupeň zvětrání, sklon a směr vrstev k ose zářezu."
+ },
+ {
+  "id": "sp-t30",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 8 – Zemní těleso v zářezu",
+  "q": "Která kombinace hodnot pro zářezy je správná?",
+  "moznosti": [
+   "ochranný a udržovací prostor při h > 3 m, šířka min 2 m; lavičky při h > 6 m po 4–6 m, šířka min 1,5 m",
+   "ochranný a udržovací prostor při h > 6 m, šířka min 1,5 m; lavičky při h > 5 m po 4–6 m, šířka min 3 m",
+   "ochranný a udržovací prostor při h > 5 m, šířka min 3 m; lavičky při h > 6 m po 4–6 m, šířka min 1,5 m",
+   "ochranný a udržovací prostor při h > 5 m, šířka min 3 m; lavičky při h > 6 m po 2–3 m výšky, šířka min 1 m"
+  ],
+  "spravne": 2,
+  "vysvetleni": "O+U prostor h > 5 m, min 3 m; skalní svahy h > 6 m – lavičky po 4–6 m, šířka min 1,5 m."
+ },
+ {
+  "id": "sp-t31",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 8 – Zemní těleso v zářezu",
+  "q": "Které tvrzení o zářezech je NESPRÁVNÉ?",
+  "moznosti": [
+   "Před štěrkovými sutěmi lze trať ve skalním zářezu chránit ochrannou stavbou – galerií.",
+   "Ochranný a udržovací prostor se ve skalních zářezech zřizuje jen v odůvodněných případech.",
+   "U snadno zvětrávajících hornin se volí sklon 1:1,25 s vegetační ochranou svahu, při h > 6 m lavičky.",
+   "Kubatury zářezu lze snížit příkopovými zídkami (u málo vhodných zemin zajistí tvarovou stálost)."
+  ],
+  "spravne": 1,
+  "vysvetleni": "Ve skalních zářezech se O+U prostor zřizuje <b>vždy</b>; v odůvodněných případech u dlouhých zářezů v zemině."
+ },
+ {
+  "id": "sp-t32",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 8 – Zemní těleso v zářezu",
+  "q": "Proč se ve skalních zářezech zřizují lavičky a ochranné a udržovací prostory?",
+  "moznosti": [
+   "Kvůli snížení kubatur – svah pak může být strmější než 5:1 a zářez užší.",
+   "Kvůli zvětralinám – umožňují čištění zářezu od zvětralin a chrání provoz.",
+   "Kvůli vegetační ochraně – na lavičky se pokládá ornice tl. 100–150 mm a osev.",
+   "Kvůli odvodnění – nahrazují náhorní příkop dimenzovaný na 100letou vodu."
+  ],
+  "spravne": 1,
+  "vysvetleni": "Lavičky a O+U prostory ve skalních zářezech jsou kvůli zvětralinám (čištění zářezu od zvětralin)."
+ },
+ {
+  "id": "sp-t33",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 9 – Svahy zemního tělesa, sklony a stabilita",
+  "q": "Které síly jsou při posouzení stability svahu aktivní a které pasivní?",
+  "moznosti": [
+   "aktivní: vlastní tíha, tlak podzemní vody; pasivní: odpor proti usmyknutí podél smykové plochy (+ část tíhy, jde-li plocha patou)",
+   "aktivní: vlastní tíha a zatížení od konstrukce koleje; pasivní: tlak podzemní vody a soudržnost zeminy podél celé smykové plochy",
+   "aktivní: jen tlak podzemní vody; pasivní: odpor proti usmyknutí podél smykové plochy a celá vlastní tíha zeminy nad ní",
+   "aktivní: odpor proti usmyknutí podél smykové plochy; pasivní: vlastní tíha a tlak podzemní vody (prochází-li plocha patou)"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Aktivní síly působí ve směru svažující se zeminy (vl. tíha, tlak podz. vody); pasivní proti pohybu (smykový odpor + část vl. tíhy u paty). Dále zatížení od koleje."
+ },
+ {
+  "id": "sp-t34",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 9 – Svahy zemního tělesa, sklony a stabilita",
+  "q": "Přiřaď: A nesoudržné zeminy, B soudržné zeminy — 1 rovinná smyková plocha, F = ΣF<sub>P</sub>/F<sub>A</sub>; 2 rotační smyková plocha, F = M<sub>P</sub>/M<sub>A</sub>. Jaký je požadovaný stupeň stability?",
+  "moznosti": [
+   "A–1, B–2; F = 1,0–1,1",
+   "A–1, B–2; F = 1,2–1,5",
+   "A–2, B–1; F = 1,2–1,5",
+   "A–2, B–1; F = 2,0–2,5"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Nesoudržné – rovinná plocha, poměr sil; soudržné – rotační plocha, poměr momentů k bodu otáčení. Stupeň stability 1,2–1,5."
+ },
+ {
+  "id": "sp-t35",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 9 – Svahy zemního tělesa, sklony a stabilita",
+  "q": "Která kombinace sklonů svahů NÁSPŮ do 6 m je správná?",
+  "moznosti": [
+   "nesoudržné 1:2–1:2,5; soudržné 1:1,25–1:1,75; sypaniny 1:1,25 (s ochranou i 1:1)",
+   "nesoudržné 1:1,25–1:1,75; soudržné 1:2,5–1:3; sypaniny 1:1,5 (s ochranou i 1:1,25)",
+   "nesoudržné 1:1,25–1:1,75; soudržné 1:2–1:2,5; sypaniny 1:1,25 (s ochranou i 1:1)",
+   "nesoudržné 1:1,5–1:1,75; soudržné 1:2–1:2,5; sypaniny 1:2 (s ochranou i 1:1,5)"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Násypy do 6 m: nesoudržné 1:1,25–1:1,75, soudržné 1:2–1:2,5, sypaniny 1:1,25, při ochraně svahu 1:1 i strmější."
+ },
+ {
+  "id": "sp-t36",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 9 – Svahy zemního tělesa, sklony a stabilita",
+  "q": "Přiřaď minimální sklony zářezů do 6 m: A svahové suti, B hlíny, C jíly, D nedokonale odvodněné nesoudržné — 1 od 1:2; 2 1:2,5–1:3; 3 od 1:1,75; 4 od 1:2,5.",
+  "moznosti": [
+   "A–3, B–4, C–1, D–2",
+   "A–3, B–1, C–4, D–2",
+   "A–1, B–3, C–4, D–2",
+   "A–3, B–1, C–2, D–4"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Zářezy: svahové suti od 1:1,75, hlíny od 1:2, jíly od 1:2,5; nesoudržné 1:1,25–1:1,75, nedokonale odvodněné 1:2,5–1:3."
+ },
+ {
+  "id": "sp-t37",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 9 – Svahy zemního tělesa, sklony a stabilita",
+  "q": "Které tvrzení o svazích zemního tělesa je NESPRÁVNÉ?",
+  "moznosti": [
+   "Svahy vyšší než 6 m se lomí a průsečnice zalomených ploch se navrhují kolmo k niveletě koleje.",
+   "Sklony skalních svahů v příznivých případech (bez prosakující vody) jsou 1:1,25 až 5:1.",
+   "Sklon skalního svahu závisí mj. na pevnosti, zvětrání, směru ploch nespojitosti, zlomech a výplni spár.",
+   "Stabilita svahu vyššího než 6 m se ověřuje geotechnickým průzkumem a výpočtem."
+  ],
+  "spravne": 0,
+  "vysvetleni": "Svahy h > 6 m – lomené a odstupňované po 4–6 m; průsečnice zalomených ploch <b>rovnoběžně</b> s niveletou."
+ },
+ {
+  "id": "sp-t38",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 10 – Ochrana svahů zemního tělesa",
+  "q": "Co všechno patří do odpovědi na otázku „Jak se chrání svahy zemního tělesa?“",
+  "moznosti": [
+   "vegetační a technická ochrana; u skalních svahů torkretové omítky, pláště ze stříkaného betonu a hydroosev s mulčováním",
+   "vegetační, technická a kombinovaná ochrana; u skalních svahů pouze ochranné stavby – galerie, ochranné sítě a záchytné ploty",
+   "technická ochrana a odvodnění příkopy; u skalních svahů drnování, mulčování a travní rohože z geotextilie",
+   "vegetační, technická a kombinovaná ochrana; u skalních svahů torkretové omítky, pláště ze stříkaného betonu a místní úpravy"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Způsoby: vegetační (nejčastější), technická, kombinace. Skalní svahy: torkretové omítky, pláště ze stříkaného betonu, místní úpravy (plombování, těsnění spár, podezdění, kotvení bloků, ochranné stavby)."
+ },
+ {
+  "id": "sp-t39",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 10 – Ochrana svahů zemního tělesa",
+  "q": "Přiřaď vegetační ochranu: A hydroosev, B drnování, C pleteniny a plůtky, D travní rohože — 1 kladení vypnutých drnů; 2 vrbové proutí; 3 travní semeno, mulč, hnojivo, voda; 4 dvě vrstvy geotextilie s travním semenem mezi nimi.",
+  "moznosti": [
+   "A–3, B–1, C–2, D–4",
+   "A–4, B–1, C–2, D–3",
+   "A–3, B–2, C–1, D–4",
+   "A–1, B–3, C–2, D–4"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Hydroosev = semeno + mulč + hnojivo + voda; drnování = vypnuté drny; pleteniny = vrbové proutí; travní rohože = 2 vrstvy geotextilie se semenem."
+ },
+ {
+  "id": "sp-t40",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 10 – Ochrana svahů zemního tělesa",
+  "q": "Jaký je rozdíl mezi torkretovou omítkou a pláštěm ze stříkaného betonu?",
+  "moznosti": [
+   "torkret 100–150 mm, ručně nanášený, písek do 7 mm + cement; plášť 25–50 mm bez výztuže, betonovaný do bednění („mokrá technologie“)",
+   "torkret min 50 mm se štěrkovou drtí na ocelové síti; plášť 25–50 mm z písku do 7 mm a cementu, strojně nanášený bez výztuže",
+   "torkret 25–50 mm, písek do 7 mm + cement, příp. drátěná síť; plášť min 50 mm se štěrkovou drtí na ocelové síti („suchá technologie“)",
+   "torkret 25–50 mm s výztužnou geomřížkou, písek do 16 mm + vápno; plášť min 50 mm z asfaltového betonu na geotextilii"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Torkret: 25–50 mm, strojně, písek do 7 mm + cement, i s drátěnou sítí – proti zvětrávání + zpevnění. Plášť: min 50 mm, štěrková drť, ocelová síť, „suchá technologie“."
+ },
+ {
+  "id": "sp-t41",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 10 – Ochrana svahů zemního tělesa",
+  "q": "Které tvrzení o ochraně svahů je NESPRÁVNÉ?",
+  "moznosti": [
+   "Konstrukční vrstvy z propustných materiálů se humusují, aby se zamezilo jejich erozi.",
+   "U zářezů začíná humusování svahu až 0,5 m nad dnem drážního příkopu.",
+   "Ornice se pro vegetační ochranu svahu pokládá v tloušťce 100–150 mm.",
+   "Gabionové matrace mají výšku max 0,5 m; koše se dělí podle rozměrů Š×V×D na 1×1×X m."
+  ],
+  "spravne": 0,
+  "vysvetleni": "Konstrukční vrstvy z propustných materiálů se <b>nehumusují</b> – musí umožnit odtok vody."
+ },
+ {
+  "id": "sp-t42",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 10 – Ochrana svahů zemního tělesa",
+  "q": "Co všechno patří k hřebíkování svahu?",
+  "moznosti": [
+   "tyčové prvky zaražené nebo zavibrované do svahu; torkretová omítka bez výztuže tl. 25–50 mm; odvodnění náhorním příkopem",
+   "tyčové prvky vložené do předvrtaných otvorů a zainjektované; gabionové koše 1×1 m jako lícová stěna svahu; odvodnění drenážními vrty",
+   "předpjaté kotvy injektované cementem, zavibrované nebo zaražené; stříkaný beton bez výztuže; odvodnění podélným trativodem",
+   "tyčové prvky zaražené, zavibrované nebo vložené do předvrtaných otvorů; stříkaný beton s výztužnou sítí; odvodnění drenážními vrty"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Hřebíkování: hřebíky (zaražení, zavibrování, vložení do vrtů) + stříkaný beton a výztužná síť + drenážní vrty."
+ },
+ {
+  "id": "sp-t43",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 11 – Opěrné a zárubní zdi",
+  "q": "Která kombinace údajů pro zárubní zeď je správná?",
+  "moznosti": [
+   "dřík C20/25, základ C16/20; líc i rub 5:1; líc min 3 m od koleje; základ min 0,6 m pod pláň",
+   "dřík C16/20, základ C12/15; líc i rub 5:1; líc min 3 m od koleje; základ min 0,6 m pod pláň",
+   "dřík C16/20, základ C12/15; líc 5:1, rub svislý; líc min 2,35 m od koleje; základ min 0,6 m pod pláň",
+   "dřík C16/20, základ C12/15; líc i rub 5:1; líc min 3 m od koleje; základ min 1,5 m pod pláň"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Zárubní zeď: dřík C16/20, základ C12/15, líc i rub 5:1, líc min 3 m od koleje, základ min 0,6 m pod pláň; za rubem izolace a odvodňovací vrstva."
+ },
+ {
+  "id": "sp-t44",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 11 – Opěrné a zárubní zdi",
+  "q": "Čím se liší opěrná zeď od zárubní?",
+  "moznosti": [
+   "Opěrná je v náspu (římsa C20/25 s přesahem 0,50 m, za rubem hutněný násyp); zárubní v zářezu (nahoře za rubem ohumusování).",
+   "Opěrná je v náspu a má základ C20/25 se svislým lícem; zárubní je v zářezu, má dřík i základ C12/15 a líc i rub ve sklonu 5:1.",
+   "Opěrná je vždy prefabrikovaná krabicového tvaru L, U; zárubní je vždy lehká stěnového typu (L, T) bez izolace a drenáže za rubem.",
+   "Opěrná je v zářezu a nemá izolaci za rubem; zárubní je v náspu, má římsu C20/25 s přesahem 0,50 m a hutněný násyp."
+  ],
+  "spravne": 0,
+  "vysvetleni": "Opěrná zeď (násep): římsa C20/25 (přesah 0,50), dřík C16/20 (5:1), základ C12/15, za rubem izolace, odvodňovací vrstva, hutněný násyp, svahy výkopu 1:1. Zárubní zeď (zářez): nahoře ohumusování."
+ },
+ {
+  "id": "sp-t45",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 11 – Opěrné a zárubní zdi",
+  "q": "Přiřaď ke vzorcům/rozměrům opěrné zdi: A B<sub>0</sub> = 0,3 + k<sub>1</sub>·H, B B = k<sub>2</sub>·H, C h = 0,75–1,5 m — 1 hloubka základu; 2 šířka koruny; 3 šířka základu.",
+  "moznosti": [
+   "A–1, B–3, C–2",
+   "A–3, B–2, C–1",
+   "A–2, B–1, C–3",
+   "A–2, B–3, C–1"
+  ],
+  "spravne": 3,
+  "vysvetleni": "B<sub>0</sub> = 0,3 + k<sub>1</sub>·H je šířka koruny, B = k<sub>2</sub>·H šířka základu, h = 0,75–1,5 m hloubka základu."
+ },
+ {
+  "id": "sp-t46",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 11 – Opěrné a zárubní zdi",
+  "q": "Co všechno patří do odpovědi na otázku „Jaké jsou druhy opěrných a zárubních zdí?“",
+  "moznosti": [
+   "montované (prefabrikované krabicového typu – dílce L, U); lehké stěnového typu (L, T); zídky příkopové (prefabrikáty U, J)",
+   "masivní monolitické; gabionové (koše 1×1 m z lomového kamene); lehké stěnového typu (L, T) a kotvené hřebíkované stěny",
+   "masivní monolitické; montované (prefabrikované krabicového typu – otevřené/uzavřené dílce L, U); lehké stěnového typu (L, T)",
+   "masivní monolitické; montované krabicového typu (otevřené/uzavřené dílce L, U); kotvené hřebíkované stěny se stříkaným betonem"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Druhy: masivní monolitické, montované (prefabrikované krabicového typu, dílce L, U), lehké stěnového typu (L, T)."
+ },
+ {
+  "id": "sp-t47",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 11 – Opěrné a zárubní zdi",
+  "q": "Jak je řešeno odvodnění zárubní zdi?",
+  "moznosti": [
+   "izolace a odvodňovací vrstva za rubem; drenážní trubka za rubem na základu ve sklonu 10 ‰; před zdí příkopová zídka; pod rubem propustný štěrk ve sklonu 3 %",
+   "odvodňovací otvory v dříku; drenážní trubka před lícem ve sklonu 5 %; za zdí náhorní příkop; pod rubem nepropustná zemina ve sklonu 3 %",
+   "izolace za rubem; náhorní příkop za korunou zdi na 100letou vodu; trativod pod základem ve sklonu 6 %; pod rubem štěrkopískový polštář",
+   "izolace a odvodňovací vrstva za rubem; drenážní trubka za rubem na základu ve sklonu 5 %; před zdí trativod; pod rubem nepropustná zemina ve sklonu 6 %"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Zárubní zeď: za rubem izolace + odvodňovací vrstva, drenážní trubka na základu (5 %), před zdí trativod, pod rubem nepropustná zemina (6 %), nahoře ohumusování."
+ },
+ {
+  "id": "sp-t48",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 12 – Odvodnění železničního spodku",
+  "q": "Který výčet obsahuje POUZE krytá odvodňovací zařízení?",
+  "moznosti": [
+   "trativody, svahová trativodní žebra, horské vpusti, hlavní sběrač, šachty, vsakovací jímky, geodrény",
+   "trativody, svahová trativodní žebra, svodné potrubí, hlavní sběrač, šachty, odvodňovací vrty, geodrény",
+   "trativody, rigoly, svodné potrubí, hlavní sběrač, šachty, odvodňovací vrty, geodrény a odvodňovací štoly",
+   "svodné potrubí, kaskády, trativodní šachty, odvodňovací štoly, lapače splavenin, vsakovací potrubí"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Krytá: trativody, svahová žebra, trativodní vyústění, svodné potrubí, hl. sběrač, šachty, odv. vrty, vsakovací objekty, geodrény, štoly. Otevřená: příkopy, rigoly, náhorní příkop, zídky, skluzy, kaskády, vpusti, lapače splavenin."
+ },
+ {
+  "id": "sp-t49",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 12 – Odvodnění železničního spodku",
+  "q": "Která kombinace podélných sklonů je správná?",
+  "moznosti": [
+   "nezpevněný příkop 4–25 ‰; zpevněný < 4 ‰ nebo > 25 ‰; pod 2,5 ‰ hydrotechnický výpočet; nad 100 ‰ skluzy a kaskády; trativod min 4 ‰",
+   "nezpevněný příkop 4–25 ‰; zpevněný < 4 ‰ nebo > 25 ‰; pod 2,5 ‰ hydrotechnický výpočet; nad 100 ‰ skluzy a kaskády; trativod min 10 ‰",
+   "nezpevněný příkop < 4 ‰ nebo > 25 ‰; zpevněný 4–25 ‰; pod 2,5 ‰ hydrotechnický výpočet; nad 100 ‰ skluzy a kaskády; trativod min 10 ‰",
+   "nezpevněný příkop 2,5–10 ‰; zpevněný > 10 ‰; pod 2,5 ‰ hydrotechnický výpočet; nad 250 ‰ skluzy a kaskády; trativod min 10 ‰"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Nezpevněný 4–25 ‰, zpevněný < 4 / > 25 ‰; dlouhé příkopy < 2,5 ‰ → hydrotech. výpočet; > 100 ‰ skluzy a kaskády; trativod min 10 ‰."
+ },
+ {
+  "id": "sp-t50",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 12 – Odvodnění železničního spodku",
+  "q": "Přiřaď účel příkopu: A drážní, B náhorní, C vsakovací, D odpařovací — 1 ploché území, voda se odpaří nebo ji pohltí rostlinný kryt; 2 voda ze zemní pláně a přilehlých svahů; 3 voda z území nad hranou zářezu, na 100letou vodu; 4 bez napojení na vodoteč, propustná zemina.",
+  "moznosti": [
+   "A–3, B–2, C–4, D–1",
+   "A–2, B–3, C–1, D–4",
+   "A–2, B–3, C–4, D–1",
+   "A–2, B–4, C–3, D–1"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Drážní – ze ZP a přilehlých svahů; náhorní – nad hranou zářezu, 100letá voda, min 1 m od svahu; vsakovací – bez vodoteče; odpařovací – ploché území."
+ },
+ {
+  "id": "sp-t51",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 12 – Odvodnění železničního spodku",
+  "q": "Které tvrzení o odvodnění je NESPRÁVNÉ?",
+  "moznosti": [
+   "Hlavní sběrač se buduje při síti dlouhých trativodů s malým sklonem, svádí se do něj voda.",
+   "Rub příkopové zídky má od osy koleje min 2,35 m ve stanici a 2,20 m v širé trati.",
+   "Skluz je příkop se sklonem > 10 % bez stupňů, kaskáda je řada zpevněných stupňů.",
+   "Příkopy ve skalní hornině jsou zpevněné; dno a bok přilehlý k PTŽS jsou z prostého betonu."
+  ],
+  "spravne": 1,
+  "vysvetleni": "Je to obráceně: rub zídky min <b>2,35 m v širé trati</b> a <b>2,20 m ve stanici</b>."
+ },
+ {
+  "id": "sp-t52",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 12 – Odvodnění železničního spodku",
+  "q": "„Kam dát otvory trativodní trubky?“ Co z podkladů platí o perforaci trubek?",
+  "moznosti": [
+   "Perforované trubky se používají jen u svodného potrubí, trativody mají plné trubky.",
+   "Perforace je zakázána, voda vniká do trubky pouze styky trub.",
+   "Trubky musí být vždy perforované po celém obvodu, jinak trativod nefunguje.",
+   "Trubky mohou být perforované po celém obvodu, ale nemusí."
+  ],
+  "spravne": 3,
+  "vysvetleni": "Podle přednášek se ptá, zda otvory nahoru nebo dolů; trubky mohou být perforované po celém obvodu, ale nemusí."
+ },
+ {
+  "id": "sp-t53",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 13 – Geotechnický průzkum",
+  "q": "Přiřaď kroky geotechnického průzkumu: A předběžný, B podrobný, C doplňující — 1 specializovaná organizace, na základě předchozího průzkumu a požadavků zadavatele; 2 místní šetření, kontinuální měření, nedestruktivně (georadar); 3 zpřesnění a rozšíření dle požadavků projektanta.",
+  "moznosti": [
+   "A–2, B–3, C–1",
+   "A–3, B–1, C–2",
+   "A–2, B–1, C–3",
+   "A–1, B–2, C–3"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Předběžný – místní šetření, georadar; podrobný – specializovaná organizace; doplňující – zpřesnění dle projektanta, v místech porušení."
+ },
+ {
+  "id": "sp-t54",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 13 – Geotechnický průzkum",
+  "q": "Jaký je podle přednášek hlavní závěr k destruktivním a nedestruktivním zkouškám?",
+  "moznosti": [
+   "Nedestruktivní zkoušky (georadar, seismika) destruktivní plně nahrazují, proto se vrtané a kopané sondy už neprovádějí.",
+   "Destruktivní zkoušky se používají jen v předběžném průzkumu, nedestruktivní (georadar) jen v podrobném a doplňujícím.",
+   "Zkoušky je nejlepší kombinovat; nedestruktivní (georadar) se v doplňujícím průzkumu používají jen spolu s destruktivními.",
+   "Kombinovat je nelze, protože georadarové měření vyžaduje neporušené těleso bez vrtaných a kopaných sond a odběru vzorků."
+  ],
+  "spravne": 2,
+  "vysvetleni": "Přednášky: výhody a nevýhody obou typů, největší výhoda je kombinace. Doplňující průzkum: nedestruktivní jen v kombinaci s destruktivními."
+ },
+ {
+  "id": "sp-t55",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 13 – Geotechnický průzkum",
+  "q": "Který výčet obsahuje POUZE destruktivní metody průzkumu?",
+  "moznosti": [
+   "vrtané sondy, kopané sondy, odběr vzorků zemin a hornin, penetrační zkoušky",
+   "vrtané sondy, radarové (georadarové) měření, polní zkoušky, odběr vzorků zemin a hornin",
+   "vrtané sondy, kopané sondy, seismické měření, penetrační a polní zkoušky",
+   "kopané sondy, georadar, odběr vzorků zemin a hornin, elektrické odporové měření"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Destruktivní (sondování): vrtané a kopané sondy, odběr vzorků, polní/penetrační zkoušky. Nedestruktivní: seismické, el. odporové, radarové."
+ },
+ {
+  "id": "sp-t56",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 13 – Geotechnický průzkum",
+  "q": "Co všechno patří mezi podklady geotechnického průzkumu?",
+  "moznosti": [
+   "JŽM, podélný a příčné profily, geologická mapa, přehled mostů, propustků a přejezdů, katastrální mapa vlastníků pozemků, dřívější průzkumy, GEOFOND",
+   "podélný a příčné profily, geologická mapa, záznam měřicího vozu, výsledky statické zatěžovací zkoušky nového tělesa, GEOFOND",
+   "JŽM, podélný a příčné profily, geol. mapa, záznam měřicího vozu, přehled mostů, propustků a přejezdů, dřívější průzkumy a prohlídky, GEOFOND",
+   "JŽM, podélný a příčné profily, geologická mapa, záznam měřicího vozu, jízdní řád a grafikon dopravy, dřívější prohlídky, GEOFOND"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Podklady: JŽM, profily, geologická mapa, záznam měřicího vozu, přehled mostů/propustků/přejezdů, dřívější průzkumy, běžné prohlídky, dokumentace z okolí (GEOFOND)."
+ },
+ {
+  "id": "sp-t57",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 13 – Geotechnický průzkum",
+  "q": "Které tvrzení o geotechnickém průzkumu je NESPRÁVNÉ?",
+  "moznosti": [
+   "Podrobný průzkum řeší poruchy a deformace (příčiny, rozsah, prognóza) a stabilitu svahů včetně návrhu opatření.",
+   "Opakovaný pokles koleje zjištěný místním šetřením ukazuje na sníženou únosnost zemní pláně.",
+   "Závěry průzkumu obsahují mj. vodní režim a příčiny poruch a deformací.",
+   "Podrobný průzkum provádí správce trati sám pouze místním šetřením bez laboratorních zkoušek."
+  ],
+  "spravne": 3,
+  "vysvetleni": "Podrobný průzkum provádí <b>specializovaná organizace</b> s destruktivními i nedestruktivními metodami a požadavky na zkoušky."
+ },
+ {
+  "id": "sp-t58",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 14 – Poruchy železničního spodku",
+  "q": "Jaký je mechanismus vzniku vad pražcového podloží?",
+  "moznosti": [
+   "zemina ZP je vyplavována proudící vodou do příkopu (sufoze), vznikají podzemní dutiny a suťové kužele u paty svahu → pokles koleje",
+   "materiály vrstev se mísí vibracemi, jemné částice pronikají do KL, voda se zadržuje v konstrukčních vrstvách → vrstvy málo únosné a namrzavé",
+   "zvýšení hladiny podzemní vody způsobí růst pórového tlaku, vytlačení podloží náspu a sesutí svahu → deformace polohy koleje",
+   "kolejové lože se drtí statickým zatížením, voda odtéká rychleji, konstrukční vrstvy vysychají a smršťují se → vrstvy ztrácejí únosnost a pružnost"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Poruchy pražcového podloží: překročení def. odolnosti, porucha ochrany proti mrazu, rozhodují dynamické účinky. Mechanismus: mísení vibracemi, pronikání jemných částic do KL, zadržování vody."
+ },
+ {
+  "id": "sp-t59",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 14 – Poruchy železničního spodku",
+  "q": "Přiřaď: A sedání, B vytlačování podloží, C sufoze, D suťové kužele — 1 vyplavení jemných částic → oslabení vazby → podzemní dutiny; 2 snížení pórovitosti, zmenšení objemu zeminy v podloží náspu; 3 zvětrání a uvolnění hornin u paty skalního svahu; 4 překročení smykové pevnosti, sesouvání svahu.",
+  "moznosti": [
+   "A–2, B–4, C–3, D–1",
+   "A–4, B–2, C–1, D–3",
+   "A–2, B–1, C–4, D–3",
+   "A–2, B–4, C–1, D–3"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Sedání – pokles náspu ze snížení pórovitosti; vytlačování – překročení smykové pevnosti; sufoze – vyplavení jemných částic, dutiny; suťové kužele – poruchy skalních svahů."
+ },
+ {
+  "id": "sp-t60",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 14 – Poruchy železničního spodku",
+  "q": "Co všechno patří mezi typické oblasti poruch pražcového podloží?",
+  "moznosti": [
+   "kolejnicové styky; málo únosné jemnozrnné, nepropustné zeminy; podkladní vrstvy z drceného kameniva s geotextilií",
+   "kolejnicové styky; málo únosné jemnozrnné, nepropustné, namrzavé zeminy; málo urovnaná a zhutněná zemní pláň",
+   "bezstykové koleje v přímé; málo únosné jemnozrnné, namrzavé zeminy; skalní zářezy chráněné galerií",
+   "kolejnicové styky; hrubozrnné nenamrzavé propustné zeminy; málo urovnaná a nedostatečně zhutněná zemní pláň (ZP)"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Typické oblasti: kolejnicové styky, málo únosné jemnozrnné nepropustné namrzavé zeminy, málo urovnaná a zhutněná ZP. Znaky: zablácené KL, deformace polohy koleje."
+ },
+ {
+  "id": "sp-t61",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 14 – Poruchy železničního spodku",
+  "q": "Který řetězec správně popisuje poruchu zemního svahu srážkovou vodou?",
+  "moznosti": [
+   "zvětrávání → trhliny a puklimy → uvolnění bloků → suťové kužele u paty svahu → zavalení koleje → přerušení provozu",
+   "sufoze → oslabení vazby zrn → podzemní dutiny → snížení pórovitosti → pokles náspu → odchylky geometrie koleje → sesuv",
+   "eroze → usazení materiálu v příkopu → narušení veg. ochrany → vyplavení jemných částí → rýhy a brázdy → vyšší účinnost odvodnění",
+   "eroze → vyplavení jemných částí → rýhy a brázdy → narušení veg. ochrany → usazení materiálu v příkopu → nižší účinnost odvodnění"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Srážková voda → eroze → vyplavení jemných částí → rýhy, brázdy → narušení veg. ochrany → usazení v příkopu → nižší účinnost odvodnění."
+ },
+ {
+  "id": "sp-t62",
+  "okruh": "spodek",
+  "obt": "tezka",
+  "otazka": "Spodek 14 – Poruchy železničního spodku",
+  "q": "Které tvrzení o poruchách ž. spodku je NESPRÁVNÉ?",
+  "moznosti": [
+   "U poruch pražcového podloží je rozhodující statické zatížení, dynamické účinky se neuplatňují.",
+   "Znakem vady pražcového podloží je zablácené kolejové lože a deformace prostorové polohy koleje.",
+   "U vrstevnatých hornin dochází ke svážení skalních svahů.",
+   "Sedání náspu se objevuje u novostaveb náspů a při poklesu hladiny podzemní vody (přitížení)."
+  ],
+  "spravne": 0,
+  "vysvetleni": "U poruch pražcového podloží jsou <b>rozhodující dynamické účinky</b>, které vadu dále rozvíjejí."
+ }
+]

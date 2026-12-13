@@ -1,0 +1,437 @@
+[
+ {
+  "id": "vy-t01",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+  "q": "Co všechno patří do odpovědi na „Jaké jsou výhybky a výhybkové konstrukce“ (úplný výčet)?",
+  "moznosti": [
+   "výhybky (odbočení), kolejové spojky (přechod), kolejové křižovatky (křížení kolejí), dilatační zařízení, atypické konstrukce",
+   "výhybky (odbočení), kolejové spojky (přechod), kolejové křižovatky (křížení kolejí), přejezdy, atypické konstrukce",
+   "výhybky (odbočení), kolejové křižovatky (křížení kolejí), dilatační zařízení, přejezdy a točny, atypické a provizorní konstrukce",
+   "výhybky (odbočení), kolejové spojky (přechod), kolejové křižovatky (křížení kolejí), srdcovky a přídržnice, dilatační zařízení"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Výhybky (odbočení), kolejové spojky (přechod), kolejové křižovatky (křížení kolejí), dilatační zařízení a atypické konstrukce. Srdcovka a přídržnice jsou části výhybky, ne samostatné konstrukce."
+ },
+ {
+  "id": "vy-t02",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+  "q": "Která skupina obsahuje POUZE výhybkové konstrukce (tj. konstrukce, které mají s výhybkou něco společného, ale nejsou výhybkou)?",
+  "moznosti": [
+   "kolejová křižovatka, křižovatková výhybka, dvojitá kolejová spojka, dilatační zařízení",
+   "kolejová křižovatka, dvojitá kolejová spojka, dilatační zařízení, atypické konstrukce",
+   "obloukové výhybky, dvojitá kolejová spojka, dilatační zařízení, kolejová křižovatka",
+   "dvojitá výhybka, kolejová křižovatka, dilatační zařízení, atypické konstrukce"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Výhybkové konstrukce: kolejové křižovatky, dvojité kolejové spojky, dilatační zařízení, atypické k-ce. Křižovatková, dvojitá i oblouková výhybka jsou výhybky."
+ },
+ {
+  "id": "vy-t03",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+  "q": "Které rozdělení výhybek je úplné a správné?",
+  "moznosti": [
+   "jednoduché (v základním tvaru, obloukové); dvojité (oboustranné, symetrické); křižovatkové (celé / poloviční, s vnitřními / vnějšími jazyky)",
+   "jednoduché (v základním tvaru, obloukové, oboustranné, symetrické); křižovatkové (celé / poloviční, s vnitřními / vnějšími jazyky); dilatační",
+   "poměrové (v základním tvaru, obloukové); stupňové (oboustranné, symetrické); křižovatkové (s vnitřními / vnějšími jazyky)",
+   "jednoduché (v základním tvaru, obloukové, oboustranné, symetrické); dvojité; křižovatkové (celé / poloviční, s vnitřními / vnějšími jazyky)"
+  ],
+  "spravne": 3,
+  "vysvetleni": "a) jednoduché – v základním tvaru, obloukové, oboustranné, symetrické; b) dvojité; c) křižovatkové – celé / poloviční, s vnitřními / vnějšími jazyky."
+ },
+ {
+  "id": "vy-t04",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+  "q": "Které tvrzení je NESPRÁVNÉ?",
+  "moznosti": [
+   "U poměrových výhybek se úhel odbočení udává tangentou úhlu, např. 1:9 (údaj c v označení).",
+   "Stupňové výhybky (úhel ve stupních) jsou dnes standardem a nově se zřizují místo poměrových.",
+   "Výhybka se skládá ze tří částí: výměnové části, střední části a srdcovkové části.",
+   "Křižovatkové výhybky se dělí na celé a poloviční a dále na výhybky s vnitřními a vnějšími jazyky."
+  ],
+  "spravne": 1,
+  "vysvetleni": "Stupňový popis úhlu odbočení (ve stupních) se nově nezřizuje; poměrový = tangenta úhlu. Ostatní tvrzení platí."
+ },
+ {
+  "id": "vy-t05",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+  "q": "Přiřaďte pojmy k části výhybky, kam patří. Které přiřazení je správné?",
+  "moznosti": [
+   "výměnová část: opornice, jazyk, hrot jazyka, přídržnice; srdcovková část: srdcovka, křídlová kolejnice, jazyková opěrka",
+   "výměnová část: jazyk, hrot jazyka, jazyková opěrka, křídlová kolejnice; srdcovková část: srdcovka, opornice, přídržnice",
+   "výměnová část: opornice, jazyk, jazyková opěrka, srdcovková kolejnice; střední část: srdcovka, křídlová kolejnice, přídržnice",
+   "výměnová část: opornice, jazyk, hrot jazyka, jazyková opěrka; srdcovková část: srdcovka, křídlová kolejnice, přídržnice"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Výměnová část (od začátku výhybky): opornice, jazyk, hrot jazyka, jazyková opěrka. Srdcovková část (ke konci výhybky): srdcovka, křídlová a srdcovková kolejnice, přídržnice. Mezi nimi střední část."
+ },
+ {
+  "id": "vy-t06",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+  "q": "Přiřaďte konstrukci k její funkci. Které přiřazení je správné?",
+  "moznosti": [
+   "výhybka – přechod; kolejová spojka – odbočení; kolejová křižovatka – křížení kolejí",
+   "výhybka – odbočení; kolejová spojka – křížení kolejí; kolejová křižovatka – přechod",
+   "výhybka – křížení kolejí; kolejová spojka – přechod; dilatační zařízení – odbočení",
+   "výhybka – odbočení; kolejová spojka – přechod; kolejová křižovatka – křížení kolejí"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Výhybky – odbočení; kolejové spojky – přechod mezi kolejemi; kolejové křižovatky – křížení kolejí; dilatační zařízení – dilatace."
+ },
+ {
+  "id": "vy-t07",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek",
+  "q": "Která část značení výhybky (údaje a–e) postačuje pro studie a dokumenty?",
+  "moznosti": [
+   "druh konstrukce, soustava železničního svršku, úhel odbočení, poloměr oblouku, typ výhybky",
+   "druh konstrukce, soustava železničního svršku, úhel odbočení, směr odbočení, druh výměnového závěru",
+   "soustava železničního svršku, úhel odbočení, poloměr oblouku, druh pražců, typ srdcovky",
+   "druh konstrukce, soustava železničního svršku, úhel odbočení, poloměr oblouku, směr odbočení"
+  ],
+  "spravne": 0,
+  "vysvetleni": "a) druh k-ce, b) soustava svršku, c) úhel odbočení, d) poloměr oblouku, e) typ výhybky – stačí pro studie a dokumenty; pro zadání stavby úplné označení (a–n), vybavení neuvedené označením se vyjadřuje zvlášť."
+ },
+ {
+  "id": "vy-t08",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek",
+  "q": "Rozluštěte označení J60-1:14-760. Co znamenají jednotlivé části?",
+  "moznosti": [
+   "J = jednoduchá výhybka; 60 = úhel odbočení 60 gon; 1:14 = sklon opornice v místě přilehnutí jazyka; 760 = délka výhybky [mm]",
+   "J = (jednoduchá) výhybka; 60 = hmotnost pražce [kg]; 1:14 = úhel odbočení (sinus úhlu); 760 = poloměr přímé větve [m]",
+   "J = (jednoduchá) výhybka; 60 = soustava UIC 60 (uvádí se jen číslo); 1:14 = úhel odbočení (tangenta); 760 = poloměr oblouku [m]",
+   "J = (jednoduchá) výhybka; 60 = soustava R65 / S49 1. generace (jen číslo); 1:14 = úhel odbočení (tangenta); 760 = délka jazyka [mm]"
+  ],
+  "spravne": 2,
+  "vysvetleni": "a) druh k-ce J; b) soustava svršku – UIC 60 a S49 2. gen. pouze číslem (R65 a S49 1. gen. jako R65, S49); c) úhel odbočení poměrově tg α = 1:14; d) poloměr oblouku 760 m."
+ },
+ {
+  "id": "vy-t09",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek",
+  "q": "Které tvrzení o soustavách výhybek je NESPRÁVNÉ?",
+  "moznosti": [
+   "Současné poměrové výhybky UIC 60 a S49 2. generace mají tečné uspořádání jazyka a přímou srdcovku.",
+   "Původní poměrové výhybky S49 a R65 měly dřevěné pražce a podporované kolejnicové styky.",
+   "Současné poměrové výhybky UIC 60 a S49 2. generace mají pražce z předpjatého betonu a svařené styky.",
+   "Soustava stupňových výhybek má sečné uspořádání jazyků a přímou srdcovku."
+  ],
+  "spravne": 0,
+  "vysvetleni": "Současné UIC 60 a S49 2. gen.: předpjatý beton, svařené styky, SEČNÉ uspořádání jazyka, zkosený hrot, OBLOUKOVÁ srdcovka. Přímou srdcovku mají stupňové výhybky."
+ },
+ {
+  "id": "vy-t10",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek",
+  "q": "Přiřaďte zkratky v úplném označení výhybky k údajům. Které přiřazení je správné?",
+  "moznosti": [
+   "žl/žlp – žlabový pražec; P/L – poloha stavěcího zařízení / spřáhla závěrů; p/l – směr odbočení; b, d, oc – druh pražců",
+   "žl/žlp – žlabový pražec; P/L – směr odbočení; p/l – poloha stavěcího zařízení / spřáhla závěrů; b, d, oc – druh pražců",
+   "žl/žlp – druh upevnění; P/L – směr odbočení; p/l – poloha stavěcího zařízení / spřáhla závěrů; b, d, oc – typ srdcovky",
+   "žl/žlp – žlabový pražec; P/L – směr odbočení; p/l – druh závěru / spřáhla závěrů; b, d, oc – druh upevnění pražců"
+  ],
+  "spravne": 1,
+  "vysvetleni": "f) žlabový pražec žl, žlp; g) směr odbočení P/L (velká); h) poloha stavěcího zařízení / spřáhla závěrů p/l (malá); i) druh závěru ČZ, H, ZZ; j) druh pražců b, d, oc."
+ },
+ {
+  "id": "vy-t11",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek",
+  "q": "V čem se shodují a v čem liší současné poměrové výhybky (UIC 60, S49 2. gen.) a stupňové výhybky?",
+  "moznosti": [
+   "obě soustavy mají obloukovou srdcovku; poměrové mají sečné uspořádání jazyků, stupňové tečné jazyky",
+   "obě soustavy mají sečné uspořádání jazyků; poměrové mají obloukovou srdcovku, stupňové přímou srdcovku",
+   "obě soustavy mají přímou srdcovku; poměrové mají tečné uspořádání jazyků, stupňové sečné jazyky",
+   "obě soustavy mají tečné uspořádání jazyků; poměrové mají přímou srdcovku, stupňové obloukovou srdcovku"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Poměrové současné: sečné jazyky, zkosený hrot, oblouková srdcovka. Stupňové: sečné jazyky, přímá srdcovka."
+ },
+ {
+  "id": "vy-t12",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek",
+  "q": "Co všechno platí o značení výhybek?",
+  "moznosti": [
+   "údaje a–e se uvádějí jen ve studiích; pro zadání stavby i dokumenty stačí údaje a–c; vybavení neuvedené v označení se do něj nezahrnuje",
+   "údaje a–e stačí pro studie i zadání stavby; úplné označení se uvádí jen v dokumentaci skutečného provedení, vybavení se vyjadřuje zvlášť",
+   "údaje a–e stačí pro studie a dokumenty; pro zadání stavby se uvádí úplné označení; vybavení neuvedené v označení se vyjadřuje zvlášť",
+   "pro studie i zadání stavby stačí druh konstrukce a úhel odbočení (údaje a, c); ostatní vybavení se vyjadřuje zvlášť"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Značení a–e pro studie a dokumenty; pro zadání stavby úplné označení (a–n); vybavení neuvedené označením vyjádřeno zvlášť."
+ },
+ {
+  "id": "vy-t13",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla",
+  "q": "Co všechno patří do odpovědi na „Popište opornici“?",
+  "moznosti": [
+   "kolejnice zvonového průřezu z kvalitnější oceli; nižší než jazyk; v místě přilehnutí jazyka ve sklonu 1:20; děrovaná pro táhla",
+   "kolejnice obvyklého průřezu, ale jiné délky; v místě přilehnutí jazyka ve sklonu 3:1; děrovaná pro připevnění jazyka",
+   "kolejnice obvyklého průřezu i délky; uložena na kluzných stoličkách; v kořeni upevněna čepově / pérově k jazyku",
+   "speciální profil upevněný na pojížděné kolejnici; leží naproti srdcovce; v místě přilehnutí jazyka ve sklonu 3:1"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Opornice – kolejnice obvyklého průřezu, jiná délka; v místě přilehnutí jazyka ve sklonu 3:1; děrovaná pro připevnění jazyka. (Zvonový průřez a kluzné stoličky = jazyk; speciální profil naproti srdcovce = přídržnice.)"
+ },
+ {
+  "id": "vy-t14",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla",
+  "q": "Který popis jazyků je úplný a správný?",
+  "moznosti": [
+   "sečné, tečné, parabolické, přímkové; běžná ocel, vyšší než opornice, zvonový průřez; kluzné stoličky; v kořeni svařen; průřez se příčně neoslabuje",
+   "sečné a tečné; kvalitnější ocel, nižší než opornice, zvonový průřez; pevně upevněn k pražcům; v kořeni čepově / pérově; průřez se příčně oslabuje",
+   "sečné, tečné, parabolické, přímkové; kvalitnější ocel, nižší než opornice, zvonový průřez; kluzné stoličky; v kořeni čepově / pérově; průřez se příčně neoslabuje",
+   "sečné, tečné, parabolické, přímkové; kvalitnější ocel, nižší než opornice, zvonový průřez; kluzné stoličky; v kořeni čepově / pérově; průřez se u současných k-cí příčně oslabuje"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Jazyky: sečné, tečné, parabolické, přímkové; kvalitnější ocel, nižší než opornice, zvonový průřez; volně po kluzných stoličkách; v kořeni čepově / pérově; u současných k-cí se průřez příčně neoslabuje."
+ },
+ {
+  "id": "vy-t15",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla",
+  "q": "Které tvrzení o přídržnici je NESPRÁVNÉ?",
+  "moznosti": [
+   "Přídržnice musí být naproti srdcovce, u protilehlé kolejnice (na druhém kolejnicovém pásu).",
+   "Přídržnice má speciální profil a je upevněna na pojížděné kolejnici protilehlé k srdcovce.",
+   "Přídržnicí je nuceně vedeno druhé dvojkolí, aby kolo nenajelo na hrot srdcovkového klínu.",
+   "Přídržnice je na stejném kolejnicovém pásu jako srdcovka, aby přímo chránila její hrot."
+  ],
+  "spravne": 3,
+  "vysvetleni": "Přídržnice musí být NAPROTI srdcovce – u protilehlých kolejnic, speciální profil, upevněna na pojížděné kolejnici; vede dvojkolí nuceně."
+ },
+ {
+  "id": "vy-t16",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla",
+  "q": "Jaké je rozdělení jednoduchých srdcovek podle konstrukce (úplný výčet)?",
+  "moznosti": [
+   "montované z válcovaných profilů; montované s litým středem srdcovky; lité srdcovky; svařované srdcovky; srdcovky s pohyblivými částmi",
+   "montované z válcovaných profilů; montované s litými srdcovkovými klíny; lité srdcovky; dvojité srdcovky; přímé a obloukové srdcovky",
+   "přímé a obloukové; montované z válcovaných profilů; montované s litými klíny; lité; svařované z kolenových kolejnic; s pohyblivými hroty",
+   "montované – z válcovaných profilů / s litými srdcovkovými klíny / s litým středem srdcovky; lité srdcovky; srdcovky s pohyblivými částmi"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Jednoduché srdcovky podle konstrukce: montované – válcované profily; montované – lité srdcovkové klíny; montované – litý střed srdcovky; lité srdcovky; srdcovky s pohyblivými částmi."
+ },
+ {
+  "id": "vy-t17",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla",
+  "q": "Které tvrzení o výhybkových pražcích je NESPRÁVNÉ?",
+  "moznosti": [
+   "Délka výhybkových pražců je odstupňovaná po 10 cm podle polohy ve výhybce.",
+   "Vzdálenost výhybkových pražců je 600–550 mm a pražce tvoří speciální sadu.",
+   "Ocelové výhybkové pražce se hodí pro koleje se zabezpečovacími kolejovými obvody, protože jsou odizolované.",
+   "Výhybkové pražce mají vějířovité uspořádání a pro každý typ výhybky se dodávají speciální sady pražců různých délek."
+  ],
+  "spravne": 2,
+  "vysvetleni": "Ocelové pražce NESMÍ být použity pro koleje se zabezpečovacími kolejovými obvody – jsou neodizolované. Ostatní platí."
+ },
+ {
+  "id": "vy-t18",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla",
+  "q": "Porovnejte jednoduchou a dvojitou srdcovku. Které tvrzení je správné?",
+  "moznosti": [
+   "jednoduchá: ostrý úhel, 1 srdcovkový klín, 2 křídlové kolejnice; dvojitá: tupý úhel, 2 srdcovkové klíny, kolenová kolejnice",
+   "jednoduchá: tupý úhel, 1 srdcovkový klín, 2 křídlové kolejnice; dvojitá: ostrý úhel, 2 srdcovkové klíny, kolenová kolejnice",
+   "jednoduchá: ostrý úhel, 2 srdcovkové klíny, kolenová kolejnice; dvojitá: tupý úhel, 1 srdcovkový klín, 2 křídlové kolejnice",
+   "jednoduchá: ostrý úhel, 1 srdcovkový klín, 2 křídlové kolejnice, bez přídržnice; dvojitá: tupý úhel, 2 klíny, bez přídržnice"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Jednoduchá – PH se kříží pod ostrým úhlem, 1 klín, 2 křídlové kolejnice, přídržnice. Dvojitá – tupý úhel, 2 klíny, kolenová kolejnice, přídržnice (kolejové křižovatky, křižovatkové výhybky)."
+ },
+ {
+  "id": "vy-t19",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 4 – Výměnové části, geometrické uspořádání jazyků. Jednoduché a dvojité srdcovky",
+  "q": "Co všechno patří mezi části výměny?",
+  "moznosti": [
+   "jazyky, opornice, přestavník, přestavná táhla, výměnový závěr, výměnové návěstidlo",
+   "jazyky, opornice, přídržnice, přestavník, přestavná táhla, výměnový závěr, křídlové kolejnice",
+   "jazyky, opornice, srdcovkový klín, přestavná táhla, výměnový závěr, výměnové návěstidlo",
+   "jazyky, přestavník, přestavná táhla, kolenová kolejnice, výměnový závěr, výměnové návěstidlo"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Části výměny: jazyky, opornice, přestavník, přestavná táhla, výměnový závěr, výměnové návěstidlo. Přídržnice, křídlové kolejnice, klín a kolenová kolejnice patří k srdcovce."
+ },
+ {
+  "id": "vy-t20",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 4 – Výměnové části, geometrické uspořádání jazyků. Jednoduché a dvojité srdcovky",
+  "q": "Jaká je funkce výměnového závěru a jaké jsou jeho druhy?",
+  "moznosti": [
+   "vede druhé dvojkolí nuceně přes srdcovku (jako přídržnice); druhy hákový, čelisťový, rybinový",
+   "zajišťuje dokonalé přitlačení jazyků k opornicím; druhy čepový, pérový, hákový, rybinový",
+   "zajišťuje dokonalé přitlačení jazyků k opornicím; druhy hákový, čelisťový, rybinový",
+   "přestavuje jazyky z jedné krajní polohy do druhé; druhy montovaný, litý, rybinový"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Výměnový závěr zajišťuje dokonalé přitlačení jazyků k opornicím; je hákový, čelisťový nebo rybinový. Čepově/pérově se upevňuje kořen jazyka; přestavování obstarává přestavník."
+ },
+ {
+  "id": "vy-t21",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 4 – Výměnové části, geometrické uspořádání jazyků. Jednoduché a dvojité srdcovky",
+  "q": "Které typy jednoduchých srdcovek jsou uvedeny ve výhybkách 4 (úplný výčet)?",
+  "moznosti": [
+   "VARIO, montovaná, zkrácený MONOBLOK, INSERT, kolenová",
+   "montovaná, MONOBLOK, zkrácený MONOBLOK, INSERT, dvojitá",
+   "VARIO, litá, MONOBLOK, zkrácený MONOBLOK, zvonová",
+   "VARIO, montovaná, MONOBLOK, zkrácený MONOBLOK, INSERT"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Jednoduchá srdcovka – typy VARIO, montovaná, MONOBLOK (výbuch), zkrácený MONOBLOK, INSERT."
+ },
+ {
+  "id": "vy-t22",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 4 – Výměnové části, geometrické uspořádání jazyků. Jednoduché a dvojité srdcovky",
+  "q": "Sečné vs. tečné uspořádání jazyků – co podle podkladů platí?",
+  "moznosti": [
+   "současné poměrové (UIC 60, S49 2. gen.) mají tečné jazyky, stupňové sečné; transformace výhybky vyžaduje sečné uspořádání jazyků",
+   "sečné uspořádání jazyků mají jen stupňové výhybky, poměrové tečné; transformaci výhybky lze provést u jakéhokoli uspořádání jazyků i pražců",
+   "tečné a sečné jsou jediná dvě geometrická uspořádání jazyků; transformace výhybky vyžaduje sečné jazyky a kolmé pražce",
+   "současné poměrové (UIC 60, S49 2. gen.) i stupňové výhybky mají sečné jazyky; transformace výhybky vyžaduje tečné uspořádání jazyků"
+  ],
+  "spravne": 3,
+  "vysvetleni": "Geometrická uspořádání: sečné, tečné, parabolické, přímkové. Současné poměrové i stupňové výhybky – sečné. Podmínky transformace: tečné uspořádání jazyků a vějířovité uspořádání pražců."
+ },
+ {
+  "id": "vy-t23",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 4 – Výměnové části, geometrické uspořádání jazyků. Jednoduché a dvojité srdcovky",
+  "q": "Které tvrzení je NESPRÁVNÉ?",
+  "moznosti": [
+   "Jazyky jsou jedinou pohyblivou částí výměny (uspořádání sečné, tečné, parabolické, přímkové).",
+   "Dvojitá srdcovka nepotřebuje přídržnici, kolo vedou dva srdcovkové klíny a kolenová kolejnice.",
+   "U jednoduché srdcovky je druhé dvojkolí vedeno nuceným vedením pomocí přídržnice.",
+   "Dvojité srdcovky (PH se kříží pod tupým úhlem) se používají u kolejových křižovatek a křižovatkových výhybek."
+  ],
+  "spravne": 1,
+  "vysvetleni": "Dvojitá srdcovka má 2 srdcovkové klíny, kolenovou kolejnici A přídržnici. Ostatní tvrzení platí."
+ },
+ {
+  "id": "vy-t24",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+  "q": "Co všechno patří do základního rozdělení výhybkových spojení a rozvětvení?",
+  "moznosti": [
+   "odbočení do rovnoběžné koleje (kolejová spojka); kolejová křižovatka; dilatační zařízení; zhlaví",
+   "zhlaví; mateřská kolej; stromkové zhlaví; transformace jednoduché výhybky (pomocí úhlů, křivosti, tečen)",
+   "odbočení do rovnoběžné koleje (kolejová spojka); zhlaví; mateřská kolej; stromkové zhlaví",
+   "odbočení do rovnoběžné koleje (dvojitá výhybka); mateřská kolej; obloukové zhlaví"
+  ],
+  "spravne": 2,
+  "vysvetleni": "1) Odbočení do ∥ koleje – kolejová spojka; 2) zhlaví; 3) mateřská kolej; 4) stromkové zhlaví."
+ },
+ {
+  "id": "vy-t25",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+  "q": "Které požadavky na zhlaví jsou uvedeny úplně a správně?",
+  "moznosti": [
+   "co nejdelší kvůli plynulosti a výkonnosti; minimum výhybek bez ohledu na provoz; stejné užitečné délky všech kolejí; stejná rychlost do všech kolejí",
+   "nesmí omezovat plynulost, propustnost ani výkonnost; počet kolejí a výhybek dle provozu; co nejkratší; vyhovět návrhové rychlosti; minimum protisměrných oblouků",
+   "nesmí omezovat plynulost ani propustnost; co nejkratší; vždy stromkové uspořádání; maximum protisměrných oblouků kvůli zkrácení zhlaví; vyhovět návrhové rychlosti",
+   "nesmí omezovat propustnost ani výkonnost; počet výhybek co nejmenší bez ohledu na provoz; co nejkratší; výhybky číslovat od K po Z trati"
+  ],
+  "spravne": 1,
+  "vysvetleni": "Zhlaví nesmí omezovat plynulost, propustnost, výkonnost; počet kolejí a výhybek vyhovuje provozu; co nejkratší; vyhovět návrhové rychlosti; snaha o minimum protisměrných oblouků. Číslování od Z po K trati."
+ },
+ {
+  "id": "vy-t26",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+  "q": "Přiřaďte typ zhlaví k jeho charakteristice. Které přiřazení je správné?",
+  "moznosti": [
+   "nezkrácená mat. kolej – výrazné rozdíly užitečných délek, stejné rychlosti do všech kolejí; zkrácená – menší rozdíly, různé rychlosti; stromkové – stejné užitečné délky, mnoho protisměrných prvků",
+   "nezkrácená mat. kolej – menší rozdíly užitečných délek, různé rychlosti; zkrácená – výrazné rozdíly užitečných délek, stejné rychlosti do všech kolejí; stromkové – stejné užitečné délky, mnoho protisměrných prvků",
+   "nezkrácená mat. kolej – stejné užitečné délky, náročný výpočet i údržba; zkrácená – výrazné rozdíly užitečných délek, stejné rychlosti; stromkové – jednoduchá údržba, málo bočních rázů",
+   "nezkrácená mat. kolej – výrazné rozdíly užitečných délek, náročná údržba; zkrácená – stejné užitečné délky, různé rychlosti; stromkové – jednoduchý výpočet, stejné rychlosti, málo protisměrných prvků"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Nezkrácená: jednoduchá na výpočet, k-ci, údržbu; výrazné rozdíly užitečných délek; (někdy zbytečně) stejné rychlosti. Zkrácená: celkem jednoduchá; menší rozdíly; různé rychlosti dle potřeby. Stromkové: stejné užitečné délky; náročný výpočet; mnoho protisměrných prvků – boční rázy; náročná údržba."
+ },
+ {
+  "id": "vy-t27",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+  "q": "Které tvrzení o zhlaví je NESPRÁVNÉ?",
+  "moznosti": [
+   "Stromkové zhlaví je nejjednodušší na výpočet i údržbu, ale užitečné délky kolejí se výrazně liší.",
+   "Nezkrácená mateřská kolej je jednoduchá na výpočet, konstrukci i údržbu (náhradní díly).",
+   "Zkrácená mateřská kolej umožňuje různé rychlosti do jednotlivých kolejí podle potřeby.",
+   "Mateřská kolej může být přímá (zkrácená / nezkrácená) nebo oblouková s hlavní kolejí v přímé nebo v oblouku."
+  ],
+  "spravne": 0,
+  "vysvetleni": "Stromkové zhlaví má stejné užitečné délky, ale docela náročný výpočet, mnoho protisměrných prvků (boční rázy) a náročnou údržbu. Výrazné rozdíly délek má nezkrácená mateřská kolej."
+ },
+ {
+  "id": "vy-t28",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+  "q": "Co všechno patří do odpovědi na „Transformace jednoduché výhybky“?",
+  "moznosti": [
+   "podmínky: tečné uspořádání jazyků, vějířovité uspořádání pražců; zachovává se úhel odbočení a délka tečny; způsoby: pomocí úhlů, křivosti, tečen",
+   "podmínky: sečné uspořádání jazyků, kolmé uspořádání pražců; zachovává se poloměr odbočné větve a délka tečny; způsoby: pomocí úhlů, křivosti, tečen",
+   "podmínky: tečné uspořádání jazyků, vějířovité uspořádání pražců; zachovává se poloměr a délka jazyka; způsoby: pomocí úhlů a pořadnic",
+   "podmínky: tečné uspořádání jazyků; zachovává se úhel odbočení a osová vzdálenost kolejí; způsoby: pomocí křivosti, tečen a vzepětí (šípů) oblouku"
+  ],
+  "spravne": 0,
+  "vysvetleni": "Transformace – podmínky: tečné uspořádání jazyků, vějířovité uspořádání pražců; zachování úhlu odbočení a délky tečny; způsoby: 1) pomocí úhlů, 2) pomocí křivosti, 3) pomocí tečen."
+ },
+ {
+  "id": "vy-t29",
+  "okruh": "vyhybky",
+  "obt": "tezka",
+  "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+  "q": "Které tvrzení o kolejové spojce a mateřské koleji je správné?",
+  "moznosti": [
+   "pro propojení všech kolejí stačí jen pravé kolejové spojky (nelze nahradit dvojitou); mateřská kolej zajišťuje stejné užitečné délky všech kolejí",
+   "kolejovou spojku nelze nahradit dvojitou kolejovou spojkou; na mateřské koleji jsou výhybky vloženy vedle sebe, ne za sebou, a délky kolejí jsou stejné",
+   "pro propojení všech kolejí se skládají pravé i levé spojky (lze nahradit dvojitou); u mateřské koleje mají připojované koleje různé užitečné délky",
+   "kolejová spojka slouží ke křížení kolejí (jako křižovatka); mateřská kolej je vždy oblouková s hlavní kolejí v oblouku"
+  ],
+  "spravne": 2,
+  "vysvetleni": "Odbočení do ∥ koleje – jednoduchá kolejová spojka; pro propojení všech kolejí skládání pravých i levých spojek; může být nahrazena dvojitou. Mateřská kolej – výhybky vloženy za sebou; nevýhoda: různě dlouhé užitečné délky."
+ }
+]

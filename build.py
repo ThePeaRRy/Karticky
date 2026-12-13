@@ -5,6 +5,7 @@ karty, kviz = [], []
 for f in ['spodek','svrsek','vyhybky']:
     d = json.load(open(C/f'{f}.json', encoding='utf-8'))
     karty += d['karty']; kviz += d['kviz']
+    kviz += json.load(open(C/f'{f}_tezke.json', encoding='utf-8'))
 imgs = {}
 for k in karty:
     n = k.get('img')
