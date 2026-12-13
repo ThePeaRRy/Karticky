@@ -120,7 +120,7 @@ video{display:block;width:100%;border-radius:12px;background:#000;aspect-ratio:1
 const D = /*DATA*/null;
 const fkey = id => { const m = id.match(/^(sp|sv|vy)(\d+)/); return m ? (m[1]==='vy' ? 'vy'+(+m[2]) : m[1]+String(+m[2]).padStart(2,'0')) : ''; };
 const withImg = h => h.replace(/data-img="([^"]+)"/g, (_, n) => 'src="' + (D.img[n]||'') + '"');
-const BIG = D.karty.filter(k => /osnova/i.test(k.q)).map(k => ({id:'V-'+k.id, okruh:k.okruh, typ:'velka', otazka:k.otazka, q:k.otazka.replace(/^[^–]*–\s*/, ''), a:k.a, full: D.full[fkey(k.id)] || ''}));
+const BIG = D.karty.filter(k => /osnova/i.test(k.q)).map(k => ({id:'V-'+k.id, okruh:k.okruh, typ:'velka', otazka:k.otazka, q:k.otazka.replace(/^[^–]*–\s*/, ''), a:k.a, full: D.full[fkey(k.id)] || '', dulezite: !!(D.full[fkey(k.id)]||'').includes('ptase')}));
 const OBT = [['mix','Mix'],['tezke','Jen těžké a velké'],['velke','Jen velké otázky'],['lehke','Jen lehké']];
 const OKR = [['vse','Vše'],['spodek','Spodek'],['svrsek','Svršek'],['vyhybky','Výhybky'],['vstupni','Vstupní']];
 const KEY = 'zs2-karticky-v1';
@@ -134,6 +134,7 @@ const inOkr = x => S.okr === 'vse' || x.okruh === S.okr;
 let cur = null, shown = false, qcur = null, qans = null, hist = [], qhist = [];
 
 function pool(){
+  if ((S.kmode||'cele') === 'cele') return BIG.filter(k => inOkr(k));
   return D.karty.filter(k => inOkr(k) && (!S.jenNe || (S.box[k.id]||0) < 2) && (!S.jenDul || k.dulezite));
 }
 function pick(){
@@ -152,14 +153,14 @@ function meter(list){
 }
 function vKarty(){
   if (!cur || !pool().some(k => k.id === cur.id)) { cur = pick(); shown = false; }
-  const all = D.karty.filter(inOkr);
-  let h = chips() + `<div class="chips"><button class="chip" id="f-ne" aria-pressed="${S.jenNe}">Jen neumím</button><button class="chip" id="f-dul" aria-pressed="${S.jenDul}">Jen „na co se ptá“</button></div>` + meter(all);
+  const all = (S.kmode||'cele') === 'cele' ? BIG.filter(inOkr) : D.karty.filter(inOkr);
+  let h = chips() + `<div class="chips"><button class="chip" id="k-cele" aria-pressed="${(S.kmode||'cele')==='cele'}">Celé otázky</button><button class="chip" id="k-male" aria-pressed="${S.kmode==='male'}">Malé kartičky</button></div><div class="chips"><button class="chip" id="f-ne" aria-pressed="${S.jenNe}">Jen neumím</button><button class="chip" id="f-dul" aria-pressed="${S.jenDul}">Jen „na co se ptá“</button></div>` + meter(all);
   if (!cur) return app.innerHTML = h + '<p class="empty">Žádná kartička neodpovídá filtru. Všechno umíš, nebo vypni „Jen neumím“.</p>';
   const b = S.box[cur.id];
   const st = b === undefined ? 'nová' : ['neumím','neumím','umím','umím jistě'][Math.min(b,3)];
-  h += `<article class="card${cur.dulezite?' imp':''}"><div class="tag"><span>${esc(cur.otazka)}</span>${cur.dulezite?'<b>ptá se</b>':''}</div>
+  h += `<article class="card${cur.dulezite?' imp':''}"><div class="tag"><span>${esc(cur.typ==='velka' ? cur.otazka.split('–')[0].trim() : cur.otazka)}</span>${cur.dulezite?'<b>ptá se</b>':''}</div>
   <div class="reveal" id="rev" role="button" tabindex="0" aria-expanded="${shown}"><p class="q">${esc(cur.q)}</p>
-  ${shown ? `<div class="ans">${cur.a}${cur.img && D.img[cur.img] ? `<img alt="náčrt k otázce" src="${D.img[cur.img]}">` : ''}</div>` + (/osnova/i.test(cur.q) && D.full[fkey(cur.id)] ? `<details class="full"><summary>Celé vypracování</summary><div class="ans">${withImg(D.full[fkey(cur.id)])}</div></details>` : '') : '<span class="hint">Klepni pro odpověď</span>'}</div></article>
+  ${shown && cur.typ==='velka' ? `<div class="ans">${cur.full ? withImg(cur.full) : cur.a}</div>` : shown ? `<div class="ans">${cur.a}${cur.img && D.img[cur.img] ? `<img alt="náčrt k otázce" src="${D.img[cur.img]}">` : ''}</div>` + (/osnova/i.test(cur.q) && D.full[fkey(cur.id)] ? `<details class="full" open><summary>Celé vypracování</summary><div class="ans">${withImg(D.full[fkey(cur.id)])}</div></details>` : '') : '<span class="hint">Klepni pro odpověď</span>'}</div></article>
   ${shown ? '<div class="row"><button class="big b-no" id="b-no">Neumím</button><button class="big b-ok" id="b-ok">Umím</button></div>' : '<div class="row"><button class="ghost" id="b-back"'+(hist.length?'':' disabled')+'>Zpět</button><button class="big b-ok" id="b-show">Ukázat odpověď</button></div>'}
   <div class="sub"><span class="meter">Stav: ${st}</span><button class="ghost" id="b-skip">Přeskočit</button></div>`;
   app.innerHTML = h;
@@ -516,7 +517,8 @@ app.addEventListener('click', e => {
     case 'b-ok': grade(true); break;
     case 'b-no': grade(false); break;
     case 'b-skip': next(); break;
-    case 'b-back': { const id = hist.pop(); const k = D.karty.find(x => x.id === id); if (k) { cur = k; shown = false; render(); } break; }
+    case 'b-back': { const id = hist.pop(); const k = D.karty.concat(BIG).find(x => x.id === id); if (k) { cur = k; shown = false; render(); } break; }
+    case 'k-cele': case 'k-male': S.kmode = t.id.slice(2); save(); cur = null; render(); break;
     case 'f-ne': S.jenNe = !S.jenNe; save(); cur = null; render(); break;
     case 'f-dul': S.jenDul = !S.jenDul; save(); cur = null; render(); break;
     case 'q-next': qcur = qpick(); qans = null; qshow = false; render(); window.scrollTo(0,0); break;
