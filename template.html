@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Železniční stavby II – kartičky</title>
-<meta name="claude:search" content="Mobilní aplikace na učení ke zkoušce z železničních staveb: kartičky otázka a odpověď s hodnocením Umím a Neumím a kvíz s výběrem ze čtyř možností. Okruhy železniční spodek, svršek, výhybky a vstupní otázky, s filtry a přehledem, co už umíš. Flashcards, drill, opakování.">
+<meta name="claude:search" content="Mobilní aplikace na učení ke zkoušce z železničních staveb: kartičky otázka a odpověď s hodnocením Umím a Neumím a kvíz s výběrem ze čtyř možností a hra s padajícími kostkami, ve které mezi tahy vyskakují otázky. Okruhy železniční spodek, svršek, výhybky a vstupní otázky, s filtry a přehledem, co už umíš. Flashcards, drill, opakování.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -62,6 +62,17 @@ dialog::backdrop{background:#0007}
 .list details{background:var(--card);border-radius:12px;margin-bottom:8px;padding:0 14px}
 .list summary{padding:12px 0;font-weight:600;min-height:44px}
 .list .ans{padding-bottom:12px}
+.ghud{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px;font-size:14px;color:var(--mut)}
+.ghud b{font:800 24px Archivo,sans-serif;color:var(--ink)}
+.gwrap{position:relative;display:flex;justify-content:center}
+#gc{display:block;border-radius:10px;background:var(--rail);touch-action:none}
+.gpad{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:10px}
+.gpad button{border:0;border-radius:12px;min-height:54px;background:var(--chip);font:800 20px Archivo,sans-serif}
+.gpad #g-drop{background:var(--acc);color:#fff}
+.gover{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:10px}
+.gover .card{min-height:0;width:100%;max-height:100%;overflow:auto}
+.gq .q{font-size:19px}.gq .opt{padding:9px 12px;min-height:44px;font-size:15px}
+.ghelp{font-size:13px;color:var(--mut);margin-top:8px;text-align:center}
 @media(prefers-reduced-motion:no-preference){.card{animation:in .18s ease-out}@keyframes in{from{transform:translateY(6px);opacity:.4}}}
 </style>
 </head>
@@ -72,6 +83,7 @@ dialog::backdrop{background:#0007}
   <nav>
     <a href="#karticky" id="n-karticky">Kartičky</a>
     <a href="#kviz" id="n-kviz">Kvíz</a>
+    <a href="#hra" id="n-hra">Hra</a>
     <a href="#prehled" id="n-prehled">Přehled</a>
   </nav>
 </header>
@@ -165,15 +177,146 @@ function vPrehled(){
     <p style="margin-top:20px"><button class="ghost" id="reset">Smazat postup</button></p>
     <p class="meter">Postup se ukládá jen v tomto prohlížeči. ${D.karty.length} kartiček, ${D.kviz.length} kvízových otázek.</p>`;
 }
-function view(){ const h = location.hash.slice(1); return ['karticky','kviz','prehled'].includes(h) ? h : 'karticky'; }
+
+/* ---------- Hra: padající kostky s otázkami ---------- */
+const W = 10, H = 20;
+const SH = [[[1,1,1,1]],[[1,1],[1,1]],[[0,1,0],[1,1,1]],[[1,0,0],[1,1,1]],[[0,0,1],[1,1,1]],[[1,1,0],[0,1,1]],[[0,1,1],[1,1,0]]];
+const G = {run:false, over:false, board:null, p:null, score:0, lines:0, lvl:1, tick:0, acc:0, last:0, sinceQ:0, qTime:0, quiz:null, qa:null, raf:0, bonus:''};
+const QEVERY = 2, QTIME = 45000;
+function gNew(){
+  G.board = Array.from({length:H}, () => Array(W).fill(0));
+  G.score = 0; G.lines = 0; G.lvl = 1; G.sinceQ = 0; G.qTime = 0; G.over = false; G.quiz = null; G.qa = null; G.bonus = '';
+  G.p = gPiece(); G.next = gPiece(); G.run = true; G.last = performance.now(); G.acc = 0;
+  gLoop();
+}
+function gPiece(){ const i = Math.floor(Math.random()*SH.length); const m = SH[i].map(r => r.slice()); return {m, x: Math.floor((W - m[0].length)/2), y: -1 + (m.length===1?1:0), c: i+1}; }
+function gFits(m, x, y){
+  for (let r=0;r<m.length;r++) for (let c=0;c<m[r].length;c++) if (m[r][c]) {
+    const X = x+c, Y = y+r;
+    if (X<0 || X>=W || Y>=H) return false;
+    if (Y>=0 && G.board[Y][X]) return false;
+  }
+  return true;
+}
+function gRot(){ const m = G.p.m; const R = m[0].map((_,c) => m.map(r => r[c]).reverse()); for (const dx of [0,-1,1,-2,2]) if (gFits(R, G.p.x+dx, G.p.y)) { G.p.m = R; G.p.x += dx; return; } }
+function gMove(dx){ if (gFits(G.p.m, G.p.x+dx, G.p.y)) G.p.x += dx; }
+function gDown(){ if (gFits(G.p.m, G.p.x, G.p.y+1)) { G.p.y++; return true; } gLock(); return false; }
+function gDrop(){ let n=0; while (gFits(G.p.m, G.p.x, G.p.y+1)) { G.p.y++; n++; } G.score += n*2; gLock(); }
+function gLock(){
+  const {m,x,y,c} = G.p;
+  for (let r=0;r<m.length;r++) for (let k=0;k<m[r].length;k++) if (m[r][k]) { if (y+r < 0) { gEnd(); return; } G.board[y+r][x+k] = c; }
+  let cl = 0;
+  for (let r=H-1;r>=0;r--) if (G.board[r].every(v => v)) { G.board.splice(r,1); G.board.unshift(Array(W).fill(0)); cl++; r++; }
+  if (cl) { G.lines += cl; G.sinceQ += cl; G.score += [0,100,300,500,800][cl]*G.lvl; G.lvl = 1 + Math.floor(G.lines/8); }
+  G.p = G.next; G.next = gPiece();
+  if (!gFits(G.p.m, G.p.x, G.p.y)) { gEnd(); return; }
+  if ((S.gmode||'kus') === 'kus' || G.sinceQ >= QEVERY || G.qTime >= QTIME) gAsk();
+}
+function gEnd(){ G.run = false; G.over = true; cancelAnimationFrame(G.raf); if (G.score > (S.best||0)) { S.best = G.score; save(); } vHra(); }
+function gAsk(){
+  const q = qpick(); if (!q) return;
+  G.quiz = q; G.qa = null; G.sinceQ = 0; G.qTime = 0; G.run = false; cancelAnimationFrame(G.raf); vHra();
+}
+function gAnswer(i){
+  const q = G.quiz; G.qa = i; const ok = i === q.spravne;
+  const r = S.quiz[q.id] || [0,0,false]; S.quiz[q.id] = [r[0]+(ok?1:0), r[1]+1, ok]; save();
+  if (ok) {
+    G.score += 250 * G.lvl;
+    let k = -1; for (let r2=H-1;r2>=0;r2--) if (G.board[r2].some(v=>v)) { k = r2; break; }
+    if (k >= 0) { G.board.splice(H-1,1); G.board.unshift(Array(W).fill(0)); }
+    G.bonus = 'Správně: +' + (250*G.lvl) + ' bodů a spodní řada zmizela.';
+  } else G.bonus = 'Špatně. Správně je: ' + q.moznosti[q.spravne];
+  vHra();
+}
+function gResume(){ G.quiz = null; G.qa = null; G.run = true; G.last = performance.now(); vHra(); gLoop(); }
+function gPause(silent){ if (G.run) { G.run = false; cancelAnimationFrame(G.raf); G.paused = true; } else if (G.paused && !G.quiz && !G.over) { G.paused = false; G.run = true; G.last = performance.now(); gLoop(); } if (!silent) vHra(); }
+function gLoop(){
+  cancelAnimationFrame(G.raf);
+  const step = t => {
+    if (!G.run) return;
+    const dt = Math.min(t - G.last, 100); G.last = t; G.acc += dt; G.qTime += dt;
+    const speed = Math.max(110, 800 - (G.lvl-1)*70);
+    while (G.acc >= speed && G.run) { G.acc -= speed; gDown(); }
+    gDraw(); gHud();
+    if (G.run) G.raf = requestAnimationFrame(step);
+  };
+  G.raf = requestAnimationFrame(step);
+}
+function gHud(){ const e = document.getElementById('g-score'); if (e) { e.textContent = G.score; document.getElementById('g-meta').textContent = `řady ${G.lines} · úroveň ${G.lvl}` + ((S.gmode||'kus')==='kus' ? ' · otázka po každém dílku' : ` · otázka za ${Math.max(0,QEVERY-G.sinceQ)} ř. / ${Math.max(0,Math.ceil((QTIME-G.qTime)/1000))} s`); } }
+const GCOL = ['#e4c04a','#d6372b','#4fa3d1','#e8873a','#3f7fd6','#55b37a','#b569c9'];
+function gDraw(){
+  const cv = document.getElementById('gc'); if (!cv || !G.board) return;
+  const ctx = cv.getContext('2d'), s = cv.width / W, dpr = cv.width / cv.clientWidth;
+  ctx.clearRect(0,0,cv.width,cv.height);
+  ctx.strokeStyle = 'rgba(255,255,255,.06)'; ctx.lineWidth = 1;
+  for (let x=1;x<W;x++){ ctx.beginPath(); ctx.moveTo(x*s,0); ctx.lineTo(x*s,cv.height); ctx.stroke(); }
+  const cell = (x,y,c,ghost) => {
+    if (y < 0) return;
+    const X = x*s, Y = y*s, p = Math.max(1, s*0.06);
+    if (ghost) { ctx.strokeStyle = 'rgba(255,255,255,.35)'; ctx.lineWidth = 1.5*dpr; ctx.strokeRect(X+p+1, Y+p+1, s-2*p-2, s-2*p-2); return; }
+    ctx.fillStyle = GCOL[c-1]; ctx.fillRect(X+p, Y+p, s-2*p, s-2*p);
+    ctx.fillStyle = 'rgba(255,255,255,.28)'; ctx.fillRect(X+p, Y+p, s-2*p, s*0.16);
+    ctx.fillStyle = 'rgba(0,0,0,.22)'; ctx.fillRect(X+p, Y+s-p-s*0.14, s-2*p, s*0.14);
+    ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(X+s*0.26, Y+p, s*0.07, s-2*p); ctx.fillRect(X+s*0.67, Y+p, s*0.07, s-2*p);
+  };
+  G.board.forEach((r,y) => r.forEach((c,x) => c && cell(x,y,c)));
+  if (G.p && !G.over) {
+    let gy = G.p.y; while (gFits(G.p.m, G.p.x, gy+1)) gy++;
+    G.p.m.forEach((r,y) => r.forEach((c,x) => c && cell(G.p.x+x, gy+y, G.p.c, true)));
+    G.p.m.forEach((r,y) => r.forEach((c,x) => c && cell(G.p.x+x, G.p.y+y, G.p.c)));
+  }
+}
+function vHra(){
+  if (view() !== 'hra') return;
+  const avail = Math.min(app.clientWidth || 360, 720) - 32;
+  const hAvail = window.innerHeight - 330;
+  const s = Math.max(14, Math.floor(Math.min(avail/W, hAvail/H)));
+  let over = '';
+  if (G.quiz) {
+    const q = G.quiz;
+    over = `<div class="gover"><article class="card gq"><div class="tag"><span>Otázka · ${esc(OKR.find(o=>o[0]===q.okruh)?.[1]||'')}</span><b>správně = bonus</b></div><p class="q">${esc(q.q)}</p><div class="opts">` +
+      q.moznosti.map((m,i) => `<button class="opt${G.qa===null?'':(i===q.spravne?' ok':(i===G.qa?' no':''))}" data-gi="${i}" ${G.qa!==null?'disabled':''}>${esc(m)}</button>`).join('') + '</div>' +
+      (G.qa!==null ? `<p class="expl"><b>${esc(G.bonus)}</b> ${esc(q.vysvetleni||'')}</p><div class="row"><span></span><button class="big b-ok" id="g-go">Hrát dál</button></div>` : '') + '</article></div>';
+  } else if (!G.board || G.over) {
+    over = `<div class="gover"><article class="card"><p class="q">${G.over ? 'Konec hry' : 'Kostky s otázkami'}</p>
+      ${G.over ? `<p>Skóre <b>${G.score}</b> · řady ${G.lines} · rekord ${S.best||0}</p>` : `<p>Skládej kostky a mezi tahy odpovídej na otázky z kvízu. Správná odpověď dá body a smaže spodní řadu.</p>
+      <p><b>Otázka:</b></p><div class="chips"><button class="chip" id="g-m-kus" aria-pressed="${(S.gmode||'kus')==='kus'}">po každém dílku</button><button class="chip" id="g-m-rady" aria-pressed="${S.gmode==='rady'}">po ${QEVERY} řadách / ${QTIME/1000} s</button></div><p class="meter">Otázky se berou z okruhu vybraného v Kvízu. Rekord ${S.best||0}.</p>`}
+      <div class="row"><span></span><button class="big b-ok" id="g-start">${G.over ? 'Hrát znovu' : 'Začít hrát'}</button></div></article></div>`;
+  } else if (G.paused) {
+    over = `<div class="gover"><article class="card"><p class="q">Pauza</p><div class="row"><button class="ghost" id="g-new">Nová hra</button><button class="big b-ok" id="g-pause">Pokračovat</button></div></article></div>`;
+  }
+  app.innerHTML = `<div class="ghud"><span>Skóre <b id="g-score">${G.score}</b></span><span id="g-meta"></span></div>
+    <div class="gwrap"><canvas id="gc" width="${W*s*2}" height="${H*s*2}" style="width:${W*s}px;height:${H*s}px"></canvas>${over}</div>
+    <div class="gpad"><button id="g-rot" aria-label="Otočit">⟳</button><button id="g-l" aria-label="Doleva">←</button><button id="g-d" aria-label="Dolů">↓</button><button id="g-r" aria-label="Doprava">→</button><button id="g-drop" aria-label="Shodit">⤓</button></div>
+    <p class="ghelp">Na hrací ploše: klepnutí otočí, tah do strany posune, tah dolů shodí. <button class="ghost" id="g-pause" style="min-height:36px;margin-left:6px">${G.paused?'Pokračovat':'Pauza'}</button></p>`;
+  gDraw(); gHud();
+  const cv = document.getElementById('gc'); let t0 = null;
+  cv.addEventListener('pointerdown', e => { t0 = {x:e.clientX, y:e.clientY, mx:0}; });
+  cv.addEventListener('pointermove', e => { if (!t0 || !G.run) return; const dx = e.clientX - t0.x - t0.mx*s; if (Math.abs(dx) > s*0.9) { const d = Math.sign(dx); gMove(d); t0.mx += d; gDraw(); } });
+  cv.addEventListener('pointerup', e => { if (!t0 || !G.run) { t0 = null; return; } const dy = e.clientY - t0.y, dx = e.clientX - t0.x; if (dy > s*2.5 && Math.abs(dy) > Math.abs(dx)) gDrop(); else if (!t0.mx && Math.abs(dx) < 10 && Math.abs(dy) < 10) gRot(); t0 = null; gDraw(); });
+}
+
+function view(){ const h = location.hash.slice(1); return ['karticky','kviz','hra','prehled'].includes(h) ? h : 'karticky'; }
 function render(){
   const v = view();
-  for (const n of ['karticky','kviz','prehled']) { const a = document.getElementById('n-'+n); if (v===n) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); }
-  if (v === 'karticky') vKarty(); else if (v === 'kviz') vKviz(); else vPrehled();
+  for (const n of ['karticky','kviz','hra','prehled']) { const a = document.getElementById('n-'+n); if (v===n) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); }
+  if (v !== 'hra' && G.run) gPause(true);
+  if (v === 'karticky') vKarty(); else if (v === 'kviz') vKviz(); else if (v === 'hra') vHra(); else vPrehled();
 }
 app.addEventListener('click', e => {
   const t = e.target.closest('button,#rev'); if (!t) return;
   if (t.dataset.okr) { S.okr = t.dataset.okr; save(); cur = null; qcur = null; return render(); }
+  if (t.dataset.gi !== undefined) { if (G.qa === null) gAnswer(+t.dataset.gi); return; }
+  if (t.id && t.id.startsWith('g-')) {
+    const id = t.id;
+    if (id === 'g-start' || id === 'g-new') { G.paused = false; gNew(); vHra(); return; }
+    if (id === 'g-go') return gResume();
+    if (id === 'g-m-kus' || id === 'g-m-rady') { S.gmode = id.slice(4); save(); return vHra(); }
+    if (id === 'g-pause') return gPause();
+    if (!G.run) return;
+    if (id === 'g-rot') gRot(); else if (id === 'g-l') gMove(-1); else if (id === 'g-r') gMove(1); else if (id === 'g-d') { gDown(); G.score++; } else if (id === 'g-drop') gDrop();
+    return gDraw();
+  }
   if (t.dataset.i !== undefined && qans === null) {
     qans = +t.dataset.i; const ok = qans === qcur.spravne;
     const r = S.quiz[qcur.id] || [0,0,false]; S.quiz[qcur.id] = [r[0]+(ok?1:0), r[1]+1, ok]; save(); return render();
@@ -193,12 +336,19 @@ app.addEventListener('click', e => {
 document.getElementById('d-no').onclick = () => document.getElementById('dlg').close();
 document.getElementById('d-yes').onclick = () => { S.box = {}; S.quiz = {}; save(); document.getElementById('dlg').close(); render(); };
 document.addEventListener('keydown', e => {
+  if (view() === 'hra' && G.run) {
+    const k = e.key; if (['ArrowLeft','ArrowRight','ArrowDown','ArrowUp',' '].includes(k)) e.preventDefault();
+    if (k==='ArrowLeft') gMove(-1); else if (k==='ArrowRight') gMove(1); else if (k==='ArrowDown') gDown(); else if (k==='ArrowUp') gRot(); else if (k===' ') gDrop(); else if (k==='p') gPause();
+    return gDraw();
+  }
   if (view() !== 'karticky' || e.target.closest('input,textarea')) return;
   if (e.key === ' ' && !shown) { e.preventDefault(); shown = true; render(); }
   else if (shown && (e.key === 'ArrowRight' || e.key === '2')) grade(true);
   else if (shown && (e.key === 'ArrowLeft' || e.key === '1')) grade(false);
 });
 addEventListener('hashchange', render);
+addEventListener('resize', () => { if (view()==='hra') vHra(); });
+document.addEventListener('visibilitychange', () => { if (document.hidden && G.run) gPause(true); });
 render();
 }
 </script>
