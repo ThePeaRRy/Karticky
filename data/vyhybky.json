@@ -1,0 +1,924 @@
+{
+ "karty": [
+  {
+   "id": "vy1-01",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+   "q": "Osnova odpovědi: Výhybky 1",
+   "a": "<ul><li>výhybky a výhybkové konstrukce (výčet)</li><li>rozdělení výhybek: jednoduché / dvojité / křižovatkové</li><li>výhybkové konstrukce</li><li>popis úhlu odbočení: poměrový / stupňový</li><li>části: výměnová, střední, srdcovková</li><li>pojmy (bod odbočení, opornice, jazyk, srdcovka, přídržnice…)</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy1-02",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+   "q": "Co patří mezi výhybky a výhybkové konstrukce?",
+   "a": "<ul><li><b>výhybky</b> (odbočení)</li><li><b>kolejové spojky</b> (přechod)</li><li><b>kolejové křižovatky</b> (křížení kolejí)</li><li><b>dilatační zařízení</b></li><li><b>atypické konstrukce</b></li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy1-03",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+   "q": "Co jsou to výhybkové konstrukce (na rozdíl od výhybky)?",
+   "a": "Konstrukce, která má s výhybkou něco společného, ale <b>není to výhybka</b>: <ul><li>kolejové křižovatky</li><li>dvojité kolejové spojky</li><li>dilatační zařízení</li><li>atypické konstrukce</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy1-04",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+   "q": "Jak se dělí výhybky?",
+   "a": "<b>a) jednoduché</b> – v základním tvaru, obloukové, oboustranné, symetrické<br><b>b) dvojité</b><br><b>c) křižovatkové</b> – celé / poloviční, s vnitřními / vnějšími jazyky",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy1-05",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+   "q": "Jak se popisuje úhel odbočení výhybky?",
+   "a": "<ul><li><b>poměrově</b> – tangenta úhlu (např. 1:9)</li><li><b>stupňově</b> – ve stupních (<i>nově se nezřizují</i>)</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy1-06",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+   "q": "Z jakých částí se skládá výhybka?",
+   "a": "<b>výměnová část</b>, <b>střední část</b>, <b>srdcovková část</b>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy1-07",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 1 – Kolejové konstrukce, rozdělení. Výhybky, základní pojmy",
+   "q": "Vyjmenuj základní pojmy (popis výhybky).",
+   "a": "bod odbočení, jazyková opěrka, začátek výhybky, opornice, hrot jazyka, jazyk; konec výhybky, srdcovková kolejnice, křídlová kolejnice, srdcovka, <b>přídržnice</b> (musí být <b>naproti srdcovce</b>!), střední část.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy2-01",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek.",
+   "q": "Osnova odpovědi: Výhybky 2",
+   "a": "<ul><li>poměrové výhybky UIC 60 a S49 (původní × současné)</li><li>soustava stupňových výhybek</li><li>zkratky J, C, K, DKS + schematické značky</li><li>značení a)–n)</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy2-02",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek.",
+   "q": "Poměrové výhybky UIC 60 a S49 – původní vs. současné?",
+   "a": "<b>Původní:</b> S49 a R65, dřevěné pražce, podporované kolej. styky.<br><b>Současné</b> (UIC 60 a S49 2. generace): pražce z předpjatého betonu, svařené styky; sečné uspořádání jazyka, zkosený hrot; oblouková srdcovka.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy2-03",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek.",
+   "q": "Soustava stupňových výhybek – charakteristika?",
+   "a": "<b>sečné</b> uspořádání jazyků, <b>přímá</b> srdcovka",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy2-04",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek.",
+   "q": "Co znamenají zkratky J, C, K, DKS?",
+   "a": "<b>J</b> – výhybka<br><b>C</b> – křižovatková výhybka<br><b>K</b> – křižovatka<br><b>DKS</b> – dvojitá kolejová spojka",
+   "img": "vy2_1.jpg",
+   "dulezite": false
+  },
+  {
+   "id": "vy2-05",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek.",
+   "q": "Značení výhybek – položky a) až g)?",
+   "a": "a) druh k-ce (J, K, DKS, C, O, Obl-J, Obl-O, D)<br>b) soustava žel. svršku (UIC 60, S49 jen číslo; R65, S49 1. gen. – R65, S49)<br>c) úhel odbočení – poměrové 1:9<br>d) poloměr oblouku<br>e) typ výhybky – poměrová I, II<br>f) žlabový pražec – žl, žlp<br>g) směr odbočení – P/L",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy2-06",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 2 – Soustavy výhybek. Značení výhybek.",
+   "q": "Značení výhybek – položky h) až n)? K čemu slouží a–e?",
+   "a": "h) poloha stavěcího zařízení / spřáhla závěrů – p/l<br>i) druh závěru – ČZ, H, ZZ<br>j) druh pražců – b, d, oc<br>k) druh upevnění; l) typ srdcovky; m) vzdálenost os kolejí; n) doplňující info<br><i>a–e pro studie a dokumenty; pro zadání stavby úplné označení.</i>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy3-01",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla.",
+   "q": "Osnova odpovědi: Výhybky 3",
+   "a": "<ul><li><b>nakreslit výhybku a popsat části</b> (přídržnice naproti srdcovce!)</li><li>opornice</li><li>jazyky – geometrie, materiál, uložení</li><li>srdcovky jednoduché / dvojité + konstrukční typy</li><li>přídržnice</li><li>výhybkové pražce</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy3-02",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla.",
+   "q": "Opornice – charakteristika?",
+   "a": "kolejnice obvyklého průřezu, jiná délka; v místě přilehnutí jazyka ve sklonu <b>3:1</b>; děrovaná pro připevnění jazyka.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy3-03",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla.",
+   "q": "Jazyky – geometrie a konstrukce?",
+   "a": "<b>Geometrie:</b> sečné, tečné, parabolické, přímkové.<br>Kvalitnější ocel, <b>nižší než opornice</b>, zvonový průřez; volný pohyb po <b>kluzných stoličkách</b>; v kořeni upevněn <b>čepově / pérově</b>; u současných k-cí se průřez příčně neoslabuje.",
+   "img": "vy3_1.jpg",
+   "dulezite": false
+  },
+  {
+   "id": "vy3-04",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla.",
+   "q": "Jednoduchá vs. dvojitá srdcovka?",
+   "a": "<b>Jednoduchá</b> – pojížděné hrany se kříží pod <b>ostrým</b> úhlem; 1 srdcovkový klín, 2 křídlové kolejnice; druhé dvojkolí vedeno nuceně <b>přídržnicí</b>.<br><b>Dvojitá</b> – pojížděné hrany se kříží pod <b>tupým</b> úhlem.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy3-05",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla.",
+   "q": "Přídržnice – kde a jak?",
+   "a": "u protilehlých kolejnic (<b>naproti srdcovce</b>), speciální profil, upevněna na pojížděné kolejnici; chrání kolo před najetím na hrot srdcovky.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy3-06",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla.",
+   "q": "Rozdělení jednoduchých srdcovek podle konstrukce (Výhybky 3)?",
+   "a": "<ul><li>montované – válcované profily</li><li>montované – lité srdcovkové klíny</li><li>montované – litý střed srdcovky</li><li>lité srdcovky</li><li>srdcovky s pohyblivými částmi</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy3-07",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 3 – Konstrukce jednoduché výhybky, opornice, jazyky, srdcovky, výhybkové pražce, drobné kolejivo a upevňovadla.",
+   "q": "Výhybkové pražce – zásady?",
+   "a": "délka odstupňovaná po <b>10 cm</b>, vzdálenost <b>600–550 mm</b>; <b>vějířovité</b> uspořádání, speciální sady pražců; <b>ocelové</b> nesmí být u kolejí se zabezpečovacími kolejovými obvody (neodizolované).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy4-01",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 4 – Výměnové části, geometrické uspořádání jazyků. Jednoduché a dvojité srdcovky.",
+   "q": "Osnova odpovědi: Výhybky 4",
+   "a": "<ul><li>části výměny</li><li>výměnový závěr – druhy</li><li>geometrické uspořádání jazyků</li><li>jednoduchá srdcovka + <b>typy podle konstrukce</b></li><li>dvojitá srdcovka</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy4-02",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 4 – Výměnové části, geometrické uspořádání jazyků. Jednoduché a dvojité srdcovky.",
+   "q": "Z čeho se skládá výměna?",
+   "a": "jazyky, opornice, přestavník, přestavná táhla, výměnový závěr, výměnové návěstidlo",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy4-03",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 4 – Výměnové části, geometrické uspořádání jazyků. Jednoduché a dvojité srdcovky.",
+   "q": "Výměnový závěr – účel a druhy?",
+   "a": "zajišťuje dokonalé přitlačení jazyků k opornicím.<br>Druhy: <b>hákový, čelisťový, rybinový</b>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy4-04",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 4 – Výměnové části, geometrické uspořádání jazyků. Jednoduché a dvojité srdcovky.",
+   "q": "Geometrické uspořádání jazyků (jediná pohyblivá část)?",
+   "a": "<b>sečné, tečné, parabolické, přímkové</b>",
+   "img": "vy3_1.jpg",
+   "dulezite": false
+  },
+  {
+   "id": "vy4-05",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 4 – Výměnové části, geometrické uspořádání jazyků. Jednoduché a dvojité srdcovky.",
+   "q": "Jednoduchá srdcovka – složení a typy?",
+   "a": "1 srdcovkový klín, 2 křídlové kolejnice; druhé dvojkolí vedeno přídržnicí.<br><b>Typy:</b> VARIO, montovaná, MONOBLOK (výbuch), zkrácený MONOBLOK, INSERT",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy4-06",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 4 – Výměnové části, geometrické uspořádání jazyků. Jednoduché a dvojité srdcovky.",
+   "q": "Dvojitá srdcovka – složení a použití?",
+   "a": "<b>2 srdcovkové klíny</b>, kolenová kolejnice, přídržnice; použití u <b>kolejových křižovatek</b> a <b>křižovatkových výhybek</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy5-01",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+   "q": "Osnova odpovědi: Výhybky 5",
+   "a": "<ul><li>odbočení do ∥ koleje – kolejová spojka</li><li>zhlaví, mateřská kolej, stromkové zhlaví</li><li><b>výhody/nevýhody zhlaví</b></li><li>požadavky na zhlaví, číslování</li><li><b>transformace</b> – podmínky, zachování, způsoby</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy5-02",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+   "q": "Odbočení do rovnoběžné koleje?",
+   "a": "<b>jednoduchá kolejová spojka</b>; pro propojení všech kolejí skládání pravých i levých kolej. spojek; může být nahrazena <b>dvojitou</b>.",
+   "img": "vy5_1.jpg",
+   "dulezite": false
+  },
+  {
+   "id": "vy5-03",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+   "q": "Zhlaví a mateřská kolej – co to je?",
+   "a": "<b>Zhlaví</b> – výhybkové rozvětvení do 1/více kolejí, snaha o minimum protisměrných oblouků.<br><b>Mateřská kolej</b> – na ní za sebou vloženy výhybky; přímá (zkrácená / nezkrácená), oblouková s hl. kolejí v přímé / v oblouku; ⊖ různě dlouhé užitečné délky.<br><b>Stromkové zhlaví.</b>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy5-04",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+   "q": "Nezkrácená mateřská kolej – výhody/nevýhody?",
+   "a": "⊕ jednoduchá na výpočet, konstrukci i údržbu (náhradní díly)<br>⊖ výrazné rozdíly v užitečných délkách kolejí; (někdy zbytečně) stejné rychlosti do všech kolejí",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy5-05",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+   "q": "Zkrácená mateřská kolej – výhody/nevýhody?",
+   "a": "⊕ celkem jednoduchá na výpočet, konstrukci i údržbu; menší rozdíly v užitečných délkách; různé rychlosti do jednotlivých kolejí podle potřeby",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy5-06",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+   "q": "Stromkové zhlaví – výhody/nevýhody?",
+   "a": "⊕ stejné užitečné délky kolejí<br>⊖ docela náročný výpočet; mnoho protisměrných prvků – více bočních rázů; náročná údržba podle typu výhybek",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vy5-07",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+   "q": "Požadavky na zhlaví, číslování výhybek?",
+   "a": "nesmí omezovat plynulost, propustnost, výkonnost; počet kolejí a výhybek vyhovuje provozu; co nejkratší; vyhovět návrhové rychlosti.<br>Výhybky se číslují postupně <b>od Z po K trati</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vy5-08",
+   "okruh": "vyhybky",
+   "otazka": "Výhybky 5 – Výhybkové spojení a rozvětvení – základní rozdělení. Transformace jednoduché výhybky",
+   "q": "Transformace výhybky – podmínky, co se zachová, způsoby?",
+   "a": "<b>Podmínky:</b> tečné uspořádání jazyků, vějířovité pražce.<br><b>Zachování:</b> úhlu odbočení, délky tečny.<br><b>Způsoby:</b> 1) pomocí úhlů, 2) křivosti, 3) tečen.<br>Ohnutá výhybka: 1/R<sub>1</sub> = 1/R ± 1/R<sub>2</sub>. [pozn.: vzorec z poznámek R<sub>1</sub> = (R + R<sub>2</sub> − t²)/(R + R<sub>2</sub>) – ověř, rozměrově nesedí]",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "vs-01",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Pražcová kotva?",
+   "a": "brání pohybu v příčném směru",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-02",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Kdy je nejnižší modul přetvárnosti?",
+   "a": "na jaře",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-03",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "J 1:12-600 (J60-1:14-760) – co je 600 (760)?",
+   "a": "poloměr odbočné větve [m]",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-04",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Úhel odbočení výhybky 1:11-300?",
+   "a": "tg α = 1:11",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-05",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Co znamená dvojčíslí v 49E1 (60E2)?",
+   "a": "hmotnost ≈ 49 (60) kg/m",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-06",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Jak se určuje modul přetvárnosti zemní pláně?",
+   "a": "statickou zatěžovací zkouškou",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-07",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Jak se nazývají pohyblivé kolejnice ve výhybce?",
+   "a": "<b>jazyky</b> (výměna); srdcovka je místo křížení kolejnic. [pozn.: podklad uvádí „srdcovka“ – správně jazyky]",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-08",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Část výhybky, kde se kříží kolejnice?",
+   "a": "srdcovka",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-09",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Co chrání kolo před najetím na hrot srdcovky?",
+   "a": "přídržnice (naproti srdcovce)",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-10",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Upínací teplota BK?",
+   "a": "17–23 °C",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-11",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Části bezstykové koleje?",
+   "a": "střední část + 2× dýchající konec",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-12",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Min. délka BK s plným napětím ve střední části?",
+   "a": "150 m",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-13",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Kolik je typů pražcového podloží?",
+   "a": "6 typů",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-14",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Nejnižší stupeň stability svahu?",
+   "a": "1,2 (musí být > 1)",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-15",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Stupně geotechnického průzkumu?",
+   "a": "předběžný, podrobný, doplňkový",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "vs-16",
+   "okruh": "vstupni",
+   "otazka": "Vstupní otázky",
+   "q": "Co odděluje svršek a spodek?",
+   "a": "PTŽS – pláň tělesa železničního spodku",
+   "img": null,
+   "dulezite": false
+  }
+ ],
+ "kviz": [
+  {
+   "id": "vy-k01",
+   "okruh": "vyhybky",
+   "q": "Které z následujících NENÍ výhybková konstrukce (je to výhybka)?",
+   "moznosti": [
+    "jednoduchá výhybka",
+    "kolejová křižovatka",
+    "dvojitá kolejová spojka",
+    "dilatační zařízení"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Výhybkové konstrukce: kolejové křižovatky, DKS, dilatační zařízení, atypické k-ce."
+  },
+  {
+   "id": "vy-k02",
+   "okruh": "vyhybky",
+   "q": "Jak se popisuje úhel odbočení u poměrových výhybek?",
+   "moznosti": [
+    "tangentou úhlu (např. 1:9)",
+    "ve stupních",
+    "sinem úhlu",
+    "poloměrem odbočné větve"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Poměrové – tangenta úhlu; stupňové – ve stupních (nově se nezřizují)."
+  },
+  {
+   "id": "vy-k03",
+   "okruh": "vyhybky",
+   "q": "Z jakých částí se skládá výhybka?",
+   "moznosti": [
+    "výměnová, přechodová, koncová",
+    "jazyková, opornicová, pražcová",
+    "výměnová, střední, srdcovková",
+    "střední část + 2× dýchající konec"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Části: výměnová část, střední část, srdcovková část."
+  },
+  {
+   "id": "vy-k04",
+   "okruh": "vyhybky",
+   "q": "Co znamená zkratka C?",
+   "moznosti": [
+    "křižovatka",
+    "křižovatková výhybka",
+    "dvojitá kolejová spojka",
+    "výhybka"
+   ],
+   "spravne": 1,
+   "vysvetleni": "J – výhybka, C – křižovatková výhybka, K – křižovatka, DKS – dvojitá kolejová spojka."
+  },
+  {
+   "id": "vy-k05",
+   "okruh": "vyhybky",
+   "q": "Co znamená zkratka DKS?",
+   "moznosti": [
+    "dvojitá křižovatková srdcovka",
+    "dvojitá kolejová spojka",
+    "dilatační kolejové spojení",
+    "dvojitá křižovatka"
+   ],
+   "spravne": 1,
+   "vysvetleni": "DKS – dvojitá kolejová spojka."
+  },
+  {
+   "id": "vy-k06",
+   "okruh": "vyhybky",
+   "q": "Jaké uspořádání jazyků a srdcovku mají stupňové výhybky?",
+   "moznosti": [
+    "tečné jazyky, oblouková srdcovka",
+    "sečné jazyky, přímá srdcovka",
+    "sečné jazyky, oblouková srdcovka",
+    "parabolické jazyky, přímá srdcovka"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Soustava stupňových výhybek – sečné uspořádání jazyků, přímá srdcovka."
+  },
+  {
+   "id": "vy-k07",
+   "okruh": "vyhybky",
+   "q": "Jakou srdcovku mají současné poměrové výhybky UIC 60 a S49 2. generace?",
+   "moznosti": [
+    "obloukovou",
+    "přímou",
+    "dvojitou",
+    "s pohyblivým hrotem vždy"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Současné: pražce z předpjatého betonu, svařené styky, sečné uspořádání jazyka, zkosený hrot, oblouková srdcovka."
+  },
+  {
+   "id": "vy-k08",
+   "okruh": "vyhybky",
+   "q": "V jakém sklonu je opornice v místě přilehnutí jazyka?",
+   "moznosti": [
+    "3:1",
+    "1:20",
+    "1:40",
+    "1:9"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Opornice je v místě přilehnutí jazyka ve sklonu 3:1."
+  },
+  {
+   "id": "vy-k09",
+   "okruh": "vyhybky",
+   "q": "Jaký je jazyk ve srovnání s opornicí?",
+   "moznosti": [
+    "vyšší, z běžné oceli",
+    "stejně vysoký, stejný průřez",
+    "nižší, z běžné oceli, průřez se příčně oslabuje",
+    "nižší, z kvalitnější oceli, zvonový průřez"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Jazyk – kvalitnější ocel, nižší než opornice, zvonový průřez."
+  },
+  {
+   "id": "vy-k10",
+   "okruh": "vyhybky",
+   "q": "Jak je upevněn jazyk v kořeni?",
+   "moznosti": [
+    "čepově / pérově",
+    "svarem",
+    "šrouby k pražci",
+    "přídržnicí"
+   ],
+   "spravne": 0,
+   "vysvetleni": "V kořeni jazyk upevněn čepově / pérově; jinak volný pohyb po kluzných stoličkách."
+  },
+  {
+   "id": "vy-k11",
+   "okruh": "vyhybky",
+   "q": "Pod jakým úhlem se kříží pojížděné hrany u dvojité srdcovky?",
+   "moznosti": [
+    "pod tupým úhlem",
+    "pod ostrým úhlem",
+    "pod pravým úhlem",
+    "nekříží se"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Jednoduchá – ostrý úhel; dvojitá – tupý úhel."
+  },
+  {
+   "id": "vy-k12",
+   "okruh": "vyhybky",
+   "q": "Kde musí být umístěna přídržnice?",
+   "moznosti": [
+    "naproti srdcovce",
+    "u jazyků",
+    "za koncem výhybky",
+    "u přestavníku"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Přídržnice musí být naproti srdcovce – u protilehlé kolejnice."
+  },
+  {
+   "id": "vy-k13",
+   "okruh": "vyhybky",
+   "q": "Po kolika cm se odstupňovává délka výhybkových pražců?",
+   "moznosti": [
+    "5 cm",
+    "10 cm",
+    "25 cm",
+    "50 cm"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Délka odstupňovaná po 10 cm, vzdálenost 600–550 mm."
+  },
+  {
+   "id": "vy-k14",
+   "okruh": "vyhybky",
+   "q": "Proč nesmí být ocelové výhybkové pražce u kolejí se zabezpečovacími kolejovými obvody?",
+   "moznosti": [
+    "jsou příliš lehké",
+    "jsou neodizolované",
+    "nemají vějířovité uspořádání",
+    "korodují"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Ocelové pražce nesmí být použity pro koleje se zabezpečovacími kolejovými obvody – neodizolované."
+  },
+  {
+   "id": "vy-k15",
+   "okruh": "vyhybky",
+   "q": "Který z uvedených NENÍ druh výměnového závěru?",
+   "moznosti": [
+    "pérový",
+    "hákový",
+    "čelisťový",
+    "rybinový"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Výměnový závěr: hákový, čelisťový, rybinový."
+  },
+  {
+   "id": "vy-k16",
+   "okruh": "vyhybky",
+   "q": "Co NEPATŘÍ mezi typy jednoduchých srdcovek?",
+   "moznosti": [
+    "VARIO",
+    "zvonová",
+    "MONOBLOK",
+    "INSERT"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Typy: VARIO, montovaná, MONOBLOK, zkrácený MONOBLOK, INSERT."
+  },
+  {
+   "id": "vy-k17",
+   "okruh": "vyhybky",
+   "q": "Co má dvojitá srdcovka?",
+   "moznosti": [
+    "1 srdcovkový klín, 2 křídlové kolejnice",
+    "jen jazyky a opornice",
+    "2 křídlové kolejnice bez přídržnice",
+    "2 srdcovkové klíny, kolenovou kolejnici, přídržnici"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Dvojitá – 2 srdcovkové klíny, kolenová kolejnice, přídržnice; kolejové křižovatky, křižovatkové výhybky."
+  },
+  {
+   "id": "vy-k18",
+   "okruh": "vyhybky",
+   "q": "Výhodou stromkového zhlaví je:",
+   "moznosti": [
+    "jednoduchý výpočet",
+    "stejné užitečné délky kolejí",
+    "málo protisměrných prvků",
+    "snadná údržba"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Stromkové zhlaví: stejné užitečné délky; ale náročný výpočet, mnoho protisměrných prvků, náročná údržba."
+  },
+  {
+   "id": "vy-k19",
+   "okruh": "vyhybky",
+   "q": "Co se při transformaci výhybky zachovává?",
+   "moznosti": [
+    "poloměr odbočné větve",
+    "délka jazyka a poloměr",
+    "osová vzdálenost kolejí",
+    "úhel odbočení a délka tečny"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Podmínky: tečné jazyky, vějířovité pražce; zachování úhlu odbočení a délky tečny."
+  },
+  {
+   "id": "vy-k20",
+   "okruh": "vyhybky",
+   "q": "Nevýhoda nezkrácené mateřské koleje?",
+   "moznosti": [
+    "náročný výpočet",
+    "mnoho bočních rázů",
+    "výrazné rozdíly v užitečných délkách kolejí",
+    "náročná údržba"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Nezkrácená: jednoduchá na výpočet, k-ci i údržbu, ale výrazné rozdíly v užitečných délkách."
+  },
+  {
+   "id": "vs-k01",
+   "okruh": "vstupni",
+   "q": "Pražcová kotva?",
+   "moznosti": [
+    "brání pohybu v příčném směru",
+    "brání pohybu v podélném směru",
+    "zvyšuje svislou tuhost koleje",
+    "zajišťuje rozchod koleje"
+   ],
+   "spravne": 0,
+   "vysvetleni": "brání pohybu v příčném směru"
+  },
+  {
+   "id": "vs-k02",
+   "okruh": "vstupni",
+   "q": "Kdy je nejnižší modul přetvárnosti?",
+   "moznosti": [
+    "v létě",
+    "na jaře",
+    "na podzim",
+    "v zimě"
+   ],
+   "spravne": 1,
+   "vysvetleni": "na jaře"
+  },
+  {
+   "id": "vs-k03",
+   "okruh": "vstupni",
+   "q": "J 1:12-600 (J60-1:14-760) – co je 600 (760)?",
+   "moznosti": [
+    "délka výhybky [mm]",
+    "délka jazyka [mm]",
+    "poloměr přímé větve [m]",
+    "poloměr odbočné větve [m]"
+   ],
+   "spravne": 3,
+   "vysvetleni": "poloměr odbočné větve [m]"
+  },
+  {
+   "id": "vs-k04",
+   "okruh": "vstupni",
+   "q": "Úhel odbočení výhybky 1:11-300?",
+   "moznosti": [
+    "α = 11°",
+    "sin α = 1:11",
+    "tg α = 1:11",
+    "α = 1/300 rad"
+   ],
+   "spravne": 2,
+   "vysvetleni": "tg α = 1:11"
+  },
+  {
+   "id": "vs-k05",
+   "okruh": "vstupni",
+   "q": "Co znamená dvojčíslí v 49E1 (60E2)?",
+   "moznosti": [
+    "výška kolejnice v mm",
+    "šířka paty v mm",
+    "hmotnost ≈ 49 (60) kg/m",
+    "rok zavedení profilu"
+   ],
+   "spravne": 2,
+   "vysvetleni": "hmotnost ≈ 49 (60) kg/m"
+  },
+  {
+   "id": "vs-k06",
+   "okruh": "vstupni",
+   "q": "Jak se určuje modul přetvárnosti zemní pláně?",
+   "moznosti": [
+    "dynamickou penetrací",
+    "statickou zatěžovací zkouškou",
+    "laboratorní zkouškou zrnitosti",
+    "Proctorovou zkouškou"
+   ],
+   "spravne": 1,
+   "vysvetleni": "statickou zatěžovací zkouškou"
+  },
+  {
+   "id": "vs-k07",
+   "okruh": "vstupni",
+   "q": "Jak se nazývají pohyblivé kolejnice ve výhybce?",
+   "moznosti": [
+    "srdcovka",
+    "jazyky (výměna)",
+    "přídržnice",
+    "křídlové kolejnice"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Pohyblivé části výhybky jsou jazyky (výměna); srdcovka je místo křížení kolejnic."
+  },
+  {
+   "id": "vs-k08",
+   "okruh": "vstupni",
+   "q": "Část výhybky, kde se kříží kolejnice?",
+   "moznosti": [
+    "výměna",
+    "přídržnice",
+    "srdcovka",
+    "jazyková opěrka"
+   ],
+   "spravne": 2,
+   "vysvetleni": "srdcovka"
+  },
+  {
+   "id": "vs-k09",
+   "okruh": "vstupni",
+   "q": "Co chrání kolo před najetím na hrot srdcovky?",
+   "moznosti": [
+    "přídržnice (naproti srdcovce)",
+    "opornice",
+    "křídlová kolejnice",
+    "výměnový závěr"
+   ],
+   "spravne": 0,
+   "vysvetleni": "přídržnice (naproti srdcovce)"
+  },
+  {
+   "id": "vs-k10",
+   "okruh": "vstupni",
+   "q": "Upínací teplota BK?",
+   "moznosti": [
+    "17–23 °C",
+    "0–10 °C",
+    "25–35 °C",
+    "10–15 °C"
+   ],
+   "spravne": 0,
+   "vysvetleni": "17–23 °C"
+  },
+  {
+   "id": "vs-k11",
+   "okruh": "vstupni",
+   "q": "Části bezstykové koleje?",
+   "moznosti": [
+    "výměnová, střední a srdcovková část",
+    "střední část + 2× dilatační zařízení",
+    "dýchající konec + 2× střední část",
+    "střední část + 2× dýchající konec"
+   ],
+   "spravne": 3,
+   "vysvetleni": "střední část + 2× dýchající konec"
+  },
+  {
+   "id": "vs-k12",
+   "okruh": "vstupni",
+   "q": "Min. délka BK s plným napětím ve střední části?",
+   "moznosti": [
+    "150 m",
+    "50 m",
+    "100 m",
+    "300 m"
+   ],
+   "spravne": 0,
+   "vysvetleni": "150 m"
+  },
+  {
+   "id": "vs-k13",
+   "okruh": "vstupni",
+   "q": "Kolik je typů pražcového podloží?",
+   "moznosti": [
+    "3 typy",
+    "4 typy",
+    "6 typů",
+    "8 typů"
+   ],
+   "spravne": 2,
+   "vysvetleni": "6 typů"
+  },
+  {
+   "id": "vs-k14",
+   "okruh": "vstupni",
+   "q": "Nejnižší stupeň stability svahu?",
+   "moznosti": [
+    "1,0",
+    "0,8",
+    "1,2 (musí být > 1)",
+    "2,0"
+   ],
+   "spravne": 2,
+   "vysvetleni": "1,2 (musí být > 1)"
+  },
+  {
+   "id": "vs-k15",
+   "okruh": "vstupni",
+   "q": "Stupně geotechnického průzkumu?",
+   "moznosti": [
+    "orientační, statický, dynamický",
+    "vizuální, laboratorní, terénní",
+    "předběžný, podrobný, doplňkový",
+    "základní, rozšířený, kontrolní"
+   ],
+   "spravne": 2,
+   "vysvetleni": "předběžný, podrobný, doplňkový"
+  },
+  {
+   "id": "vs-k16",
+   "okruh": "vstupni",
+   "q": "Co odděluje svršek a spodek?",
+   "moznosti": [
+    "PTŽS – pláň tělesa železničního spodku",
+    "zemní pláň",
+    "kolejové lože",
+    "pražcové podloží"
+   ],
+   "spravne": 0,
+   "vysvetleni": "PTŽS – pláň tělesa železničního spodku"
+  }
+ ]
+}

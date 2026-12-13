@@ -1,0 +1,1246 @@
+{
+ "karty": [
+  {
+   "id": "sv01-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 1 – Kolejnice, výroba, tvary kolejnic, kolejnicová ocel.",
+   "q": "Svršek 1 – osnova odpovědi",
+   "a": "<ul><li>Žel. svršek – funkce, klasická × moderní kce</li><li>Funkce kolejnice</li><li>Tvary kolejnic (Vignolova, žlábková, bloková…), části hlava/stojina/pata</li><li>Hlava (R 13 / R 300), pata</li><li>Uložení v úklonu 1:20 / 1:40</li><li>Kolejnicová ocel a výroba</li><li>Zkoušky</li><li>Hmotnost 1 m z označení (60E2, 49E1)</li></ul>",
+   "img": "sv01_1.jpg",
+   "dulezite": true
+  },
+  {
+   "id": "sv01-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 1 – Kolejnice, výroba, tvary kolejnic, kolejnicová ocel.",
+   "q": "Co je železniční svršek a z čeho se skládá klasická konstrukce?",
+   "a": "Plní <b>nosnou a vodicí funkci</b> pro jízdu drážního vozidla.<br><b>Klasická kce:</b> kolejnice, kolejnicové podpory, drobné kolejivo, upevňovadla, kolejové lože.<br><b>Moderní kce:</b> bez kolejového lože.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv01-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 1 – Kolejnice, výroba, tvary kolejnic, kolejnicová ocel.",
+   "q": "Jaké jsou funkce kolejnice?",
+   "a": "<ul><li>přejímá kolové síly a roznáší je na podpory (příčné pražce)</li><li>vede dvojkolí, přenáší příčné síly</li><li>hladká jízdní dráha, přes <b>adhezi</b> přejímá brzdné a rozjezdové síly</li><li>zpětné vedení napájení na elektrizovaných tratích</li><li>součást kolejových obvodů zabezpečovacího zař.</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv01-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 1 – Kolejnice, výroba, tvary kolejnic, kolejnicová ocel.",
+   "q": "Jaké jsou tvary kolejnic a části kolejnice? Jak se pozná hmotnost 1 m?",
+   "a": "<b>Tvary:</b> Vignolova (širokopatní), spec. tvar pro výhybky, žlábková, bloková, jeřábová + jazykové a srdcovkové.<br><b>Části:</b> hlava, stojina, pata.<br><b>Hmotnost 1 m</b> → z označení: 60E2 ≈ 60 kg/m, 49E1 ≈ 49 kg/m.",
+   "img": "sv01_1.jpg",
+   "dulezite": true
+  },
+  {
+   "id": "sv01-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 1 – Kolejnice, výroba, tvary kolejnic, kolejnicová ocel.",
+   "q": "Popiš hlavu a patu kolejnice.",
+   "a": "<b>Hlava:</b> tvar dle okolku; zaoblení temeno–pojížděná hrana <b>R = 13 mm</b>, temeno <b>R = 300 mm</b>; boky v úklonu, pojížděná hrana téměř svislá.<br><b>Pata:</b> k upevnění k pražci/podkladnici; šířka vždy menší než výška (poměr 0,8–0,9).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv01-05",
+   "okruh": "svrsek",
+   "otazka": "Svršek 1 – Kolejnice, výroba, tvary kolejnic, kolejnicová ocel.",
+   "q": "Jak se kolejnice ukládá na podpory (úklon)?",
+   "a": "V úklonu <b>1:20 / 1:40</b>.<br>Ve výhybkách, kol. křižovatkách a spojkách <b>bez úklonu</b>; přechod pomocí <b>přechodových podkladnic</b>.<br>Bez úklonu i při vzdálenosti konc. styků &lt; 25 m (V ≤ 90 km/h) nebo &lt; 40 m (V &gt; 90 km/h).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv01-06",
+   "okruh": "svrsek",
+   "otazka": "Svršek 1 – Kolejnice, výroba, tvary kolejnic, kolejnicová ocel.",
+   "q": "Jak se vyrábí kolejnicová ocel a kolejnice?",
+   "a": "<b>Ocel:</b> surové železo → kyslíkový konvertor → přísady → odsíření → argon (strhává vodík) (R260).<br><b>Výroba:</b> kontinuální lití (dříve ingoty) → válcování → chladnutí, rovnání → řezání, vrtání → zkoušky → přejímka.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv01-07",
+   "okruh": "svrsek",
+   "otazka": "Svršek 1 – Kolejnice, výroba, tvary kolejnic, kolejnicová ocel.",
+   "q": "Jaké zkoušky kolejnic znáš?",
+   "a": "<b>Defektoskopické</b>;<br><b>vylučovací</b> – rázem, trhací, vločkovitosti;<br><b>průkazné</b> – Baumanova, Brinellova, ohybací, opotřebitelnosti, vrubová, leptací.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv02-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 2 – Délky kolejnic, dodávání a značení.",
+   "q": "Svršek 2 – osnova odpovědi",
+   "a": "<ul><li>Základní délky dle tvaru (25 m…)</li><li>Jinak dlouhé kolejnice – kde</li><li>Zkrácené pro oblouky N, A, B, C, D</li><li>Nejkratší 12,5 m; délky pro BK</li><li>Značení jakosti oceli (čárky)</li><li>Značení zkrácených kolejnic – otvory, barvy</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv02-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 2 – Délky kolejnic, dodávání a značení.",
+   "q": "Jaké jsou základní délky kolejnic?",
+   "a": "<b>S49, UIC 60:</b> 25 m<br><b>R65:</b> 20 a 25 m<br><b>T:</b> 25 a 30 m<br>Jinak dlouhé: přejezdy, mosty, tunely, kol. pole výhybek, přechod nové/staré koleje.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv02-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 2 – Délky kolejnic, dodávání a značení.",
+   "q": "Jaká je nejkratší kolejnice a jaké délky se dodávají pro bezstykovou kolej?",
+   "a": "Nejkratší kolejnice do stykování <b>12,5 m</b> (v normě = polovina základní délky).<br>Pro BK <b>36 a 75 m</b>; koridory (nevrtané) 25, 36 a 75 m.<br>Z přednášky: pro BK 75 m (110 a 120 m), <b>nevrtané</b>.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv02-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 2 – Délky kolejnic, dodávání a značení.",
+   "q": "Jak se značí zkrácené kolejnice pro oblouky?",
+   "a": "N 25,00; A 24,95; B 24,90; C 24,85; D 24,80 m.<br><ul><li>50 mm – 1 otvor – červená</li><li>100 mm – 2 – bílá</li><li>150 mm – 3 – zelená</li><li>200 mm – 4 – žlutá</li></ul>(otvory v mech. štítcích, barva na čele paty)",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv02-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 2 – Délky kolejnic, dodávání a značení.",
+   "q": "Jak se na kolejnici značí jakost oceli a výrobce?",
+   "a": "Barevná značka na hlavě čela; na stojině <b>vypuklá značka</b> výrobce a tvaru; číslo tavby.<br><b>R220</b> – 1 vodorovná čárka 50 mm<br><b>R260</b> – 2 vodorovné, horní poloviční délky<br><b>R320Cr</b> – 3 vodorovné čárky",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv03-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 3 – Ojetí kolejnic.",
+   "q": "Svršek 3 – osnova odpovědi",
+   "a": "<ul><li>Co je ojetí, na čem závisí tvar</li><li>Boční ojetí a převalky v obloucích</li><li>Míra ojetí – poměr tvrdosti kolo–kolejnice 1,2</li><li>Srovnané výškové ojetí h = h<sub>v</sub> + 0,4·s</li><li>Snížení ojetí – mazání</li><li>Životnost (500–700 mil. hrt)</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv03-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 3 – Ojetí kolejnic.",
+   "q": "Co je ojetí kolejnic a co vzniká v obloucích?",
+   "a": "Opotřebení <b>hlavy kolejnice</b>; tvar závisí na geometrii a konstrukci koleje.<br>V obloucích navíc <b>boční ojetí</b> a <b>převalky</b>: nákladní vlaky → nízká rychlost → přebytek převýšení → rozdlačení hlavy.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv03-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 3 – Ojetí kolejnic.",
+   "q": "Na čem závisí míra ojetí?",
+   "a": "Intenzita provozu, kvalita oceli, tvar kolejnice; poměr tvrdosti materiálu kolejnice a kol – optimum kolo–kolejnice <b>1,2</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv03-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 3 – Ojetí kolejnic.",
+   "q": "Jak se počítá srovnané výškové ojetí?",
+   "a": "<b>h = h<sub>v</sub> + 0,4·s</b><br>h<sub>v</sub> – výškové ojetí v ose; s – boční ojetí měřené vodorovně <b>14 mm pod temenem</b>; zaokrouhlení na celé mm; max. hodnoty v tabulce.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv03-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 3 – Ojetí kolejnic.",
+   "q": "Jak snížit ojetí a jaká je životnost kolejnic?",
+   "a": "<b>Mazání</b> styčné plochy kola a kolejnice (hlavně oblouky) – maznice nebo mazání kol hnacích vozidel.<br><b>Životnost</b> dle projeté zátěže a tvaru; bezstyková běžně <b>500–700 mil. hrt</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv04-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 4 – Kolejnicové styky, spojky, dilatační spáry.",
+   "q": "Svršek 4 – osnova odpovědi",
+   "a": "<ul><li>Požadavky na styk</li><li>Dělení styků (poloha, podpora, izolované, elektrovodné, přechodové)</li><li>Izolované – montované × lepené v BK</li><li>Elektrická vodivost – propojky</li><li>Spojky – funkce, náčrt</li><li>Dilatační spáry (max 20 mm)</li><li>Spojkové šrouby</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv04-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 4 – Kolejnicové styky, spojky, dilatační spáry.",
+   "q": "Co musí splňovat kolejnicový styk?",
+   "a": "Umožnit <b>plynulost pojížděné hrany</b>, být dostatečně <b>únosný</b> a zajistit <b>dilataci</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv04-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 4 – Kolejnicové styky, spojky, dilatační spáry.",
+   "q": "Jak se dělí kolejnicové styky?",
+   "a": "<b>Poloha:</b> vstřícné, vystřídané, neuspořádané.<br><b>Podpora:</b> podporované, převislé.<br>Dále <b>izolované</b> (montované, lepené, lepené ambulantní), <b>elektrovodné</b>, <b>přechodové</b>.<br>Oddělování kolejnic – montované izolované; v BK – <b>lepené izolované</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv04-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 4 – Kolejnicové styky, spojky, dilatační spáry.",
+   "q": "K čemu slouží kolejnicové spojky?",
+   "a": "Dnes <b>ploché</b> spojky; nahrazují tuhost kolejnicového pásu, zajišťují plynulost; funkce závisí na síle sevření šroubů. Řeší se dilatační spáry, namáhání spojek, průřezy.<br><i>Na zkoušce: umět spojku načrtnout.</i>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv04-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 4 – Kolejnicové styky, spojky, dilatační spáry.",
+   "q": "Dilatační spáry a spojkové šrouby – co o nich víš?",
+   "a": "<b>Spára</b> se nastavuje dle teploty kolejnicové oceli, největší <b>20 mm</b>, montáž dle tabulky.<br><b>Šrouby</b> namáhané tahem, po vyčerpání spáry smykem; dvojitý pružný kroužek proti uvolnění; <b>maticemi k ose</b> koleje (vizuální kontrola).<br>Vodivost pásů – propojky, lanová propojení.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv05-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 5 – Sled kolejnic v oblouku, početní a grafické řešení.",
+   "q": "Svršek 5 – osnova odpovědi",
+   "a": "<ul><li>Styky na přejezdu a mostech</li><li>Nevstřícnost styků – tolerance</li><li>Teoretické zkrácení z = 1,5·F, 4 případy</li><li>Grafické řešení – schodovitá × součtová čára</li><li>Vyrovnání nevstřícnosti na konci oblouku</li></ul>",
+   "img": "sv05_2.jpg",
+   "dulezite": false
+  },
+  {
+   "id": "sv05-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 5 – Sled kolejnic v oblouku, početní a grafické řešení.",
+   "q": "Kde nesmí být kolejnicové styky a jaké jsou vzdálenosti u přejezdu?",
+   "a": "Na <b>přejezdu</b> ani na <b>mostech</b> (umístění před/za mostem – SŽDC S3, část 12).<br>Vzdálenost styku od přejezdu: stávající stavby min. <b>2 m</b>, novostavby a rekonstrukce <b>3,5 m</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv05-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 5 – Sled kolejnic v oblouku, početní a grafické řešení.",
+   "q": "Jaké jsou tolerance nevstřícnosti styků?",
+   "a": "<b>Přímá:</b> projekt 0, zřízení ±25 mm, provoz 50 mm.<br><b>Oblouk:</b> projekt ±25, zřízení ±40 mm, provoz 80 mm.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv05-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 5 – Sled kolejnic v oblouku, početní a grafické řešení.",
+   "q": "Jak se počítá teoretické zkrácení vnitřní kolejnice?",
+   "a": "<b>z<sub>i</sub> = 1,5·F<sub>i</sub></b> (F – plocha obrazce křivosti na délce kolejnice).<br>celá v oblouku: z = 1,5·l<sub>k</sub>/R<br>přímá + přechodnice: z = 1,5·l<sub>k2</sub>²/(2RL<sub>k</sub>)<br>celá v přechodnici: z = 1,5·l<sub>k</sub>·x/(RL<sub>k</sub>)<br>přechodnice + oblouk: z = 1,5·(l<sub>k</sub>/R − l<sub>k1</sub>²/(2RL<sub>k</sub>)) [pozn.: v rukopisu chybí kvadrát u l<sub>k1</sub>]",
+   "img": "sv05_1.jpg",
+   "dulezite": false
+  },
+  {
+   "id": "sv05-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 5 – Sled kolejnic v oblouku, početní a grafické řešení.",
+   "q": "Popiš grafické řešení sledu kolejnic a vyrovnání nevstřícnosti.",
+   "a": "Schodovitá čára skutečných zkrácení (N, A, B… 25,00/24,95/24,90; skoky 50, 100 mm) sleduje součtovou čáru; tolerance <b>±25 mm</b> předstih/dostih; celkem z = 1,5·L/R.<br><b>Vyrovnání</b> na konci oblouku ve <b>3 krocích</b>; jinak se přenáší do dalšího oblouku.",
+   "img": "sv05_2.jpg",
+   "dulezite": false
+  },
+  {
+   "id": "sv06-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 6 – Příčné pražce, materiály – porovnání vlastností.",
+   "q": "Svršek 6 – osnova odpovědi",
+   "a": "<ul><li>Názvosloví pražce (náčrt)</li><li>Funkce pražce</li><li>Druhy – podepření, konstrukce, materiál</li><li>Porovnání vlastností beton × dřevo (ot. 7 a 8)</li></ul>",
+   "img": "sv06_1.jpg",
+   "dulezite": false
+  },
+  {
+   "id": "sv06-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 6 – Příčné pražce, materiály – porovnání vlastností.",
+   "q": "Názvosloví příčného pražce.",
+   "a": "Úložná plocha, ložná plocha, čelo, hlava pražce; tloušťka (h), šířka (b), délka, bok, hrana, výška oříznutí (v).",
+   "img": "sv06_1.jpg",
+   "dulezite": false
+  },
+  {
+   "id": "sv06-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 6 – Příčné pražce, materiály – porovnání vlastností.",
+   "q": "Jaké funkce má příčný pražec?",
+   "a": "<ul><li>s kolejnicemi tvoří <b>kolejový rošt</b> – rozchod + roznos zatížení</li><li>přejímá svislé, podélné i příčné zatížení</li><li>el. oddělení kolejnicových pásů</li><li>příčný odpor</li></ul>Podbíjejí se oblasti pod kolejnicemi [pozn.: střední část se nepodbíjí, aby pražec neležel „na břiše“ a nepraskal].",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv06-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 6 – Příčné pražce, materiály – porovnání vlastností.",
+   "q": "Jak se dělí pražce?",
+   "a": "<b>Podepření:</b> příčné (nejrozšířenější), podélné (prohlížecí jámy), ojedinělé podpory (remízy, desinfekční koleje).<br><b>Konstrukce:</b> monoblokové, dvoublokové.<br><b>Materiál:</b> dřevěné, betonové, ocelové, jiné.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv07-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 7 – Betonové pražce, vývoj, typy, výroba.",
+   "q": "Svršek 7 – osnova odpovědi",
+   "a": "<ul><li>Vývoj – nedostatek dřeva, BK, předpětí</li><li>Výhody × nevýhody</li><li>Dělení (výztuž, tvar, předpínání)</li><li>Typy starší × současné (SB5, SB6, SB8, B91S)</li><li>Výroba předpjatých pražců</li><li>Jakostní třídy, značení</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv07-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 7 – Betonové pražce, vývoj, typy, výroba.",
+   "q": "Proč vznikly betonové pražce a jaké mají výhody?",
+   "a": "Vznik kvůli <b>nedostatku dřeva</b> a zavedení BK (stabilita); rozvoj předpínání.<br><b>+</b> vysoká hmotnost – stabilita BK; životnost; dobrá držebnost upevňovadel; snadná regenerace; variabilita; jednoduchá výroba.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv07-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 7 – Betonové pražce, vývoj, typy, výroba.",
+   "q": "Jaké jsou nevýhody betonových pražců?",
+   "a": "Nižší pružnost; více přenáší vibrace; nepravidelnosti jízdy; možné poškození nárazem; vyšší namáhání kolejového lože (<b>25 %</b>).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv07-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 7 – Betonové pražce, vývoj, typy, výroba.",
+   "q": "Jak se dělí betonové pražce a jaké jsou typy?",
+   "a": "<b>Vyztužení:</b> ŽB, předpjatý. <b>Tvar:</b> monoblokové, blokové, článkové. <b>Předpínání:</b> dodatečně, předem.<br><b>Starší:</b> SB2, SB3, SB4, RS, DOSTA T5, T8, PB2, PB3.<br><b>Současné:</b> <b>SB5, SB6, SB8, B91S</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv07-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 7 – Betonové pražce, vývoj, typy, výroba.",
+   "q": "Jak se vyrábějí předpjaté betonové pražce?",
+   "a": "a) <b>dlouhá napínací dráha</b> 100–150 m: napnutí výztuže → beton do forem → urychlené tvrdnutí (přísady, propařování) → řezání výztuže, vyklopení;<br>b) <b>odformování</b> čerstvých pražců po zatvrdnutí;<br>c) <b>individuální napínání ve formě</b>: výztuž do čela formy → beton → propařování → vyklopení, řezání.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv07-05",
+   "okruh": "svrsek",
+   "otazka": "Svršek 7 – Betonové pražce, vývoj, typy, výroba.",
+   "q": "Jakostní třídy a značení betonových pražců.",
+   "a": "<b>Třídy:</b> I.; II. – A odchylka polohy předpínací výztuže, B odlomky betonu, D odchylka v dílce…<br><b>Značení</b> na horní straně mezi kolejnicemi, trvalé, plastické: tvar, závod, forma, poloha ve formě, rok výroby; u bezpodkladnicových tvar kolejnice a hmoždinky.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv08-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 8 – Dřevěné pražce, typy, výroba.",
+   "q": "Svršek 8 – osnova odpovědi",
+   "a": "<ul><li>Výhody × nevýhody</li><li>Kde se dnes používají</li><li>Průřezy (A, B; 1A–3B)</li><li>Rozměry (2,6 m; 260×150)</li><li>Dřeviny a životnost</li><li>Výroba, impregnace, zajištění čel</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv08-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 8 – Dřevěné pražce, typy, výroba.",
+   "q": "Výhody a nevýhody dřevěných pražců.",
+   "a": "<b>+</b> snadná výroba, přiměřené náklady; pružné a pevné, dobré tlumení; dosedací plocha; snadná změna rozchodu; délka přizpůsobitelná ve výhybkách; dostatečná životnost.<br><b>−</b> nedostatek kvalitního dřeva; omezená životnost upevnění; nutné podkladnice; nižší příčný a podélný odpor v loži.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv08-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 8 – Dřevěné pražce, typy, výroba.",
+   "q": "Kde se dnes používají dřevěné pražce?",
+   "a": "Kde je požadavek na <b>nižší hmotnost</b> kolejového roštu; <b>poddolované území</b> (nepravidelný pokles nivelety); kde nelze na betonových pražcích zřídit požadovaný rozchod.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv08-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 8 – Dřevěné pražce, typy, výroba.",
+   "q": "Průřezy a rozměry dřevěných pražců.",
+   "a": "<b>Průřezy:</b> hraněné (A), povalové (B); centrická úložná plocha 3A, 3B; excentrická 1A, 1B, 2A, 2B.<br><b>Rozměry</b> (rozchod 1435): délka <b>2,6 m</b>; výhybkové <b>2,0–6,0 m</b>; Š = <b>260 mm</b>, H = <b>150 mm</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv08-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 8 – Dřevěné pražce, typy, výroba.",
+   "q": "Dřeviny pro pražce a jejich životnost.",
+   "a": "<b>Tvrdé:</b> buk, dub, cedrový dub – 25–40 / 20–60 let.<br><b>Měkké:</b> borovice, modřín – 15–20 let; nutné <b>ocelové podkladnice</b> (jinak zatlačování do dřeva → nedoléhavost → uvolnění upevňovadel).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv08-05",
+   "okruh": "svrsek",
+   "otazka": "Svršek 8 – Dřevěné pražce, typy, výroba.",
+   "q": "Jak se vyrábějí dřevěné pražce?",
+   "a": "Řezání ve směru vláken → <b>sušení 9 měsíců</b> → frézování, vrtání, hřebové plechy → <b>impregnace</b>.<br>Čela: protištěpné destičky, ocelové svěrky, páskování.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv09-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 9 – Rozdělení pražců.",
+   "q": "Svršek 9 – osnova odpovědi",
+   "a": "<ul><li>Definice rozdělení, poloha v přímé/oblouku</li><li>Rozdělení b, c, d, e, u – nově c, d, u</li><li>Hodnoty n·x, m·y, z (náčrt)</li><li>Stykovaná × bezstyková kolej</li><li>Odchylka ±30 mm</li></ul>",
+   "img": "sv09_1.jpg",
+   "dulezite": false
+  },
+  {
+   "id": "sv09-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 9 – Rozdělení pražců.",
+   "q": "Co je rozdělení pražců a jak jsou pražce orientovány?",
+   "a": "Uspořádání pražců po délce koleje; v přímé <b>kolmo</b> k ose koleje, v oblouku <b>radiálně</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv09-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 9 – Rozdělení pražců.",
+   "q": "Jaká rozdělení pražců existují a která se používají nově?",
+   "a": "Stávající kolej: <b>b, c, d, e, u</b>.<br>Nově <b>c, d, u</b>; „b“ jen na málo zatížených staničních kolejích.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv09-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 9 – Rozdělení pražců.",
+   "q": "Co znamenají hodnoty z, m·y, n·x?",
+   "a": "Vzdálenosti a počty pražců dle typu kolejnice, pražce, styku (tabulka):<br><b>z</b> – u styku; <b>m·y</b> – přechodová pole; <b>n·x</b> – střední pole.",
+   "img": "sv09_1.jpg",
+   "dulezite": false
+  },
+  {
+   "id": "sv09-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 9 – Rozdělení pražců.",
+   "q": "Rozdělení u stykované a bezstykové koleje, odchylka polohy.",
+   "a": "<b>Stykovaná:</b> upravené rozdělení (u styku větší namáhání).<br><b>Bezstyková:</b> pravidelné nebo upravené (inventární kolejnice).<br>Odchylka polohy pražce při novostavbě <b>±30 mm</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv10-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 10 – Systémy upevnění kolejnic na pražce.",
+   "q": "Svršek 10 – osnova odpovědi",
+   "a": "<ul><li>Účel upevnění, tuhé × pružné</li><li>Přímé × nepřímé upevnění</li><li>Bezpodkladnicové 1:40 × podkladnicové 1:20</li><li>Vrtule, hmoždinky</li><li>Podkladnice</li><li>Svěrky (T5, T6, R, Vossloh, Pandrol)</li><li>Ostatní</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv10-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 10 – Systémy upevnění kolejnic na pražce.",
+   "q": "Přímé a nepřímé upevnění kolejnic.",
+   "a": "<b>Přímé:</b> kolejnice – upevňovadlo – podpora; na betonové pražce, pružné, <b>bezpodkladnicové</b>, úklon <b>1:40</b>.<br><b>Nepřímé:</b> kolejnice – podkladnice – upevňovadlo – podpora; podkladnicové, úklon <b>1:20</b> (beton u tratí s nižším provozem; dřevo).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv10-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 10 – Systémy upevnění kolejnic na pražce.",
+   "q": "Jaké znáš vrtule a k čemu jsou hmoždinky?",
+   "a": "<b>Vrtule:</b> T1 – dřevěné pražce; T2, T3 – rozponové podkladnice (beton i dřevo); S1, S2; R1, R2; dotahují se momentovým klíčem.<br><b>Hmoždinky</b> – pro vrtule/pražcové šrouby do betonových pražců; pro opravy <b>regenerační hmoždinky</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv10-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 10 – Systémy upevnění kolejnic na pražce.",
+   "q": "Jaké jsou druhy podkladnic a svěrek?",
+   "a": "<b>Podkladnice:</b> klínové, rozponové, žebrové.<br><b>Svěrky</b> podkladnicové: T5, T6, R.<br><b>Vossloh:</b> Skl 12 (podkl.), Skl 14 (bezpodkl.).<br><b>Pandrol:</b> Fastclip (bezpodkl.), „e“ (podkl.).<br>Ostatní: pryžové podložky, pružné kroužky, svěrkové šrouby.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv11-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 11 – Drobné kolejivo a upevňovadla.",
+   "q": "Svršek 11 – osnova odpovědi",
+   "a": "<ul><li>Rozdíl drobné kolejivo × upevňovadla</li><li>Výčet drobného kolejiva</li><li>Výčet upevňovadel</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv11-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 11 – Drobné kolejivo a upevňovadla.",
+   "q": "Vyjmenuj drobné kolejivo.",
+   "a": "Podkladnice a můstkové desky; svěrky; spojky; pryžové, penefolové a polyetylénové podložky; vodicí vložky; izolátory.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv11-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 11 – Drobné kolejivo a upevňovadla.",
+   "q": "Vyjmenuj upevňovadla.",
+   "a": "Hřeby, vrtule; spony; spojkové a svěrkové šrouby; pružné kroužky; zajišťovací kroužky; podložky; distanční kroužky.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv12-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 12 – Kolejové lože, materiál, tvar.",
+   "q": "Svršek 12 – osnova odpovědi",
+   "a": "<ul><li>Funkce kolejového lože</li><li>Požadavky</li><li>Profil – lichoběžník, 1700 mm, svahy 1:1,25</li><li>Tloušťka – měření, změny, max 900 mm</li><li>Namáhání</li><li>Materiál – požadavky, původ, vhodné horniny</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv12-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 12 – Kolejové lože, materiál, tvar.",
+   "q": "Jaké jsou funkce a požadavky na kolejové lože?",
+   "a": "<b>Funkce:</b> pružné uložení roštu; roznos zatížení na pláň; odpor proti příčnému a podélnému posunu; umožňuje směrovou a výškovou úpravu.<br><b>Požadavky:</b> propustnost, nenamrzavost, pružnost, stabilita, el. izolace kol. pásů.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv12-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 12 – Kolejové lože, materiál, tvar.",
+   "q": "Jaký je profil kolejového lože?",
+   "a": "<b>Lichoběžník</b>; <b>1700 mm</b> [pozn.: není celková šířka (pražec má 2600 mm), ale min. vzdálenost hrany koruny KL od osy koleje v úrovni horní plochy pražce]; svahy <b>1:1,25</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv12-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 12 – Kolejové lože, materiál, tvar.",
+   "q": "Tloušťka kolejového lože – kde se měří a jaké hodnoty?",
+   "a": "Mezi <b>PTŽS</b> a ložnou plochou pražce pod nepřevýšeným pásem.<br>Běžně <b>200–350 mm</b>, max <b>900 mm</b>.<br>Změna tl. – výběh <b>5 m</b> pod menšími pražci; ne pod výhybkou, lepeným izol. stykem, kol. stykem, přejezdem. Antivibrační rohože → navýšení tl.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv12-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 12 – Kolejové lože, materiál, tvar.",
+   "q": "Jak je kolejové lože namáháno?",
+   "a": "Nepřenáší tah, jen <b>svislý tlak</b>; malý přenos vodorovných zatížení; napětí závisí na tvaru kolejnice, typu pražce, upevnění, tuhosti lože a konstrukčních vrstev.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv12-05",
+   "okruh": "svrsek",
+   "otazka": "Svršek 12 – Kolejové lože, materiál, tvar.",
+   "q": "Materiál kolejového lože – požadavky a vhodné horniny.",
+   "a": "<b>Požadavky:</b> pevnost, mrazuvzdornost, ch. složení, odolnost proti opotřebení, tvarový index, ostrohrannost.<br><b>Původ:</b> přírodní, recyklované, umělé.<br><b>Vhodné:</b> drcené kamenivo z vyvřelin (čedič, žula, andezit).<br><b>Nevhodné:</b> rozpadající se minerály, břidličnaté, kulovitý rozpad.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "sv13-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 13 – Bezstyková kolej, osové síly, dýchající konec.",
+   "q": "Svršek 13 – osnova odpovědi",
+   "a": "<ul><li>Jak BK funguje – střední část + 2× dýchající konec</li><li>Druhy BK (nejrozšířenější s plným napětím)</li><li>Element náhradního prutu, dif. rovnice</li><li>Změna osové síly 19 / 15 kN na 1 °C</li><li>Dýchající konec – délka, posun</li><li>Závislosti na Δt a odporu</li><li>Nebezpečí koncentrace napětí</li></ul>",
+   "img": "sv13_1.jpg",
+   "dulezite": true
+  },
+  {
+   "id": "sv13-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 13 – Bezstyková kolej, osové síly, dýchající konec.",
+   "q": "Z jakých částí se skládá bezstyková kolej?",
+   "a": "<b>Střední část</b> + <b>2× dýchající konec</b>.<br>Ve střední části je posun nulový (osová síla od teploty), na koncích se kolej posouvá (u ≠ 0).",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv13-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 13 – Bezstyková kolej, osové síly, dýchající konec.",
+   "q": "Jaké jsou druhy bezstykové koleje?",
+   "a": "1) pevně ukotvená jen v krátké střední části, zbytek volně dilatuje (historický);<br>2) pevné upevnění po celé délce: a) s dilatačním zařízením na konci, b) s částečně regulovaným napětím, c) <b>s plným napětím od teplotních změn – nejrozšířenější</b>.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv13-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 13 – Bezstyková kolej, osové síly, dýchající konec.",
+   "q": "Základní diferenciální rovnice BK.",
+   "a": "Element náhradního prutu: N<sub>x</sub>, q<sub>x</sub>, r<sub>x</sub>.<br><b>EA·d²u/dx² = r<sub>x</sub> − q<sub>x</sub></b><br>A – plocha 2 kolejnic, E – modul pružnosti, u – posunutí průřezu, r<sub>x</sub> – odpor proti posunutí, q<sub>x</sub> – vnější zatížení.",
+   "img": "sv13_1.jpg",
+   "dulezite": true
+  },
+  {
+   "id": "sv13-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 13 – Bezstyková kolej, osové síly, dýchající konec.",
+   "q": "O kolik se změní osová síla v BK při změně teploty o 1 °C?",
+   "a": "<b>19 kN</b> pro UIC 60, <b>15 kN</b> pro S49.<br>Napětí σ<sub>x</sub> i osová síla N<sub>x</sub> jsou přímo úměrné Δt a <b>nezávisí na délce koleje</b>.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv13-05",
+   "okruh": "svrsek",
+   "otazka": "Svršek 13 – Bezstyková kolej, osové síly, dýchající konec.",
+   "q": "Co je dýchající konec a na čem závisí jeho délka a posun?",
+   "a": "Oblast na konci BK, kde u ≠ 0.<br>l<sub>en</sub> = E·A·α<sub>T</sub>·(T<sub>n</sub> − T)·2/r<sub>x</sub> [pozn.: obvykle bez součinitele 2 – A už zahrnuje obě kolejnice, r je podélný odpor koleje].<br><b>Délka</b> PÚ Δt, NÚ podélnému odporu.<br><b>Posun</b> NÚ podélnému odporu, roste se <b>čtvercem Δt</b>.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv13-06",
+   "okruh": "svrsek",
+   "otazka": "Svršek 13 – Bezstyková kolej, osové síly, dýchající konec.",
+   "q": "Proč je proměnné teplotní zatížení po délce BK nebezpečné?",
+   "a": "Vyvolává různé osové síly po délce koleje → <b>koncentrace napětí</b> → nebezpečí.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv14-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 14 – Podmínky pro zřizování bezstykové koleje. Poruchy bezstykové koleje.",
+   "q": "Svršek 14 – osnova odpovědi",
+   "a": "<ul><li>Předpis SŽDC S3, řízení a kontrola prací</li><li>Upevnění – přípustné × zákaz tuhých svěrek</li><li>Pražce – jakékoli, rozdělení c/d a hustší</li><li>Max. délka BK neomezena (mosty)</li><li>Upínací teplota 17–23 °C</li><li>Poruchy: vybočení, lom kolejnic</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv14-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 14 – Podmínky pro zřizování bezstykové koleje. Poruchy bezstykové koleje.",
+   "q": "Jaké jsou organizační podmínky pro zřizování BK?",
+   "a": "Konstrukce svršku a výhybek dle předpisu <b>SŽDC S3</b>; kvalifikované řízení a kontrola prací; dozor a dohled správce dopravní cesty při realizaci a přejímce; dokladování a evidence údajů o zřizování a udržování.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv14-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 14 – Podmínky pro zřizování bezstykové koleje. Poruchy bezstykové koleje.",
+   "q": "Jaké upevnění a pražce lze použít v BK?",
+   "a": "<b>Upevnění:</b> bezpodkladnicové, žebrové, rozponové; <b>zákaz tuhých svěrek</b>.<br><b>Pražce:</b> jakéhokoli druhu, i dřevěné. Hlavní kolej: dřevěné/ocelové rozdělení „<b>d</b>“ a hustší, betonové „<b>c</b>“ a hustší.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv14-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 14 – Podmínky pro zřizování bezstykové koleje. Poruchy bezstykové koleje.",
+   "q": "Je délka BK omezená? Jaká je upínací teplota?",
+   "a": "Maximální délka BK <b>není omezená</b> (problém jen velké mosty – dilatují).<br>Upínací teplota <b>17–23 °C</b>.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv14-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 14 – Podmínky pro zřizování bezstykové koleje. Poruchy bezstykové koleje.",
+   "q": "Jaké jsou poruchy bezstykové koleje?",
+   "a": "<b>Vybočení koleje:</b> kladné teplotní přírůstky → tlak → vzpěr → ztráta stability roštu → až vykolejení; obvykle ve vodorovné rovině; statické × dynamické.<br><b>Lom kolejnic:</b> tah při nízkých teplotách → lom v místech vad; nemusí být katastrofální, snadná indikace.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv15-00",
+   "okruh": "svrsek",
+   "otazka": "Svršek 15 – Technologie zřizování bezstykové koleje. Svařování kolejnic.",
+   "q": "Svršek 15 – osnova odpovědi",
+   "a": "<ul><li>Postup zřizování BK (svařování v koleji / svařovna)</li><li>Max. délky pásů 450 / 250 m</li><li>Teploty výměny −3 až +40 °C</li><li>Montážní × závěrné svary</li><li>Uvolnění pásů, kluzné podložky</li><li>Napínání (5 pražců na 1 °C)</li><li>Upínací teplota +17 až +23 °C</li><li>Technologie svařování – která je lepší, geometrie 1000 mm</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv15-01",
+   "okruh": "svrsek",
+   "otazka": "Svršek 15 – Technologie zřizování bezstykové koleje. Svařování kolejnic.",
+   "q": "Jaké jsou max. délky kolejnicových pásů a teploty pro jejich výměnu?",
+   "a": "Svařování v koleji – svařovací rošt / stabilní svařovna.<br>Max. délka pásu <b>450 m v přímé</b>, <b>250 m při R &lt; 600 m</b>.<br>Výměna pásů při <b>−3 °C až +40 °C</b>.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv15-02",
+   "okruh": "svrsek",
+   "otazka": "Svršek 15 – Technologie zřizování bezstykové koleje. Svařování kolejnic.",
+   "q": "Jaký je rozdíl mezi montážním a závěrným svarem?",
+   "a": "<b>Montážní</b> – svařují kolejnice do pásů.<br><b>Závěrné</b> – spojují pásy při dovolené <b>upínací teplotě</b>; při nižších teplotách napínání nebo ohřev kolejnic.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv15-03",
+   "okruh": "svrsek",
+   "otazka": "Svršek 15 – Technologie zřizování bezstykové koleje. Svařování kolejnic.",
+   "q": "Postup uvolnění kolejnicových pásů před upnutím.",
+   "a": "Uvolnění pásů v celé délce bez ohledu na teplotu svaření/vložení; vložení na <b>kluzné podložky</b> (kolejnice se nesmí dotýkat podpor) → volná dilatace; konec do <b>20 m</b> od závěrného svaru na úložných plochách podpor; postupné odstraňování kluzných destiček.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv15-04",
+   "okruh": "svrsek",
+   "otazka": "Svršek 15 – Technologie zřizování bezstykové koleje. Svařování kolejnic.",
+   "q": "Co je upínací teplota a jak se napínají kolejnice?",
+   "a": "<b>Upínací teplota</b> – teplota kolejnic odpovídající umělé změně délky pásů (ohřevem/napínáním) při závěrném svaru: <b>+17 až +23 °C</b>; L i P kolejnice při stejné teplotě.<br><b>Napínání</b> při teplotě nižší než upínací: 1 konec upnut v kotevním úseku na <b>5 pražců na každý 1 °C</b> rozdílu na 1 pás.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "sv15-05",
+   "okruh": "svrsek",
+   "otazka": "Svršek 15 – Technologie zřizování bezstykové koleje. Svařování kolejnic.",
+   "q": "Jaké jsou technologie svařování kolejnic a jak se kontroluje geometrie svaru?",
+   "a": "<b>Standardní:</b> odtavovací stykové, aluminotermické.<br><b>Nestandardní:</b> elektrickým obloukem.<br>Geometrie se měří na délce <b>1000 mm</b>, svar uprostřed; měření musí být doloženo.<br><i>Ptá se: „Který typ svařování je lepší?“</i>",
+   "img": null,
+   "dulezite": true
+  }
+ ],
+ "kviz": [
+  {
+   "id": "sv-k01",
+   "okruh": "svrsek",
+   "q": "Jaký je poloměr zaoblení temene hlavy kolejnice?",
+   "moznosti": [
+    "13 mm",
+    "300 mm",
+    "600 mm",
+    "150 mm"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Temeno R = 300 mm, přechod temeno–pojížděná hrana R = 13 mm."
+  },
+  {
+   "id": "sv-k02",
+   "okruh": "svrsek",
+   "q": "Jaký je poloměr zaoblení mezi temenem a pojížděnou hranou kolejnice?",
+   "moznosti": [
+    "300 mm",
+    "30 mm",
+    "5 mm",
+    "13 mm"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Zaoblení obloukem R = 13 mm, temeno R = 300 mm."
+  },
+  {
+   "id": "sv-k03",
+   "okruh": "svrsek",
+   "q": "V jakém úklonu se kolejnice ukládá u přímého bezpodkladnicového upevnění?",
+   "moznosti": [
+    "1:40",
+    "1:20",
+    "1:10",
+    "bez úklonu"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Přímé (bezpodkladnicové) upevnění – úklon 1:40, podkladnicové 1:20."
+  },
+  {
+   "id": "sv-k04",
+   "okruh": "svrsek",
+   "q": "Kde se kolejnice ukládají bez úklonu?",
+   "moznosti": [
+    "V obloucích o R < 600 m",
+    "Na mostech a v tunelech",
+    "Na všech dřevěných pražcích",
+    "Ve výhybkách, kolejových křižovatkách a spojkách"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Ve výhybkách, kol. křižovatkách a kol. spojkách bez úklonu; přechod přechodovými podkladnicemi."
+  },
+  {
+   "id": "sv-k05",
+   "okruh": "svrsek",
+   "q": "Kolik kilogramů zhruba váží 1 m kolejnice 49E1?",
+   "moznosti": [
+    "60 kg",
+    "4,9 kg",
+    "65 kg",
+    "49 kg"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Označení napovídá hmotnost 1 m: 49E1 ≈ 49 kg/m, 60E2 ≈ 60 kg/m."
+  },
+  {
+   "id": "sv-k06",
+   "okruh": "svrsek",
+   "q": "Do které skupiny zkoušek kolejnic patří Baumanova zkouška?",
+   "moznosti": [
+    "Vylučovací",
+    "Defektoskopické",
+    "Průkazné",
+    "Přejímací bez zkoušek"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Průkazné: Baumanova, Brinellova, ohybací, opotřebitelnosti, vrubová, leptací."
+  },
+  {
+   "id": "sv-k07",
+   "okruh": "svrsek",
+   "q": "Jaká je základní délka kolejnic S49 a UIC 60?",
+   "moznosti": [
+    "30 m",
+    "20 m",
+    "25 m",
+    "12,5 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "S49, UIC 60 – 25 m; R65 – 20 a 25 m; T – 25 a 30 m."
+  },
+  {
+   "id": "sv-k08",
+   "okruh": "svrsek",
+   "q": "Jaká je nejkratší kolejnice do stykování?",
+   "moznosti": [
+    "6 m",
+    "12,5 m",
+    "8 m",
+    "25 m"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Nejkratší kolejnice 12,5 m (polovina základní délky)."
+  },
+  {
+   "id": "sv-k09",
+   "okruh": "svrsek",
+   "q": "Jakou délku má zkrácená kolejnice typu B pro oblouky?",
+   "moznosti": [
+    "24,90 m",
+    "24,95 m",
+    "24,85 m",
+    "24,80 m"
+   ],
+   "spravne": 0,
+   "vysvetleni": "N 25,00; A 24,95; B 24,90; C 24,85; D 24,80 m."
+  },
+  {
+   "id": "sv-k10",
+   "okruh": "svrsek",
+   "q": "Jakou barvou se značí čelo paty kolejnice zkrácené o 100 mm?",
+   "moznosti": [
+    "Červenou",
+    "Zelenou",
+    "Žlutou",
+    "Bílou"
+   ],
+   "spravne": 3,
+   "vysvetleni": "50 mm červená, 100 mm bílá, 150 mm zelená, 200 mm žlutá."
+  },
+  {
+   "id": "sv-k11",
+   "okruh": "svrsek",
+   "q": "Jak je značena ocel R260?",
+   "moznosti": [
+    "Jednou vodorovnou čárkou 50 mm",
+    "Třemi vodorovnými čárkami",
+    "Svislou čárkou na patě",
+    "Dvěma vodorovnými čárkami, horní poloviční délky"
+   ],
+   "spravne": 3,
+   "vysvetleni": "R220 – 1 čárka 50 mm, R260 – 2 čárky (horní poloviční), R320Cr – 3 čárky."
+  },
+  {
+   "id": "sv-k12",
+   "okruh": "svrsek",
+   "q": "Jaký je vzorec pro srovnané výškové ojetí?",
+   "moznosti": [
+    "h = h<sub>v</sub> + 0,4·s",
+    "h = h<sub>v</sub> + 0,5·s",
+    "h = h<sub>v</sub> + s",
+    "h = 0,4·h<sub>v</sub> + s"
+   ],
+   "spravne": 0,
+   "vysvetleni": "h = h<sub>v</sub> + 0,4·s; boční ojetí s se měří 14 mm pod temenem."
+  },
+  {
+   "id": "sv-k13",
+   "okruh": "svrsek",
+   "q": "V jaké hloubce pod temenem se měří boční ojetí?",
+   "moznosti": [
+    "14 mm",
+    "10 mm",
+    "20 mm",
+    "4 mm"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Boční ojetí měřené vodorovně 14 mm pod temenem ojeté kolejnice."
+  },
+  {
+   "id": "sv-k14",
+   "okruh": "svrsek",
+   "q": "Jaká je běžná životnost kolejnic v bezstykové koleji?",
+   "moznosti": [
+    "50–70 mil. hrt",
+    "100–200 mil. hrt",
+    "500–700 mil. hrt",
+    "1–2 mld. hrt"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Bezstyková kolej běžně 500–700 mil. hrt."
+  },
+  {
+   "id": "sv-k15",
+   "okruh": "svrsek",
+   "q": "Jaká je největší dilatační spára v kolejnicovém styku?",
+   "moznosti": [
+    "10 mm",
+    "25 mm",
+    "20 mm",
+    "40 mm"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Největší dilatační spára 20 mm, montáž dle tabulky."
+  },
+  {
+   "id": "sv-k16",
+   "okruh": "svrsek",
+   "q": "Jaký izolovaný styk se používá v bezstykové koleji?",
+   "moznosti": [
+    "Montovaný izolovaný",
+    "Elektrovodný",
+    "Lepený izolovaný",
+    "Převislý přechodový"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Pro oddělování kolejnic montované izolované, v BK lepené izolované."
+  },
+  {
+   "id": "sv-k17",
+   "okruh": "svrsek",
+   "q": "Jaká je min. vzdálenost kolejnicového styku od přejezdu u novostaveb a rekonstrukcí?",
+   "moznosti": [
+    "2 m",
+    "5 m",
+    "3,5 m",
+    "1,5 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Stávající stavby 2 m, novostavby a rekonstrukce 3,5 m."
+  },
+  {
+   "id": "sv-k18",
+   "okruh": "svrsek",
+   "q": "Jaká je provozní tolerance nevstřícnosti styků v oblouku?",
+   "moznosti": [
+    "50 mm",
+    "40 mm",
+    "25 mm",
+    "80 mm"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Oblouk: projekt ±25, zřízení ±40, provoz 80 mm; přímá: 0 / ±25 / 50 mm."
+  },
+  {
+   "id": "sv-k19",
+   "okruh": "svrsek",
+   "q": "Jak se počítá teoretické zkrácení kolejnice celé v oblouku?",
+   "moznosti": [
+    "z = 1,5·R/l<sub>k</sub>",
+    "z = l<sub>k</sub>/(1,5·R)",
+    "z = 1,5·l<sub>k</sub>²/R",
+    "z = 1,5·l<sub>k</sub>/R"
+   ],
+   "spravne": 3,
+   "vysvetleni": "z = 1,5·F, pro kolejnici celou v oblouku F = l<sub>k</sub>/R."
+  },
+  {
+   "id": "sv-k20",
+   "okruh": "svrsek",
+   "q": "Ve kolika krocích se vyrovnává výsledná nevstřícnost na konci oblouku?",
+   "moznosti": [
+    "3",
+    "1",
+    "2",
+    "5"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Ve 3 krocích; jinak se nevstřícnost přenáší do dalšího oblouku."
+  },
+  {
+   "id": "sv-k21",
+   "okruh": "svrsek",
+   "q": "Které z následujících jsou současné typy betonových pražců?",
+   "moznosti": [
+    "SB2, SB3, SB4",
+    "SB5, SB6, SB8, B91S",
+    "DOSTA T5, T8",
+    "PB2, PB3, RS"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Starší: SB2–SB4, RS, DOSTA T5, T8, PB2, PB3; současné SB5, 6, 8, B91S."
+  },
+  {
+   "id": "sv-k22",
+   "okruh": "svrsek",
+   "q": "O kolik více namáhají betonové pražce kolejové lože?",
+   "moznosti": [
+    "25 %",
+    "10 %",
+    "50 %",
+    "5 %"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Nevýhoda betonových pražců – vyšší namáhání kolejového lože (25 %)."
+  },
+  {
+   "id": "sv-k23",
+   "okruh": "svrsek",
+   "q": "Jaká je délka napínací dráhy při výrobě předpjatých pražců?",
+   "moznosti": [
+    "10–20 m",
+    "300–500 m",
+    "25–50 m",
+    "100–150 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Dlouhá napínací dráha – napínání výztuže 100–150 m."
+  },
+  {
+   "id": "sv-k24",
+   "okruh": "svrsek",
+   "q": "Jaká je délka dřevěného pražce pro rozchod 1435 mm?",
+   "moznosti": [
+    "2,4 m",
+    "3,0 m",
+    "2,6 m",
+    "2,0 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Délka 2,6 m; výhybkové 2,0–6,0 m; Š 260, H 150 mm."
+  },
+  {
+   "id": "sv-k25",
+   "okruh": "svrsek",
+   "q": "Jak dlouho se suší dřevěné pražce?",
+   "moznosti": [
+    "3 měsíce",
+    "9 měsíců",
+    "2 roky",
+    "1 měsíc"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Řezání → sušení 9 měsíců → frézování, vrtání → impregnace."
+  },
+  {
+   "id": "sv-k26",
+   "okruh": "svrsek",
+   "q": "Jaká je životnost pražců z měkkého dřeva?",
+   "moznosti": [
+    "5–10 let",
+    "15–20 let",
+    "25–40 let",
+    "40–60 let"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Měkké 15–20 let; tvrdé 25–40 / 20–60 let."
+  },
+  {
+   "id": "sv-k27",
+   "okruh": "svrsek",
+   "q": "Která rozdělení pražců se používají nově?",
+   "moznosti": [
+    "b, c, d",
+    "b, e, u",
+    "c, d, u",
+    "d, e, u"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Stávající b, c, d, e, u; nově c, d, u; b jen na málo zatížených staničních kolejích."
+  },
+  {
+   "id": "sv-k28",
+   "okruh": "svrsek",
+   "q": "Jaká je povolená odchylka polohy pražce při novostavbě?",
+   "moznosti": [
+    "±10 mm",
+    "±30 mm",
+    "±50 mm",
+    "±25 mm"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Povolená odchylka ±30 mm."
+  },
+  {
+   "id": "sv-k29",
+   "okruh": "svrsek",
+   "q": "Která svěrka Vossloh je bezpodkladnicová?",
+   "moznosti": [
+    "Skl 12",
+    "Skl 14",
+    "T5",
+    "Pandrol „e“"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Vossloh Skl 12 podkladnicová, Skl 14 bezpodkladnicová; Pandrol Fastclip bezpodkl., „e“ podkl."
+  },
+  {
+   "id": "sv-k30",
+   "okruh": "svrsek",
+   "q": "Co patří mezi upevňovadla (ne drobné kolejivo)?",
+   "moznosti": [
+    "Pružné kroužky",
+    "Podkladnice",
+    "Spojky",
+    "Vodicí vložky"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Upevňovadla: hřeby, vrtule, spony, šrouby, pružné a zajišťovací kroužky, podložky, distanční kroužky."
+  },
+  {
+   "id": "sv-k31",
+   "okruh": "svrsek",
+   "q": "Jaký je sklon svahů kolejového lože?",
+   "moznosti": [
+    "1:1,5",
+    "1:1,25",
+    "1:2",
+    "1:1"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Lichoběžníkový profil, svahy 1:1,25."
+  },
+  {
+   "id": "sv-k32",
+   "okruh": "svrsek",
+   "q": "Jaká je max. tloušťka kolejového lože?",
+   "moznosti": [
+    "900 mm",
+    "350 mm",
+    "600 mm",
+    "1200 mm"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Max 900 mm; běžně 200–350 mm."
+  },
+  {
+   "id": "sv-k33",
+   "okruh": "svrsek",
+   "q": "Na jakou délku je výběh při změně tloušťky kolejového lože?",
+   "moznosti": [
+    "1 m",
+    "10 m",
+    "25 m",
+    "5 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Změna tl. při změně pražců → výběh 5 m pod menšími pražci."
+  },
+  {
+   "id": "sv-k34",
+   "okruh": "svrsek",
+   "q": "O kolik se změní osová síla v BK s UIC 60 při změně teploty o 1 °C?",
+   "moznosti": [
+    "15 kN",
+    "9 kN",
+    "19 kN",
+    "25 kN"
+   ],
+   "spravne": 2,
+   "vysvetleni": "19 kN pro UIC 60, 15 kN pro S49."
+  },
+  {
+   "id": "sv-k35",
+   "okruh": "svrsek",
+   "q": "Jak závisí posun dýchajícího konce na změně teploty Δt?",
+   "moznosti": [
+    "Je přímo úměrný Δt",
+    "Nezávisí na Δt",
+    "Roste se čtvercem Δt",
+    "Je nepřímo úměrný Δt"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Posun je NÚ podélnému odporu a roste se čtvercem Δt; délka je PÚ Δt."
+  },
+  {
+   "id": "sv-k36",
+   "okruh": "svrsek",
+   "q": "Jaká je upínací teplota bezstykové koleje?",
+   "moznosti": [
+    "+17 až +23 °C",
+    "+10 až +15 °C",
+    "−3 až +40 °C",
+    "+20 až +30 °C"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Upínací teplota +17 až +23 °C; −3 až +40 °C je rozsah pro výměnu pásů."
+  },
+  {
+   "id": "sv-k37",
+   "okruh": "svrsek",
+   "q": "Jaká je max. délka kolejnicového pásu v oblouku R < 600 m?",
+   "moznosti": [
+    "450 m",
+    "150 m",
+    "600 m",
+    "250 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "450 m v přímé, 250 m při R < 600 m."
+  },
+  {
+   "id": "sv-k38",
+   "okruh": "svrsek",
+   "q": "Na kolik pražců se upíná kolejnice v kotevním úseku při napínání?",
+   "moznosti": [
+    "1 pražec na každý 1 °C",
+    "5 pražců na každý 1 °C rozdílu",
+    "10 pražců na každý 1 °C",
+    "5 pražců celkem"
+   ],
+   "spravne": 1,
+   "vysvetleni": "1 konec se upne v kotevním úseku na 5 pražců na každý 1 °C rozdílu na 1 pás."
+  },
+  {
+   "id": "sv-k39",
+   "okruh": "svrsek",
+   "q": "Na jaké délce se měří geometrie svaru?",
+   "moznosti": [
+    "500 mm",
+    "1000 mm",
+    "2000 mm",
+    "300 mm"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Měří se na délce 1000 mm, svar uprostřed."
+  },
+  {
+   "id": "sv-k40",
+   "okruh": "svrsek",
+   "q": "Jaká je maximální délka bezstykové koleje?",
+   "moznosti": [
+    "Není omezená",
+    "450 m",
+    "2 km",
+    "75 m"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Max. délka BK není nijak omezená (problém jen velké mosty)."
+  }
+ ]
+}
