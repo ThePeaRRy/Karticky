@@ -1,4 +1,4 @@
-# Aplikace Kartičky (BN02 Železniční stavby II + Městské komunikace) – předání do nového chatu/projektu
+# Aplikace Kartičky (více předmětů: BN02 Železniční stavby II, Městské komunikace) – předání do nového chatu/projektu
 
 Vlož tenhle soubor do nového chatu nebo projektu. Je v něm všechno, co je potřeba, aby se dalo pokračovat.
 
@@ -8,6 +8,7 @@ Vlož tenhle soubor do nového chatu nebo projektu. Je v něm všechno, co je po
 - **Claude Artifact:** https://claude.ai/artifact/SH4CGUxehX28qiUH1daaHW (slug ccb255d9-8d35-4f61-a5e3-388300129749)
 
 ## Struktura repozitáře
+- `manifest.webmanifest`, `icon/` – název „Kartičky“ a ikona pro plochu telefonu
 - `index.html` – hotová aplikace v jednom souboru (generuje se, ručně needitovat)
 - `template.html` – šablona (HTML, CSS, JS), sem patří změny vzhledu a logiky
 - `data/*.json` – obsah:

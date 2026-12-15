@@ -3,7 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
-<title>Kartičky ke zkouškám – Železniční stavby II, Městské komunikace</title>
+<title>Kartičky</title>
+<meta name="application-name" content="Kartičky">
+<meta name="apple-mobile-web-app-title" content="Kartičky">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#2e3a43">
+<link rel="icon" type="image/png" sizes="32x32" href="icon/icon-32.png">
+<link rel="apple-touch-icon" href="icon/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
 <meta name="claude:search" content="Mobilní aplikace na učení ke zkouškám z železničních staveb (BN02) a městských komunikací: kartičky otázka a odpověď s hodnocením Umím a Neumím a kvíz s výběrem ze čtyř možností a hra s padajícími kostkami, ve které mezi tahy vyskakují otázky. Také šachy proti počítači, kde před každým tahem odpovíš na otázku, a video s otázkami do plovoucího okna. Okruhy železniční spodek, svršek, výhybky a vstupní otázky, s filtry a přehledem, co už umíš. Flashcards, drill, opakování.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -132,7 +140,7 @@ const SUBJ = {
 const SK = (() => { try { const v = localStorage.getItem('karticky-predmet'); return SUBJ[v] ? v : 'zs2'; } catch(e) { return 'zs2'; } })();
 const SB = SUBJ[SK], D = ALL[SK];
 document.getElementById('h-t').textContent = SB.t; document.getElementById('h-p').textContent = SB.p;
-document.title = SB.t + ' – kartičky';
+document.title = 'Kartičky · ' + SB.t;
 for (const k of Object.keys(SUBJ)) { const b = document.getElementById('s-'+k); b.setAttribute('aria-pressed', k===SK); b.onclick = () => { if (k===SK) return; try { localStorage.setItem('karticky-predmet', k); } catch(e) {} location.reload(); }; }
 const fkey = id => { const m = id.match(/^(sp|sv|vy|mk)(\d+)/); return m ? (m[1]==='vy' ? 'vy'+(+m[2]) : m[1]+String(+m[2]).padStart(2,'0')) : ''; };
 const withImg = h => h.replace(/data-img="([^"]+)"/g, (_, n) => 'src="' + (D.img[n]||'') + '"');
