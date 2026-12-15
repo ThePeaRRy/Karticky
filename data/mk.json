@@ -1,0 +1,3379 @@
+{
+ "karty": [
+  {
+   "id": "mk01-00",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "MK 1 – osnova odpovědi",
+   "a": "<ul><li>pojmy: místní komunikace, druhy PK, vlastníci</li><li>druhy dopravy (zdrojová, cílová, vnitřní, tranzitní, peážní)</li><li>čím se MK liší od extravilánu</li><li>rozměry a hmotnosti vozidel (náčrt)</li><li>sídla, velikosti měst, prostorové uspořádání</li><li>funkční skupiny A, B, C, D1, D2: funkce, rychlost, vzdálenost křižovatek</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk01-01",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Co je místní komunikace a čím se liší od „městské komunikace“?",
+   "a": "<b>Místní komunikace</b> (zák. 13/1997 Sb.) je veřejně přístupná PK sloužící převážně místní dopravě na území obce.<br>Pojem „městská komunikace“ ČSN 73 6100 nedefinuje.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-02",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Na jaké druhy se dělí pozemní komunikace a kdo je vlastní?",
+   "a": "<ul><li><b>dálnice</b> a <b>silnice I. tř.</b> – stát</li><li><b>silnice II. a III. tř.</b> – kraj</li><li><b>místní komunikace</b> – obec</li><li><b>účelové komunikace</b></li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-03",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Podle jaké normy se navrhuje průjezdní úsek silnice (průtah)?",
+   "a": "Podle <b>ČSN 73 6110</b> (projektování MK), ne podle ČSN 73 6101.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-04",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jaké jsou druhy dopravy podle vztahu k území?",
+   "a": "<ul><li><b>zdrojová</b> – zdroj uvnitř, cíl venku</li><li><b>cílová</b> – zdroj venku, cíl uvnitř</li><li><b>vnitřní</b> – zdroj i cíl uvnitř</li><li><b>tranzitní</b> – přes oblast bez zdroje i cíle</li><li><b>peážní</b> – mezi dvěma místy téhož státu přes cizí území</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-05",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jaký je rozdíl mezi stupněm motorizace a stupněm automobilizace?",
+   "a": "<b>Stupeň motorizace</b> = počet vozidel na 1000 obyvatel.<br><b>Stupeň automobilizace</b> = počet obyvatel na 1 vozidlo.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-06",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Co je VHD, IDS, intravilán a extravilán?",
+   "a": "<ul><li><b>VHD</b> – doprava vozidly s obsaditelností ≥ 8 osob na pravidelných linkách</li><li><b>IDS</b> – spojuje druhy dopravy s jednotným tarifem</li><li><b>intravilán</b> – zastavěné území obce</li><li><b>extravilán</b> – nezastavěné území</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-07",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Čím se MK liší od komunikací v extravilánu?",
+   "a": "<ul><li>vyšší hustota všech druhů provozu, hustší a nesourodá síť</li><li>omezení zástavbou ve směrovém, výškovém řešení i v příčném řezu</li><li>různorodější dopravní proud, nižší rychlosti</li><li>silný pěší provoz, parkování, MHD (tramvaje)</li><li>hodně křižovatek, inženýrských sítí, osvětlení</li><li>kromě dopravní mají i <b>společenskou funkci</b></li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-08",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jaké jsou kategorie vozidel podle vyhl. 341/2014 Sb.?",
+   "a": "<b>L</b> (2–3 kola), <b>M</b> (osoby), <b>N</b> (věci), <b>T</b> (traktory), <b>O</b> (přípojná), <b>R</b> (ostatní).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-09",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jaké jsou největší šířky a výška vozidel?",
+   "a": "<ul><li>osobní: <b>2,50 m</b></li><li>nákladní a autobusy: <b>2,55 m</b> (izolovaná nástavba 2,60 m)</li><li>tramvaj: <b>2,65 m</b></li><li>výška: <b>4,00 m</b> (přeprava vozidel 4,20 m)</li></ul>",
+   "img": "vozidla",
+   "dulezite": true
+  },
+  {
+   "id": "mk01-10",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jaké jsou největší délky vozidel a souprav?",
+   "a": "<table><tr><th>Vozidlo</th><th>Délka</th></tr><tr><td>jednotlivé vozidlo</td><td>12,00 m</td></tr><tr><td>autobus 2nápravový / 3nápravový</td><td>13,50 / 15,00 m</td></tr><tr><td>kloubový / tříčlánkový autobus</td><td>18,75 / 22,00 m</td></tr><tr><td>tahač s návěsem</td><td>16,50 m</td></tr><tr><td>vozidlo s přívěsem</td><td><b>18,75 m</b></td></tr><tr><td>souprava návěs + přívěs</td><td>22,00 m</td></tr><tr><td>sólo tramvaj / souprava tramvají</td><td>18,00 / 65,00 m</td></tr></table>",
+   "img": "vozidla",
+   "dulezite": true
+  },
+  {
+   "id": "mk01-11",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jaké jsou největší hmotnosti na nápravu a vozidla?",
+   "a": "<ul><li>náprava jednotlivá / hnací: <b>10 t / 11,5 t</b></li><li>2 nápravy / 3 nápravy / 4+ nápravy: <b>18 / 25 / 32 t</b></li><li>jízdní souprava: <b>48 t</b></li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-12",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Kdy je obec městem a kolik je statutárních měst?",
+   "a": "Město (zák. 128/2000 Sb.) = obec s alespoň <b>3 000 obyvateli</b>, pokud tak stanoví <b>předseda Poslanecké sněmovny</b> po vyjádření vlády.<br>Statutárních měst je <b>26</b>. Praha má vlastní zákon 131/2000 Sb. (kraj i obec).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-13",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jaké jsou velikosti měst podle počtu obyvatel?",
+   "a": "<ul><li>malá: 5 001–30 000</li><li>střední: 30 001–100 000</li><li>velká: 100 001–500 000</li><li>velkoměsta: nad 500 000</li></ul>Venkovská obec je ve statistice obec do 2 000 obyvatel.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-14",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jaké jsou formy prostorového uspořádání měst (s příklady)?",
+   "a": "<ul><li>radiálně okružní (Brno, Hradec Králové)</li><li>vějířová (Litoměřice)</li><li>lineární a pásová (Zlín)</li><li>rastrová (Pardubice)</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-15",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jak se prostorově člení město (C1, C, V, P, S, K, R)?",
+   "a": "<ul><li><b>C1</b> centrum (bydlení aspoň 30 % podlažních ploch)</li><li><b>C</b> lokální centra (města nad cca 10 000 obyv.)</li><li><b>V</b> vnitřní části</li><li><b>P</b> předměstí</li><li><b>S</b> satelit</li><li><b>K</b> příměstská krajina</li><li><b>R</b> rozvojová rezerva</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-16",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jaké jsou funkční skupiny MK a jejich funkce?",
+   "a": "<ul><li><b>A</b> – rychlostní, funkce dopravní</li><li><b>B</b> – sběrné, dopravně-obslužná</li><li><b>C</b> – obslužné, obslužná</li><li><b>D1</b> – smíšený provoz (pěší a obytné zóny)</li><li><b>D2</b> – bez motorové dopravy (stezky, chodníky, cyklostezky, schodiště)</li></ul>Podle zákona se MK dělí na I.–IV. třídu.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk01-17",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jaké návrhové rychlosti mají skupiny A, B, C?",
+   "a": "<ul><li><b>A</b>: 80 (100) / 60 (80) km/h (běžné / obtížné podmínky)</li><li><b>B</b>: 50 (70) / 40 km/h</li><li><b>C</b>: 30–40–50 / 30 km/h</li></ul>Na A je rychlost nejvýše 80 km/h.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk01-18",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Jaká je nejmenší vzdálenost křižovatek na skupinách A, B, C?",
+   "a": "<ul><li><b>A</b>: 1000 m, mimoúrovňové</li><li><b>B</b>: 150 m (70 m při vhodné organizaci), úrovňové i mimoúrovňové</li><li><b>C</b>: 50 m, úrovňové</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk01-19",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Kde v obci leží jednotlivé funkční skupiny a co se od nich požaduje?",
+   "a": "<table><tr><th>Skupina</th><th>Poloha</th><th>Požadavky</th></tr><tr><td>A</td><td>na hranici vyšších urbanistických útvarů, obce nad 50 tis.</td><td>vyloučení (omezení) přímého styku s okolím</td></tr><tr><td>B</td><td>na hranici nižších útvarů, průtahy silnic I.–III. tř.</td><td>dopravní význam, částečné omezení přímé obsluhy</td></tr><tr><td>C</td><td>mezi zónami i uvnitř nich, průtahy III. (II.) tř.</td><td>přímá obsluha všech staveb</td></tr><tr><td>D1</td><td>historická a obchodní centra, obytné soubory</td><td>smíšený provoz, omezený přístup aut</td></tr><tr><td>D2</td><td>stezky, chodníky, průchody, schodiště</td><td>vyloučení motorové dopravy</td></tr></table>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk01-20",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Kde se uplatňují zklidňovací prvky a jaký odstup má chodník od skupiny A?",
+   "a": "Zklidňovací prvky co nejvíce na <b>C a D1</b> (případně B) – TP 85, 132, 135, 145.<br>Pás pro chodce nebo cyklisty se od <b>A</b> odděluje zeleným pásem <b>≥ 8,00 m</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk01-21",
+   "okruh": "usporadani",
+   "otazka": "MK 1 – Úvod do MK, sídla, funkční skupiny",
+   "q": "Do jaké intenzity je možná komunikace se smíšeným provozem bez zvýšených chodníků?",
+   "a": "Do <b>500 voz./24 h</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-00",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "MK 2 – osnova odpovědi",
+   "a": "<ul><li>prostor MK: HDP a přidružený prostor (náčrt)</li><li>skladební prvky a jejich šířky (Tab. 2.1)</li><li>bezpečnostní odstupy (Tab. 2.2)</li><li>zásady pro jízdní pásy a pruhy, BUS pruh, tramvajový pás</li><li>rozšíření v oblouku</li><li>písmenný znak typu MK + příklad</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk02-01",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jak se člení prostor MK?",
+   "a": "Prostor MK je vymezen <b>uliční čarou</b> (příp. vnějším okrajem chodníku). Dělí se na <b>hlavní dopravní prostor (HDP)</b> a <b>přidružený prostor</b>.<br>U D1: dopravní a pobytový prostor, u D2 jen dopravní.",
+   "img": "prostor_mk",
+   "dulezite": true
+  },
+  {
+   "id": "mk02-02",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Co patří do hlavního dopravního prostoru a kam sahá?",
+   "a": "HDP sahá (u komunikací s obrubníky) po vnější okraj bezpečnostního odstupu. Patří do něj:<ul><li>jízdní pásy</li><li>střední dělicí pás do 20 m</li><li>tramvajový pás</li><li>pruhy BUS/trolejbus, cyklo a parkovací</li></ul>",
+   "img": "prostor_mk",
+   "dulezite": false
+  },
+  {
+   "id": "mk02-03",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Co je v přidruženém prostoru?",
+   "a": "Leží mezi HDP a uliční čarou: chodníky, cyklopásy, zeleň, parkoviště, inženýrské sítě.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-04",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Kdy se chodník nebo pás stává samostatnou komunikací?",
+   "a": "<ul><li>zelený pás širší než <b>8,00 m</b> (u skupiny B <b>3,00 m</b>) → chodník je samostatná D2</li><li>jízdní pásy vzdálené od sebe víc než <b>20 m</b> → samostatné komunikace</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-05",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaký je rozdíl mezi jízdním pásem a jízdním pruhem?",
+   "a": "<b>Jízdní pás</b> se skládá z jízdních pruhů. <b>Jízdní pruh</b> je pro jeden proud vozidel. Neplést!",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-06",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaké je pořadí důležitosti účastníků při rekonstrukci v omezeném prostoru?",
+   "a": "<b>chodci → veřejná doprava → cyklisté → motorová vozidla</b>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-07",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaké jsou šířky jízdních pruhů (a) podle skupin?",
+   "a": "<ul><li>rychlostní: <b>3,50 m</b></li><li>sběrné: 3,50; 3,25; 3,00 m</li><li>obslužné: 3,00; 2,75 (2,50–2,25) m</li></ul>Nejvýše 3,50 m, obvykle ne méně než 2,75 m. 2,75 jen pro C s malou intenzitou nebo B stísněně; až 2,25 m u dvoupruhových menšího významu se sníženou rychlostí.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk02-08",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaké šířky mají krajnice, parkovací pruh a parkovací pás?",
+   "a": "<ul><li>zpevněná krajnice <b>c</b>: 2,50; 2,00 m</li><li>nezpevněná krajnice <b>e</b>: 0,50 m (sklon 8 % ven)</li><li>parkovací pruh <b>cP</b> (podélné stání): 2,25; 2,00 (1,80) m</li><li>parkovací pás <b>cPS</b> (šikmé, kolmé): 4,50–5,00 m</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-09",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaké šířky má tramvajový pás a pruh BUS?",
+   "a": "<ul><li>tramvajový pás <b>aT</b> nezvýšený: 7,00 (6,00; až 5,70) m</li><li>zvýšený: min. 7,00 m, se stožárem v ose 8,00 m</li><li>pruh BUS/trolejbus <b>aB</b>: 3,50 / 3,50; 3,25 / 3,25; 3,00 m</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-10",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaká je šířka pruhu pro cyklisty a pro chodce?",
+   "a": "<ul><li>jízdní pruh pro cyklisty <b>aC</b>: 1,00 m</li><li>pruh pro chodce <b>aCH</b>: 0,75 m (chodník min. 2 pruhy = 1,50 m)</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk02-11",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaké šířky mají dělicí pásy a zelený pás?",
+   "a": "<ul><li>střední dělicí pás <b>d</b>: A 3,00 (2,00) m; B, C 1,50 (1,00) m; u přechodu 2,50 m</li><li>postranní dělicí pás <b>dP</b>: 1,50 (1,00) m</li><li>zelený pás <b>cZ</b>: 1,5–8,0 m</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-12",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaké šířky má bezpečnostní odstup, dělicí a vodicí proužek?",
+   "a": "<ul><li>bezpečnostní odstup <b>bO</b>: 0,25; 0,50; 0,75 m</li><li>dělicí proužek <b>vD</b>: 0,50 m (dvojitá souvislá čára)</li><li>vodicí proužek <b>v</b>: 0,50; 0,25 m (u B a C lze zúžit na 0,25 nebo vypustit, je-li vyřešeno odvodnění)</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-13",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Lze kombinovat nejmenší hodnoty všech skladebních prvků?",
+   "a": "Ne. Nejmenší hodnoty se nekombinují (jen při rekonstrukci s ověřením průjezdnosti), nevhodné jsou i kombinace největších. Šířkové uspořádání musí vždy vyhovět <b>HZS</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-14",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaké jsou bezpečnostní odstupy jízdního pruhu (Tab. 2.2)?",
+   "a": "Vkládá se vně vodicího proužku:<ul><li>k parkovacímu pruhu, přidruženému prostoru a pevné překážce: <b>0,50 m</b></li><li>k zábradlí: <b>0,25 m</b></li><li>při ≤ 30 km/h nebo stísněně lze snížit na <b>0,25 m</b></li><li>u nezpevněné krajnice vždy 0,50 m</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk02-15",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Je stožár VO pevná překážka?",
+   "a": "Ano, <b>vždy</b>. Odstup 0,50 m (0,25 m při ≤ 30 km/h).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-16",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaké odstupy má chodec od uliční čáry a cyklopruh od parkování?",
+   "a": "<ul><li>chodec – uliční čára: <b>0,25 m</b>, podél souvislé zástavby se vchody ≥ <b>1,50 m</b></li><li>cyklopruh – parkovací pruh: <b>0,75 m</b> (0,50 m)</li><li>cyklopruh – pás s kolmým/šikmým stáním: ≥ <b>1,00 m</b></li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-17",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jak se měří odstupy k tramvaji?",
+   "a": "Od <b>osy koleje</b>: 1,30 m obruba nástupního ostrůvku, 1,75 m okraj průjezdného průřezu.<br>Nástupní ostrůvek min. 2,50 m (se zábradlím 3,00 m).",
+   "img": "tram_ostruvky",
+   "dulezite": false
+  },
+  {
+   "id": "mk02-18",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaké zásady platí pro počet jízdních pruhů v zastavěném území?",
+   "a": "<ul><li>třípruhový obousměrný pás se společným středním pruhem se <b>nesmí</b> navrhovat</li><li>jednopruhový pás jen u C s vyřešenou statickou dopravou, výhybny po 80–100 m</li><li>6 a více pruhů musí být směrově rozdělených</li><li>nerozdělený čtyřpruh jen při rekonstrukci, širší pruh vně</li><li>dvoupruhové B a C: souvislý střední dělicí pás max. 80–100 m, musí jít přejet</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-19",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Kdy se zřizuje pruh BUS?",
+   "a": "Při více než <b>15 spojích/h</b> v jednom směru a více než <b>20 000 voz./24 h</b>. S cyklisty se rozšíří na <b>4,25 m</b>.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk02-20",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaký je rozdíl mezi parkovacím pruhem a parkovacím zálivem?",
+   "a": "Parkovací pruh je souvislý mezi křižovatkami. Když ho přerušují vysazené plochy, jde o <b>parkovací zálivy</b>. Parkovací pás na sběrných jen šikmo pod úhlem ≤ 45°.",
+   "img": "dvoupruh_sirky",
+   "dulezite": false
+  },
+  {
+   "id": "mk02-21",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Kdy se tramvajový pás posuzuje jako nezvýšený?",
+   "a": "Když je zvýšený nejvýše o <b>70 mm</b>. Zvýšená tvarovka přesahuje nejvýše 90 mm.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-22",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Jaké je rozšíření jízdního pruhu v oblouku (pruh 3,00/2,75 m)?",
+   "a": "<table><tr><th>R (m)</th><th>250</th><th>150</th><th>100</th><th>70</th><th>50</th><th>30</th></tr><tr><td>rozšíření (m)</td><td>0,25</td><td>0,35</td><td>0,50</td><td>0,60</td><td>0,80</td><td>1,05</td></tr></table>Při rekonstrukci se rozšiřuje každý pruh, průjezdnost se ověřuje vlečnými křivkami (TP 171).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk02-23",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Z čeho se skládá písmenný znak typu MK?",
+   "a": "<ol><li><b>Funkční skupina</b>: MR rychlostní, MS sběrná, MO obslužná, MOk obslužná s krajnicí</li><li><b>Počet pruhů</b> + písmena: c zpevněná krajnice, T tramvajový pás, d směrově rozdělená, p parkovací pruh/pás, b BUS pruh, a cyklopruh v HDP, k nezpevněná krajnice bez chodníků</li><li><b>Čísla</b>: šířka PMK / šířka HDP / návrhová rychlost</li></ol>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk02-24",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Co znamená MS2Tp 24,5/19,5/50?",
+   "a": "Sběrná dvoupruhová s <b>tramvajovým pásem</b> a <b>parkovacími pruhy</b>, šířka prostoru MK 24,5 m, HDP 19,5 m, návrhová rychlost 50 km/h.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk02-25",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Co znamená MR4dc 46,5/24,5/80?",
+   "a": "Rychlostní čtyřpruhová, <b>směrově rozdělená</b>, se <b>zpevněnou krajnicí</b>; PMK 46,5 m, HDP 24,5 m, 80 km/h.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk02-26",
+   "okruh": "usporadani",
+   "otazka": "MK 2 – Šířkové uspořádání MK",
+   "q": "Co znamená MO2a 13,5/10/50 a co se do znaku neuvádí?",
+   "a": "Obslužná dvoupruhová s <b>cyklopruhy v HDP</b>, PMK 13,5 m, HDP 10 m, 50 km/h.<br>Na zemním tělese se PMK neuvádí (MR4dck –/24,50/100). Skladba přidruženého prostoru ve znaku není, skupina D se znakem neoznačuje.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk03-00",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "MK 3 – osnova odpovědi",
+   "a": "<ul><li>typy betonových obrubníků a jejich použití</li><li>uložení obrubníku, sestava u přechodu</li><li>dlažby a propustné povrchy</li><li>co patří do vzorového příčného řezu (náčrt)</li><li>zkratky vrstev vozovky</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk03-01",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "Jaké jsou typy betonových obrubníků a kde se používají?",
+   "a": "<table><tr><th>Obrubník (mm)</th><th>Použití</th></tr><tr><td>1000/150/250</td><td>běžný silniční (líc +120 mm)</td></tr><tr><td>1000/150/300</td><td>zastávky autobusů</td></tr><tr><td>1000/150/150</td><td>přejezdový: přechody, sjezdy</td></tr><tr><td>1000/150/150–250 L a P</td><td>přechodový (náběhový) mezi 250 a 150</td></tr><tr><td>zahradní</td><td>lemuje chodník, vodicí linie 60 mm</td></tr><tr><td>kasselský</td><td>bezbariérové zastávky</td></tr><tr><td>pro ostrůvky a OK</td><td>ostrůvky, prstence OK, srpovité krajnice</td></tr></table>",
+   "img": "obrubniky",
+   "dulezite": true
+  },
+  {
+   "id": "mk03-02",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "Jak se ukládá obrubník a jaká je sestava u přechodu?",
+   "a": "Do <b>betonového lože s opěrou</b>, k vozovce silniční přídlažba 500/250/80 mm.<br>U přechodu: <b>přechodový obrubník + varovný pás + přejezdový obrubník</b> (1000/150/150, na běžný 250 přes přechodový 150–250 L/P).",
+   "img": "obrubnik_loze",
+   "dulezite": true
+  },
+  {
+   "id": "mk03-03",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "Jaké výšky mají obrubníky nad vozovkou?",
+   "a": "<table><tr><th>Kde</th><th>Výška</th></tr><tr><td>běžně</td><td>80–200 mm (obvykle +120)</td></tr><tr><td>zóna 30</td><td>80–100 mm</td></tr><tr><td>zastávky</td><td>160 mm (bezbar. 200 mm)</td></tr><tr><td>sjezd, nájezdový obrubník</td><td>+20 mm (sjezd 50–80)</td></tr><tr><td>přechod</td><td>+20 mm</td></tr></table>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk03-04",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "Jaké jsou výhody kamenných obrubníků a kde se dávají ocelové a plastové?",
+   "a": "Kamenné (žula, řezané/štípané) jsou dražší, ale mnohem odolnější mechanicky i proti zimnímu solení.<br>Ocelové (plát 3–5 mm, i corten) a plastové jen pro <b>parky a zahrady</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk03-05",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "Jaké dlažby se používají a jaké mají rozměry?",
+   "a": "Kamenné, betonové, z umělého kamene, dřevěné, pálené; nejčastěji betonová (se zámkem i bez) a kamenná.<ul><li>„parketa“ 100 × 200 mm, tl. 40, 60, 80, 100 mm</li><li>200 × 200 mm, tl. 60–100 mm</li><li>dlažba se zámkem lépe spolupůsobí</li><li>z 1 t kostek 15–17 cm se vydláždí asi 3 m²</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk03-06",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "Kdy lze použít zásakovou dlažbu?",
+   "a": "200 × 200 s distančníky, drť nebo tráva ve spárách – jen tam, kde to dovolí <b>hydrogeologický posudek</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk03-07",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "Jaké propustné a přírodní povrchy znáš?",
+   "a": "<ul><li><b>mezerovitý drenážní beton</b> – chodníky, parkoviště, málo zatížené vozovky</li><li><b>štěrkový trávník</b> – pojezdný trávník na štěrku 20–30 cm, občasné pojíždění</li><li><b>mlatové cesty</b> – parky, cyklostezky, památky</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk03-08",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "Co musí obsahovat vzorový příčný řez?",
+   "a": "<ul><li>uliční čáry a šířku prostoru MK</li><li>šířky všech prvků (chodník, zeleň, pruhy, vodicí proužky)</li><li>osu a příčné sklony se šipkou ve směru spádu</li><li>obrubníky s převýšením</li><li>skladbu vozovky a chodníku s tloušťkami</li><li>zemní pláň se sklonem ≥ 3 %</li><li>odvodnění (vpusť, trativod, příkop)</li></ul>",
+   "img": "rez_obsluzna",
+   "dulezite": true
+  },
+  {
+   "id": "mk03-09",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "Co znamenají zkratky ACO, ACL, ACP, MZK, SC, MCB, ŠD?",
+   "a": "<ul><li><b>ACO</b> asfaltový beton pro obrusné vrstvy</li><li><b>ACL</b> … pro ložní vrstvy</li><li><b>ACP</b> … pro podkladní vrstvy</li><li><b>MZK</b> mechanicky zpevněné kamenivo</li><li><b>SC</b> kamenivo zpevněné cementem</li><li><b>MCB</b> mezerovitý beton</li><li><b>ŠD</b> štěrkodrť</li></ul>",
+   "img": "detail_obrubnik",
+   "dulezite": true
+  },
+  {
+   "id": "mk03-10",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "Jaké typické detaily se kreslí ve vzorových řezech?",
+   "a": "<ul><li>příkopy trojúhelníkové a lichoběžníkové (s tvárnicemi i bez), rigol s podélným trativodem</li><li>zárubní a opěrné zdi, komunikace v náspu</li><li>tramvajové pásy, střední dělicí pás</li><li>zakončení vrstev tuhé a netuhé vozovky</li></ul>",
+   "img": "rez_prikop",
+   "dulezite": false
+  },
+  {
+   "id": "mk03-11",
+   "okruh": "usporadani",
+   "otazka": "MK 3 – Vzorové příčné řezy, obrubníky, dlažby",
+   "q": "Jaké sklony má chodník a obrubník ve vzorovém řezu obslužné MK?",
+   "a": "Vozovka střechovitě <b>2,5 %</b>, chodník <b>2 %</b> k obrubníku, chodníkový obrubník <b>+10–12 cm</b>, nájezdový +2 cm, zemní pláň ≥ 3 %.",
+   "img": "rez_obsluzna",
+   "dulezite": false
+  },
+  {
+   "id": "mk04-00",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "MK 4 – osnova odpovědi",
+   "a": "<ul><li>návrhová rychlost, rozhled pro zastavení a předjíždění</li><li>směrové řešení: mezipřímé, R min, přechodnice</li><li>příčný sklon, dostředný sklon</li><li>podélné sklony podle skupin</li><li>výškové oblouky + vzorce t, ymax, yn</li><li>výsledný sklon, vzestupnice</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk04-01",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jaké zásady platí pro návrhovou rychlost?",
+   "a": "Má být jednotná na co nejdelším úseku, mění se zpravidla v křižovatce s důležitější komunikací. Svodidla se navrhují podle rychlosti <b>dovolené</b>.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk04-02",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jaká je délka rozhledu pro zastavení (sklon 0 %)?",
+   "a": "<table><tr><th>v (km/h)</th><th>80</th><th>70</th><th>60</th><th>50</th><th>40</th><th>30</th><th>20</th></tr><tr><td>Dz (m)</td><td>90</td><td>65</td><td>45</td><td><b>35</b></td><td>25</td><td>20</td><td>11</td></tr></table>Doba postřehu a reakce 1,0 s. Na jednopruhové obousměrné komunikaci se rozhled <b>zdvojnásobuje</b> a rychlost ≤ 40 km/h.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk04-03",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Kdy se zajišťuje rozhled pro předjíždění a jak dlouhý?",
+   "a": "Jen na dvoupruhových <b>B</b> v přechodových úsecích nad 50 km/h: <b>500 / 450 / 400 m</b> pro 80 / 70 / 60 km/h.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk04-04",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jaká je nejmenší mezipřímá mezi stejnosměrnými oblouky?",
+   "a": "<table><tr><th>vn</th><th>80</th><th>70</th><th>60</th><th>50</th><th>40</th><th>30</th></tr><tr><td>přímá (m)</td><td>230</td><td>220</td><td>170</td><td>140</td><td>120</td><td>90</td></tr></table>Délka přímé se neomezuje; mezi stejnosměrné oblouky je lepší mezilehlá přechodnice.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk04-05",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jaké jsou nejmenší směrové poloměry (příčný sklon 2,5 %)?",
+   "a": "<table><tr><th>vn</th><th>80</th><th>70</th><th>60</th><th>50</th><th>40</th><th>30</th><th>20</th></tr><tr><td>R min (m)</td><td>305</td><td>220</td><td>155</td><td>100</td><td>50</td><td>27</td><td>11</td></tr></table>",
+   "img": "smerovy_oblouk",
+   "dulezite": false
+  },
+  {
+   "id": "mk04-06",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Kdy smí být na A a B prostý kružnicový oblouk?",
+   "a": "Jen při <b>R ≥ 1600 m</b>, nebo když odsun ΔR pro vložení přechodnice vyjde ≤ 0,25 m.",
+   "img": "smerovy_oblouk",
+   "dulezite": false
+  },
+  {
+   "id": "mk04-07",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jak dlouhá je přechodnice?",
+   "a": "Zpravidla klotoida. <b>L = vn</b> při klopení kolem osy pásu, <b>L = 1,5·vn</b> při klopení kolem hrany pásu nebo vodicího proužku. Složená: A2 ≤ 1,5·A1. Mezilehlá: Lm ≥ L1·(R2 − R1)/R2.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk04-08",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jaký je základní příčný sklon a jak se uspořádá?",
+   "a": "<b>2,5 %</b>, 2,0 % jen při rekonstrukcích. Nerozdělené: střechovitý nebo jednostranný; rozdělené: jednostranný pro každý pás.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk04-09",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Do jakého poloměru je nutný dostředný sklon?",
+   "a": "<table><tr><th>vn</th><th>80</th><th>70</th><th>60</th><th>50</th><th>40</th><th>30</th></tr><tr><td>R (m)</td><td>1700</td><td>1300</td><td>950</td><td>700</td><td>450</td><td>250</td></tr></table>Pod tímto poloměrem musí být dostředný sklon.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk04-10",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jaké příčné sklony mají chodník, cyklostezka a parkovací pruh?",
+   "a": "<ul><li>chodník: <b>0,5–2,0 %</b> k obrubě</li><li>cyklostezka: nejméně <b>2 %</b></li><li>parkovací a zastávkové pruhy mohou mít protisměrný sklon</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk04-11",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jaký je nejmenší podélný sklon a co když je menší?",
+   "a": "<b>0,5 %</b>. Když je menší, dodrží se 0,5 % aspoň v odvodňovacích proužcích (pilovitě ke vpustím), nebo se dá žlab s mříží.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk04-12",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jaké jsou největší podélné sklony podle skupin?",
+   "a": "<table><tr><th>Skupina</th><th>Běžně</th><th>Odůvodněně</th><th>Mimořádně</th></tr><tr><td>A</td><td>5 %</td><td>7 %</td><td>9 % (do 150 m)</td></tr><tr><td>B</td><td>6 %</td><td>8 %</td><td>12,5 % (do 100 m)</td></tr><tr><td>C, D1</td><td>9 %</td><td>12 %</td><td>15 % (do 50 m)</td></tr><tr><td>D2 cyklo</td><td>5 %</td><td>8,33 %</td><td>–</td></tr></table>Chodci max. 8,33 % (1 : 12).",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk04-13",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Kdy potřebuje stoupání odpočívadla?",
+   "a": "Úseky delší než <b>200 m</b> se sklonem nad <b>5 %</b>: odpočívadla ≥ 2,0 m dlouhá se sklonem ≤ 2 %.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk04-14",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jaké jsou nejmenší poloměry výškových oblouků?",
+   "a": "<table><tr><th>vn</th><th>80</th><th>70</th><th>60</th><th>50</th><th>40</th><th>30</th><th>20</th></tr><tr><td>Rv vypuklý</td><td>4000</td><td>3200</td><td>1800</td><td>1000</td><td>450</td><td>200</td><td>100</td></tr><tr><td>Ru vydutý</td><td>2100</td><td>1500</td><td>1000</td><td>700</td><td>350</td><td>180</td><td>110</td></tr></table>Lomy se zaoblují parabolou 2. stupně, poloměry co největší.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk04-15",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jak se vypočte výškový oblouk (t, ymax, yn)?",
+   "a": "<b>t = R·(s1 ± s2)/200</b> (sklony v %)<br><b>ymax = t²/(2R)</b><br><b>yn = xn²/(2R)</b><br>Opačná znaménka sklonů → sčítají se, stejná → odčítají.",
+   "img": "vyskovy_oblouk",
+   "dulezite": true
+  },
+  {
+   "id": "mk04-16",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Co se vkládá mezi výškové oblouky opačného a stejného smyslu?",
+   "a": "Opačného smyslu: přímý sklon <b>Cp = 100·vn²/Rv</b>. Stejného smyslu: přímkový sklon je nevzhledný → složený oblouk.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk04-17",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jak se počítá výsledný sklon a jaké má meze?",
+   "a": "<b>m = √(s² + p²)</b>. Nejvýše <b>9 %</b> na A a B, <b>15 %</b> na C; nejméně <b>0,5 %</b>.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk04-18",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Jaký je sklon vzestupnice?",
+   "a": "Vzestupnice zpravidla na délku přechodnice. Δs nejvýše <b>1,2 %</b> při vn ≤ 50 km/h, <b>0,7 %</b> při 50–100 km/h, nejméně 0,1·a′. Styk vzestupnic: R = 300·h/(s1 ± s2).",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk04-19",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Kolem čeho se klopí jízdní pás?",
+   "a": "Kolem osy pásu, osy komunikace, vnitřní nebo vnější hrany pásu, případně hrany vodicího proužku.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk04-20",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Příklad: vozovka 6 m, příčný sklon 3 %. Jaké je převýšení?",
+   "a": "Střechovitý: <b>Δh = (b/2)·p = 3,00·0,03 = 0,09 m</b> (osa o 9 cm výš než okraj).<br>Jednostranný: Δh = b·p = 6,00·0,03 = <b>0,18 m</b> mezi okraji.",
+   "img": "prevyseni",
+   "dulezite": true
+  },
+  {
+   "id": "mk04-21",
+   "okruh": "navrh",
+   "otazka": "MK 4 – Návrhové prvky (rozhled, oblouky, sklony)",
+   "q": "Co se kontroluje při napojení na stávající stav?",
+   "a": "Plynulá návaznost směrově, šířkově i výškově, respektovat vjezdy a vchody. U prahů, polštářů a ramp ověřit průjezdnost směrodatného vozidla. Dlažba na velkých sklonech klouže i za mokra.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-00",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "MK 5 a 6 – osnova odpovědi",
+   "a": "<ul><li>pojmy: křižovatka, křížení, sjezd, hranice křižovatky</li><li>druhy úrovňových křižovatek, kapacita, vzdálenosti</li><li>rozhledy na sjezdu a na křižovatce (uspořádání A, B, C, skupiny vozidel)</li><li>nároží a poloměry</li><li>přídatné pruhy (odbočovací, připojovací)</li><li>obratiště a výhybny</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk05-01",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Co je křižovatka a co křižovatkou není?",
+   "a": "Místo, kde se PK protínají nebo stýkají a aspoň dvě jsou propojené.<br><b>Není</b>: připojení účelové komunikace, nemovitosti, čerpací stanice, parkoviště, zastávky, výjezd z obytné zóny – to je <b>vjezd</b>, vyjíždějící dává přednost všem.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-02",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Co je křížení, sjezd a samostatný sjezd?",
+   "a": "<ul><li><b>křížení</b> – protnutí bez propojení (i s dráhou)</li><li><b>sjezd</b> – připojuje účelovou komunikaci</li><li><b>samostatný sjezd</b> – připojuje sousední nemovitost (na C, odůvodněně na B)</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-03",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Co je hranice křižovatky, paprsek a větev?",
+   "a": "<b>Hranice</b> – čára spojující body, kde se mění původní příčný řez (hlavní/vedlejší určuje vyhl. 104/1997 Sb.).<br><b>Paprsek</b> – od průsečíku os k hranici. <b>Větev</b> – přímá nebo vratná.<br>Pruhy: průběžný, řadicí, odbočovací, připojovací.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-04",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jaké jsou druhy úrovňových křižovatek a kde se navrhují?",
+   "a": "Průsečná, styková, vidlicová, odsazená, hvězdicová, nekonvenční, okružní. Na křížení dvoupruhových komunikací; na čtyřpruhových jen výjimečně při rekonstrukci. Mimoúrovňové na A vždy, na B odůvodněně.",
+   "img": "kriz_typy",
+   "dulezite": true
+  },
+  {
+   "id": "mk05-05",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jak roste kapacita podle typu křižovatky?",
+   "a": "<ol><li>bez úpravy přednosti (zprava)</li><li>s dopravním značením</li><li>okružní</li><li>se SSZ</li><li>mimoúrovňová</li></ol>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-06",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Proč je odsazená styková křižovatka nebezpečná?",
+   "a": "Dvojice „T“ (např. Veselí n. M.) – řidiči v ní nevědí, kdo má přednost.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-07",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jak se řeší křížení MK s dráhou?",
+   "a": "Mimoúrovňově. Přejezd jen odůvodněně na C nebo málo významné B (ČSN 73 6380). Objížďka přes další mimoúrovňové křížení max. 2000 m.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-08",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Kde je vrchol rozhledového trojúhelníku samostatného sjezdu a jaké je Dz?",
+   "a": "<b>2,00 m</b> od vnější hrany přilehlého jízdního pruhu.<table><tr><th>v (km/h)</th><th>50</th><th>40</th><th>30</th><th>20</th></tr><tr><td>Dz (m)</td><td>35</td><td>25</td><td>20</td><td>11</td></tr></table>",
+   "img": "sjezd_rozhled",
+   "dulezite": true
+  },
+  {
+   "id": "mk05-09",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jak se posuzuje dopravně významný sjezd?",
+   "a": "Čerpací stanice, parkoviště, garáže: vrchol <b>2,50 m</b> od hrany pruhu, rozhled podle ČSN 73 6102. Parkoviště do 20 stání a bytové domy do 10 bytů se posuzují jako samostatné sjezdy.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-10",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jaké překážky smějí být v rozhledovém trojúhelníku sjezdu?",
+   "a": "Nic vyššího než <b>0,7 m</b>. Výjimka: ojedinělé překážky široké ≤ 0,15 m vzdálené > 10 m od sebe (sloup VO, značka, strom). U samostatných sjezdů odůvodněně parkování osobních aut.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk05-11",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Kde jsou rozhledové body na křižovatce (ČSN 73 6102)?",
+   "a": "Na vedlejší: <b>2,0 m od přídě</b>, výška 1,0 m (skupina 1) resp. 2,0 m (skupiny 2–4). Na hlavní: příď ve výšce 1,0 m.<br>Překážka = předmět vyšší než 0,25 m pod paprskem; větve stromů ≥ 2,0 m nad paprskem.",
+   "img": "kriz_rozhled",
+   "dulezite": false
+  },
+  {
+   "id": "mk05-12",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jaká jsou uspořádání přednosti A, B, C při posuzování rozhledů?",
+   "a": "<ul><li><b>A</b> – hlavní PK + „Stůj, dej přednost v jízdě“</li><li><b>B</b> – hlavní PK + „Dej přednost v jízdě“</li><li><b>C</b> – přednost zprava</li></ul>Když A vyjde, stačí na vedlejší „Dej přednost“; když ne, dává se „Stop“.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk05-13",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jaké jsou skupiny vozidel pro rozhledy?",
+   "a": "<table><tr><th>Sk.</th><th>Vozidlo</th><th>Délka</th><th>Zrychlení</th></tr><tr><td>1</td><td>osobní, dodávka</td><td>6 m</td><td>2,2 m/s²</td></tr><tr><td>2</td><td>popelářský vůz, nákladní, autobus</td><td>10 m</td><td>1,7 m/s²</td></tr><tr><td>3</td><td>kloubový bus, jízdní souprava</td><td>18 m</td><td>1,3 m/s²</td></tr><tr><td>4</td><td>nejdelší vozidlo</td><td>22 m</td><td>1,2 m/s²</td></tr></table>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-14",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jaké jsou hodnoty rozhledu pro uspořádání A při 50 km/h?",
+   "a": "Dvoupruhová hlavní: <b>XB / XC = 70 / 65 m</b> (sk. 1), 80 / 65 m (sk. 2).<br>Vrchol 3 m od okraje vodicího proužku, YB = 8,5 m, YC = 5,0 m. Reakční doba 1,0 s v intravilánu, 1,5 s v extravilánu.",
+   "img": "kriz_rozhled",
+   "dulezite": false
+  },
+  {
+   "id": "mk05-15",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Které pohyby jsou na křižovatce nejnáročnější na rozhled?",
+   "a": "Odbočení <b>vlevo z vedlejší</b> (vůči vozidlu zprava) a <b>vpravo z vedlejší</b> (vůči vozidlu zleva).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-16",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jak se dovolená rychlost sníží mezní rychlostí v oblouku?",
+   "a": "vm = √(127·R·(f + 0,01·p)), kde f = 0,25.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-17",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Proč se odrazná zrcadla používají jen výjimečně?",
+   "a": "Opticky klamou, mlží se a v noci jsou nepoužitelná (TP 119). Rozhled se má prověřit ve 3D a rekognoskací.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-18",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jak se navrhuje nároží a jaký je nejmenší poloměr R0?",
+   "a": "Podle vlečných křivek s odstupem 0,50 m (min. 0,25). Lépe složený oblouk 2 : 1 : 2 (2 : 1 : 3).<table><tr><th>Vozidlo</th><th>R0 dovolený / doporučený</th></tr><tr><td>osobní, dodávka</td><td>5 / 6 m</td></tr><tr><td>malý nákladní, linkový bus</td><td>7 / 8 m</td></tr><tr><td>velký nákladní, dálkový bus, návěs</td><td>9 / 10 m</td></tr><tr><td>kloubový bus, přívěsová souprava</td><td>12 / 15 m</td></tr></table>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk05-19",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jaké funkce mají dopravní ostrůvky?",
+   "a": "Dělicí, směrovací a ochranné: oddělují proudy, zpomalují, chrání chodce, nesou zařízení.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-20",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jaké podélné sklony jsou dovoleny v křižovatce?",
+   "a": "Min. 0,5 % (na větvích 0,3 %), max. <b>4 %</b> (odůvodněně 6 %). Lom sklonu na styku paprsků max. 4 % (5 %). Součástí dokumentace je výkres projektových vrstevnic.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-21",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jaké šířky mají přídatné pruhy na MK a kde se nesmějí navrhovat?",
+   "a": "A 3,50 m, B 3,25/3,00 m, C 3,00/2,75 m; max. o 0,25 m užší než průběžný.<br>Na <b>D1</b> se nenavrhují, na C jen odůvodněně. Do přídatného pruhu se nesmí napojit sjezd ani křižovatka.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk05-22",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Z čeho se skládá odbočovací pruh?",
+   "a": "<b>Lpo = Lv + Ld + Lc</b> (vyřazovací + zpomalovací + čekací).<ul><li>Lv pro 50 km/h: 40 m (pruh 3,5), 35 m (3,0), na MK lze zkrátit o 50 %</li><li>Ld = ((0,75·vn)² − vc²)/(26·(d + s/100)), d = 1,7 m/s², max. 240 m</li><li>Lc vlevo = (6 + 8·pn)·Pv</li><li>vlevo na hlavní vždy čekací úsek</li></ul>",
+   "img": "odbocovaci_pruh",
+   "dulezite": true
+  },
+  {
+   "id": "mk05-23",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jak se navrhuje zkrácený odbočovací pruh vlevo a rozšíření pro objetí?",
+   "a": "Zkrácený (≤ 50 km/h) = ½ rozšiřovacího klínu + Lc (o 1 m delší než nejdelší vozidlo, min. 10 m).<br>Rozšíření pro objetí odbočujícího vlevo: <b>5,5 m</b> (5,0; stísněně 4,75 m), plné rozšíření 20 m.",
+   "img": "objeti_vlevo",
+   "dulezite": false
+  },
+  {
+   "id": "mk05-24",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Z čeho se skládá připojovací pruh?",
+   "a": "<b>La + Lm + Lz</b> (zrychlovací + manévrovací + zařazovací).<ul><li>La = ((0,75·vn)² − va²)/(26·(a − s/100)), a = 1,2 m/s², max. 120 m</li><li>Lm pro 50/60/70/80 km/h: 75/85/100/115 m</li><li>na MÚK místo La oddělovací úsek Lod = 30 m</li><li>rozšiřovací klín Lr = vn·√d′, „S“ klín do 50 km/h</li></ul>",
+   "img": "pripojovaci_pruh",
+   "dulezite": false
+  },
+  {
+   "id": "mk05-25",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Kdy se zřizuje obratiště a jaké má rozměry?",
+   "a": "Na konci slepé komunikace delší než <b>100 m</b>, parkovat se nesmí.<ul><li>okružní: vnější průměr <b>12 m</b> osobní, <b>25 m</b> nákladní a autobusy</li><li>úvraťové (T, L, Y) pro osobní: délka 12 m (9 m), šířka úvratě 2,5 m</li><li>úvraťové pro nákladní ne, kromě popelářů a HZS</li></ul>",
+   "img": "obratiste",
+   "dulezite": true
+  },
+  {
+   "id": "mk05-26",
+   "okruh": "krizovatky",
+   "otazka": "MK 5 a 6 – Úrovňové křižovatky, sjezdy, výhybny, obratiště",
+   "q": "Jaké parametry má výhybna?",
+   "a": "Rozšíření o <b>2,75 m</b> na délku <b>15 m</b>, celkem ≥ 5,50 m. Pro osobní stačí 2,00 × 12 m (celkem ≥ 4,80 m). Náběhy 10 m (osobní 6, stísněně 3 m). Vzdálenost <b>100–200 m</b> se vzájemnou viditelností, sklon ≤ 6 %.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk14-00",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "MK 5b – osnova odpovědi",
+   "a": "<ul><li>úrovňové křižovatky podle uspořádání, tvaru a stupně usměrnění (schémata)</li><li>kdy a proč MÚK, výhody a nevýhody</li><li>části MÚK, křižný bod, průpletový úsek, kolektor</li><li>4 skupiny MÚK a jejich typy (náčrty)</li><li>větve MÚK</li><li>typy rozhledů, rozhledové pole</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk14-01",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Jak se dělí úrovňové křižovatky podle uspořádání?",
+   "a": "Bez určení přednosti (přednost zprava), s určením přednosti dopravním značením, se světelnou signalizací.",
+   "img": "kriz_typy",
+   "dulezite": true
+  },
+  {
+   "id": "mk14-02",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Jak se dělí úrovňové křižovatky podle stupně usměrnění?",
+   "a": "<ul><li>dopravní značení určující přednost</li><li>dělicí ostrůvek na hlavní nebo vedlejší</li><li>řadicí pruhy vlevo/vpravo, připojovací pruhy</li><li>dopravní ostrůvky a dělicí pásy</li><li>u okružních: nepojížděný / částečně / občas pojížděný ostrov, spojovací větev vpravo, turbínové uspořádání</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk14-03",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Kdy a proč se navrhuje MÚK?",
+   "a": "Na dálnicích a silnicích s Vn > 100 km/h vždy, na MK <b>A vždy</b>, na <b>B odůvodněně</b>; i tam, kde správně navržená úrovňová křižovatka nezvládá intenzitu.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk14-04",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Jaké jsou výhody a nevýhody MÚK?",
+   "a": "<b>Výhody</b>: bezpečnost, plynulost, nemusí mít křižné body, nezáleží na úhlu křížení, stavba po etapách.<br><b>Nevýhody</b>: vysoké náklady, velký zábor, u složitých typů horší orientace.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk14-05",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Z jakých částí se skládá MÚK?",
+   "a": "<ul><li>mostní objekt</li><li>odbočovací a připojovací pruhy</li><li>větve (rampy) a jejich vyústění</li><li>průběžné pruhy</li><li>průpletové úseky a kolektorové pásy</li></ul>",
+   "img": "muk_casti",
+   "dulezite": false
+  },
+  {
+   "id": "mk14-06",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Co je křižný bod, průpletový úsek a kolektorový pás?",
+   "a": "<ul><li><b>křižný bod</b> – jízdní směry se kříží</li><li><b>průpletový úsek</b> – dva proudy téhož směru se proplétají (jeden se připojuje, druhý odbočuje)</li><li><b>kolektorový pás</b> – fyzicky oddělený přídatný pás pro odpojení, připojení a průplet; propojí blízké křižovatky</li></ul>",
+   "img": "muk_hvezdicova_proplet",
+   "dulezite": false
+  },
+  {
+   "id": "mk14-07",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Jaké jsou 4 skupiny MÚK podle uspořádání?",
+   "a": "<ol><li>s křižnými body</li><li>s průpletovými úseky</li><li>bez průpletů, s vratnými větvemi</li><li>bez průpletů, bez vratných větví a bez křižných bodů (útvarové)</li></ol>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk14-08",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Jaké MÚK mají křižné body?",
+   "a": "<ul><li><b>jednovětvová</b> – málo, nerozdělené komunikace</li><li><b>kosodélná (diamant)</b> – 4 rampy, malý zábor, typická ve městech; křižné body lze nahradit OK</li><li><b>deltová a osmičková</b> (poloviční čtyřlístek) – nejčastější pro rozdělenou × nerozdělenou, rozšiřitelné na čtyřlístek</li></ul>",
+   "img": "muk_jednovetvova_kosodelna",
+   "dulezite": false
+  },
+  {
+   "id": "mk14-09",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Jaké MÚK mají průpletové úseky?",
+   "a": "Nemají křižné body, levé odbočení smyčkou.<ul><li><b>srdcovitá</b> – malý zábor, levná</li><li><b>čtyřlístková</b> – 4 průplety, jen 1 most, po etapách</li><li><b>dvojlístková</b> – 6 mostů</li><li><b>prstencová</b> – 5 mostů, lze napojit více větví</li></ul>",
+   "img": "muk_srdcovita_ctyrlistkova",
+   "dulezite": false
+  },
+  {
+   "id": "mk14-10",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Jaké MÚK jsou bez průpletů s vratnými větvemi?",
+   "a": "<ul><li><b>trubkovitá</b> – typický přivaděč, levo- i pravostranná</li><li><b>sdružená trubkovitá</b> – zaústění daleko od sebe nebo malý provoz</li><li><b>hruškovitá</b> – přivaděč</li></ul>",
+   "img": "muk_trubkovita",
+   "dulezite": false
+  },
+  {
+   "id": "mk14-11",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Jaké jsou útvarové MÚK?",
+   "a": "<ul><li><b>rozštěpová</b> – tříramenná</li><li><b>spirálová (větráková)</b> – málo, drahá</li><li><b>turbínová</b> – 2 patra, rychlé levé odbočení</li><li><b>hvězdicová (maltézský kříž)</b> – min. 4 patra, velká intenzita</li></ul>",
+   "img": "muk_spiralova_turbinova",
+   "dulezite": false
+  },
+  {
+   "id": "mk14-12",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Jaké zásady platí pro větve MÚK?",
+   "a": "<ul><li>návrhová rychlost se sníží na 50–40 km/h</li><li>obousměrné větve min. dvoupruhové</li><li>jednopruhová větev musí umožnit objetí stojícího vozidla, šířka ≥ 5,5 m</li><li>oblouky s přechodnicemi nebo složené ze 3 kruhových</li><li>podélný sklon ≤ 8 %, příčný 6 % (výjimečně 8 %)</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk14-13",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Jaké jsou druhy rozhledů a kde se posuzují?",
+   "a": "<ul><li>rozhled pro zastavení (Dz) – po celé trase</li><li>rozhled pro předjíždění</li><li>rozhledová pole</li><li>rozhledové trojúhelníky</li></ul>Posuzují se na křižovatkách, sjezdech, samostatných sjezdech a u přechodů.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk14-14",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Co je rozhledové pole?",
+   "a": "Řidič na vedlejší musí včas vidět značku určující přednost a stihnout zastavit. Délka pole = <b>Dz</b>, oko řidiče v ose pruhu, příď ≥ 1,0 m od okraje. V poli nesmí být překážky. Když nejde zajistit → předběžná značka (žluté světlo, zvýrazněný podklad).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk14-15",
+   "okruh": "krizovatky",
+   "otazka": "MK 5b – Typy křižovatek a mimoúrovňové křižovatky",
+   "q": "Co je rozhledový trojúhelník a jaký má princip?",
+   "a": "Prostor nad křižovatkou, který musí zůstat volný. Tvoří ho <b>oko řidiče na vedlejší</b>, <b>vozidlo na hlavní</b> ve vzdálenosti podle dovolené rychlosti a <b>kolizní bod</b>. Řidič z vedlejší musí stihnout vjet, aniž by vozidlo na hlavní muselo prudce brzdit.",
+   "img": "kriz_rozhled",
+   "dulezite": true
+  },
+  {
+   "id": "mk07-00",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "MK 7 – osnova odpovědi",
+   "a": "<ul><li>pojmy: okružní pás, středový ostrov, prstenec, dělicí ostrůvek</li><li>MOK vs. JOK vs. TOK (tabulka, náčrt)</li><li>sklony okružního pásu, obrubníky prstence</li><li>rychlost průjezdu, rozhledy</li><li>přechody a zastávky u OK</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk07-01",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Jak funguje okružní křižovatka?",
+   "a": "Vozidla na vjezdu odbočují vpravo a jedou proti směru hodinových ručiček. Vjíždějící dávají přednost vozidlům na okruhu (jinak klesá kapacita a roste nehodovost).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk07-02",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Co je středový ostrov, prstenec a dělicí ostrůvek?",
+   "a": "<ul><li><b>středový ostrov</b> – fyzická překážka (u MOK výjimečně optická)</li><li><b>prstenec</b> – záměrně nerovná pojížděná část okraje ostrova; zpomalí osobní auta, umožní průjezd kamionů</li><li><b>dělicí ostrůvek</b> – 5–25 m, plocha ≥ 5,0 m², zpomaluje, nese značky, chrání chodce</li></ul>",
+   "img": "mok_jok",
+   "dulezite": false
+  },
+  {
+   "id": "mk07-03",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Proč se nenavrhují soustředné vícepruhové OK?",
+   "a": "Proplétání a nehody. Nahradila je <b>turbo-okružní</b> křižovatka.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk07-04",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Roste kapacita okružní křižovatky s průměrem?",
+   "a": "<b>Ne.</b> A OK nevyřeší všechny problémy úrovňových křižovatek.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk07-05",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Jaké jsou průměry MOK a JOK?",
+   "a": "<b>MOK 12–23 m</b>, <b>JOK 23–50 m</b> (nad 50 m se nedoporučuje).",
+   "img": "mok_jok",
+   "dulezite": true
+  },
+  {
+   "id": "mk07-06",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Porovnej MOK, JOK a TOK.",
+   "a": "<table><tr><th></th><th>MOK</th><th>JOK</th><th>TOK</th></tr><tr><td>D</td><td>12–23 m</td><td>23–50 m</td><td>podle typu</td></tr><tr><td>ostrov</td><td>celý pojížděný</td><td>zvýšený ≥ 1,0 m, s prstencem</td><td>zvýšený, pruhy fyzicky oddělené</td></tr><tr><td>směrodatné vozidlo</td><td>osobní (dodávka)</td><td>osobní, nákladní, bus</td><td>podle návrhu</td></tr><tr><td>použití</td><td>C a D1, zklidnění</td><td>silnice i MK</td><td>vyšší kapacita ~2700–3200 voz/h</td></tr><tr><td>obrubník</td><td>20–40 mm, max. 80</td><td>20–50, zkosený 80</td><td>80 mm</td></tr></table>",
+   "img": "mok_jok",
+   "dulezite": true
+  },
+  {
+   "id": "mk07-07",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Jaké jsou největší sklony okružního pásu?",
+   "a": "Odstředný příčný <b>3,5 %</b>, nakloněná rovina <b>5 %</b>, rozdíl vůči ostrovu (prstenci) <b>6 %</b>. Odvodnění se dokládá vrstevnicovým plánem.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk07-08",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Proč se paprsky OK vychylují od osy?",
+   "a": "O 5–15°: vozidla zpomalí, rozměrná lépe projedou, vjezd se oddálí od výjezdu. Pevné překážky ≥ 1,0 m od vnějšího okraje zpevnění.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk07-09",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Jaké jsou zásady pro MOK?",
+   "a": "Zklidňující prvek, ne kapacitní; na A a B se obvykle nenavrhuje. Okružní pás 4,0–5,1 m, vjezdy jednopruhové s ostrůvkem nebo dopravním stínem. Rozhled: vrchol 3,0 m od okraje okružního pásu.",
+   "img": "ok_rozhled",
+   "dulezite": false
+  },
+  {
+   "id": "mk07-10",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Jaká je rychlost průjezdu JOK?",
+   "a": "Osobní auto nejvýše <b>30–35 km/h</b> (f = 0,40), směrodatné vozidlo nejméně <b>20 km/h</b> (stísněně 10 km/h). Příčné zrychlení max. 0,33 g. Ostrov nesmí dovolit tangenciální průjezd.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk07-11",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Jak se osazují obrubníky prstence JOK?",
+   "a": "Prstenec <b>20–50 mm</b> nad okružním pásem (zkosený max. 80 mm), mezi prstencem a ostrovem rozdíl <b>200 mm</b>.",
+   "img": "prstenec",
+   "dulezite": true
+  },
+  {
+   "id": "mk07-12",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Jak široký je okružní pás a prstenec JOK podle průměru?",
+   "a": "<table><tr><th>D (m)</th><th>24</th><th>30</th><th>40</th><th>50</th></tr><tr><td>okružní pás</td><td>7,00</td><td>6,00</td><td>5,10</td><td>4,70</td></tr><tr><td>prstenec</td><td>2,70</td><td>1,80</td><td>1,20</td><td>1,00</td></tr></table>Vjezd mezi obrubami ≥ 3,5 m, s dělicím pásem 5,5 m.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk07-13",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Jaký je rozhled na vjezdu do JOK?",
+   "a": "Pro 30 km/h: XB = 31 m, YB = 25 m v zastavěném území (38/35 m mimo). Na okružním pásu se Dz vynáší 2,0 m od okraje ostrova.",
+   "img": "ok_rozhled",
+   "dulezite": false
+  },
+  {
+   "id": "mk07-14",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Kde je přechod a zastávka BUS u okružní křižovatky?",
+   "a": "Přechod nebo místo pro přecházení asi <b>5,0 m</b> od vnějšího okraje okružního pásu. Zastávka za výjezdem <b>musí být v zálivu</b> (u TOK před vjezdem smí být v pruhu).",
+   "img": "ok_prechod",
+   "dulezite": true
+  },
+  {
+   "id": "mk07-15",
+   "okruh": "krizovatky",
+   "otazka": "MK 7 – Okružní křižovatky (MOK, JOK, TOK)",
+   "q": "Jak funguje turbo-okružní křižovatka?",
+   "a": "Rozřazení do pruhů už před křižovatkou, spirálové pruhy fyzicky oddělené → <b>nevzniká proplétání</b>. Typy: vejce, základní, koleno, propnuté koleno. Turboblok ze spirál R1–R4. Rychlost max. 30–35 km/h.",
+   "img": "tok",
+   "dulezite": false
+  },
+  {
+   "id": "mk08-00",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "MK 8 – osnova odpovědi",
+   "a": "<ul><li>přechod vs. místo pro přecházení, pravidla</li><li>chodníky: pruh pro chodce, průchozí prostor, překážky</li><li>postup když se chodníky nevejdou</li><li>výšky obrubníků</li><li>kde a jak přechody: délka, šířka, ostrůvek</li><li>hmatové prvky u přechodu, rozhledy u přechodu (náčrt v půdorysu)</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk08-01",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jaký je rozdíl mezi přechodem pro chodce a místem pro přecházení?",
+   "a": "<b>Přechod</b> je vyznačený dopravní značkou, řidič nesmí ohrozit ani omezit chodce.<br><b>Místo pro přecházení</b> je stavebně upravený úsek, chodec nemá přednost, přechází kolmo; přechod nenahrazuje.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk08-02",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jaká pravidla platí u přechodu (zák. 361/2000 Sb.)?",
+   "a": "Na přechodu a <b>5 m před ním</b> se nesmí zastavit ani stát. Je-li blíž než <b>50 m</b> řízená křižovatka, přechod nebo místo pro přecházení, chodec musí přecházet tam.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk08-03",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jak široký je pruh pro chodce a průchozí prostor?",
+   "a": "Pruh <b>0,75 m</b>, odstup od HDP 0,50 (0,25) m, od uliční čáry 0,25 m.<br>Průchozí prostor ≥ <b>1,50 m</b> široký a 2,20 m vysoký; stísněně 1,00 m na max. 50 m. Chodník v zástavbě ≥ 2,00 m.",
+   "img": "chodnik_prekazka",
+   "dulezite": true
+  },
+  {
+   "id": "mk08-04",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jak smí překážka zužovat chodník?",
+   "a": "Do šířky 1,5 m nesmí zasahovat nic širšího než 0,15 m. Ojedinělý sloup může zúžit průchod až na <b>0,90 m</b>, nejblíže 10 m od dalšího. Sloupky proti parkování ≥ 0,60 m vysoké.",
+   "img": "chodnik_prekazka",
+   "dulezite": false
+  },
+  {
+   "id": "mk08-05",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jak postupovat, když se chodníky 2 × 1,50 m nevejdou?",
+   "a": "<ol><li>zúžit jízdní pruhy</li><li>vypustit cyklopruhy</li><li>vypustit vodicí proužky</li><li>vypustit bezpečnostní odstupy</li><li>změnit na jednopruhovou</li><li>jednostranný chodník 1,50 m</li><li>omezit rychlost</li></ol>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk08-06",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Kdy lze chodníky vynechat a kdy se přecházení soustředí na přechody?",
+   "a": "Pod <b>500 voz./24 h</b> v obytné zástavbě → smíšený provoz. Nad <b>5 000 voz./24 h</b> se přecházení soustředí na přechody. A a ≥ 70 km/h bez chodců nebo s důsledným oddělením.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk08-07",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Kdy je nevhodný společný provoz chodců a cyklistů?",
+   "a": "Při obchodním využití, sklonu nad 3 %, hustých vstupech, častých zastávkách a průchozím prostoru užším než 2,50 m.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk08-08",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jak se odděluje chodník od dopravy podle rychlosti?",
+   "a": "Nad 70 km/h: dělicí pás ≥ 8 m nebo svodidla. Kolem 50 km/h: zvýšený obrubník, při silném provozu dělicí pás 1,50 m. Zelený dělicí pás ≥ 1,50 m (doporučeno 3,00 m).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk08-09",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jaké výšky mají obrubníky u chodníku?",
+   "a": "<table><tr><th>Situace</th><th>Výška nad HDP</th></tr><tr><td>zvýšený chodník</td><td>0,10–0,20 m (rekonstrukce 0,08)</td></tr><tr><td>sjezd, vjezd do obytné/pěší zóny</td><td>0,05–0,08 m, snížení < 6,0 m</td></tr><tr><td>přechod, přejezd přes chodník</td><td><b>0,02 m</b></td></tr></table>Obrubník nižší než 0,08 m musí mít varovný pás.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk08-10",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jaký sklon má nájezdová rampa chodníku a co musí zůstat?",
+   "a": "Podélně max. <b>12,5 % (1 : 8)</b>. Průchod ≥ <b>0,90 m</b> se sklonem ≤ 2 %, jinak se chodník sníží v celé šířce.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk08-11",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Kde se navrhují přechody a při jaké rychlosti?",
+   "a": "Na A a nad 70 km/h jen mimoúrovňově (po 500 m v zástavbě). Na B na ramenech křižovatek, při > 50 chodců/h. V zónách 30 obvykle ne. Přechod jen při dovolené rychlosti ≤ <b>50 km/h</b> (u škol 30 km/h). Nezařízený přechod jen přes 2 protisměrné pruhy.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk08-12",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jaká je největší délka neděleného přechodu a šířka přechodu?",
+   "a": "Délka max. <b>6,50 m</b> (7,00 m s linkovou dopravou / rekonstrukce; v nároží +1 m, odůvodněně +3 m).<br>Šířka <b>4,00 m</b> (po 1 m, min. 3,00 m).",
+   "img": "prechod_pudorys",
+   "dulezite": true
+  },
+  {
+   "id": "mk08-13",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jaké parametry má ostrůvek a čekací plocha u přechodu?",
+   "a": "Ostrůvek šířka <b>2,50 m</b> (2,00, min. 1,50 m). Čekací plocha 0,50 m²/chodce (min. 0,30). Odsun přechodu od směru chůze max. 5 m, náběh zúžení 1 : 20.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk08-14",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jaká opatření se dělají u přechodu a kde se nesmí zřídit?",
+   "a": "Zúžení, ostrůvky, vysazené chodníkové plochy, zvýšené plochy, prahy, odlišné osvětlení.<br>Nesmí: bez rozhledu (oblouky, vrcholy), bez vyčkávacího prostoru, u stánků a přístřešků.",
+   "img": "prechod_vysazene",
+   "dulezite": false
+  },
+  {
+   "id": "mk08-15",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jaké hmatové prvky jsou u přechodu?",
+   "a": "Varovný pás za obrubníkem v celé délce snížení pod 0,08 m. Signální pás od vodicí linie v ose přechodu, ≥ 1,50 m dlouhý, varovný ho přesahuje ≥ 0,80 m. Na místě pro přecházení signální pás odsazen 0,30–0,50 m. Vodicí pás přechodu: delší než 8 m, šikmý, nebo R < 12 m.",
+   "img": "prechod_pudorys",
+   "dulezite": true
+  },
+  {
+   "id": "mk08-16",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jaké jsou rozhledy u přechodu (Tab. 8.4)?",
+   "a": "<table><tr><th></th><th>50 km/h</th><th>40</th><th>30</th></tr><tr><td>rozlišitelnost přechodu</td><td><b>100 m</b></td><td>60</td><td>50</td></tr><tr><td>řidič ↔ chodec</td><td>50 m</td><td>35</td><td>30</td></tr><tr><td>rozhled pro zastavení</td><td>35 m</td><td>25</td><td>15</td></tr></table>Chodec musí být vidět 1,0 m od obruby. S vysazenou plochou lze délky zkrátit na polovinu (min. 5 m).",
+   "img": "prechod_rozhled",
+   "dulezite": true
+  },
+  {
+   "id": "mk08-17",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Jak má být přechod osvětlen?",
+   "a": "Samostatné přisvětlení jiným odstínem světla, zapínané dřív a vypínané později (ČSN EN 13201). Fluorescence + blikající světlo v noci oslňuje.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk08-18",
+   "okruh": "chodci",
+   "otazka": "MK 8 – Pěší doprava, přechody, místa pro přecházení",
+   "q": "Co nesmí chybět na výkresu přechodu v půdorysu?",
+   "a": "<ul><li>šířka 4,00 m (min. 3,00), délka max. 6,50 m</li><li>snížený obrubník +0,02 m, náběhové obrubníky</li><li>varovný pás 0,40 m, přesah ≥ 0,80 m</li><li>signální pás 0,80–1,00 m k vodicí linii, ≥ 1,50 m</li><li>rampy ≤ 12,5 %, průchod ≥ 0,90 m</li><li>V 7a a IP 6</li><li>podle potřeby ostrůvek 2,50 m</li></ul>",
+   "img": "prechod_pudorys",
+   "dulezite": true
+  },
+  {
+   "id": "mk09-00",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "MK 9 – osnova odpovědi",
+   "a": "<ul><li>osoby s omezenou schopností pohybu a orientace, předpisy</li><li>hmatové prvky a jejich rozměry</li><li>přirozená a umělá vodicí linie</li><li>chodníky a přechody, sklony</li><li>zastávky, vyhrazená stání (počty)</li><li>schodiště a rampy</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk09-01",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Jaké předpisy platí pro bezbariérové užívání?",
+   "a": "Vyhl. 398/2009 Sb. je zrušená. Platí <b>vyhl. 146/2024 Sb.</b> a <b>ČSN 73 4001</b> (červenec 2024).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk09-02",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Kdo je osoba s omezenou schopností pohybu nebo orientace?",
+   "a": "Osoba s pohybovým, zrakovým nebo sluchovým postižením, pokročilého věku, těhotná žena, osoba s kočárkem nebo dítětem do 3 let.",
+   "img": "osoby_sirky",
+   "dulezite": false
+  },
+  {
+   "id": "mk09-03",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Na co se ČSN 73 4001 nevztahuje a co je nadřazeno?",
+   "a": "Neplatí pro rodinné domy, rekreační stavby, průmyslové a skladové areály (kromě prostor pro veřejnost). <b>Bezpečnost je nadřazena přístupnosti.</b>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk09-04",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Jaké rozměry mají hmatové prvky?",
+   "a": "<table><tr><th>Prvek</th><th>Šířka</th></tr><tr><td>umělá vodicí linie</td><td>≥ 400 mm venku (300 uvnitř)</td></tr><tr><td>signální pás</td><td>800–1000 mm, délka ≥ 1500</td></tr><tr><td>varovný pás</td><td>400 mm, přesah ≥ 800 mm</td></tr><tr><td>hmatný pás</td><td>300–400 mm</td></tr><tr><td>vodicí pás</td><td>550 mm</td></tr></table>",
+   "img": "hmat_prechod",
+   "dulezite": true
+  },
+  {
+   "id": "mk09-05",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Co je přirozená vodicí linie a kdy se doplňuje umělá?",
+   "a": "Např. zástavba nebo obrubník ≥ 60 mm (obrubník do vozovky ne). Přerušení delší než <b>8000 mm</b> se doplní umělou linií.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk09-06",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Jak se značí styk signálních pásů a jaké požadavky má hmatová dlažba?",
+   "a": "Styk dvou signálních pásů přerušením na šířku pásu. Dlažba barevně kontrastní, lemovaná hladkým povrchem ≥ 0,25 m, nesmí se použít k jinému účelu. Sloupek SSZ v signálním pásu, max. 0,75 m od bezpečnostního odstupu.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk09-07",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Jaké sklony smí mít bezbariérový chodník?",
+   "a": "Šířka ≥ 1500 mm (u překážky 900). Podélně max. <b>1 : 12 (8,33 %)</b>, příčně max. <b>1 : 50 (2 %)</b>. Nad 5 % a 200 m odpočívadla ≥ 1500 mm.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk09-08",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Jak se upravuje chodník u přechodu (bezbariérově)?",
+   "a": "Obrubník snížený na <b>20 mm</b>, chodník se spaduje ≤ 12,5 %, průchod ≥ 0,90 m s příčným ≤ 2 %. Varovný pás i u výjezdů z garáží a parkovišť.",
+   "img": "hmat_snizeny",
+   "dulezite": false
+  },
+  {
+   "id": "mk09-09",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Jaké požadavky platí pro povrch a překážky na chodníku?",
+   "a": "Součinitel smykového tření ≥ 0,5 (rampy 0,5 + tgα). Ochrana ve výšce 1100 mm a zarážka pro hůl 100–250 mm. Z fasády ve výšce 250–2200 mm max. 100 mm.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk09-10",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Jaké parametry má bezbariérová zastávka?",
+   "a": "Nástupní hrana <b>200 mm</b>, u označníku signální pás. Nástupiště ≥ 2,0 m (průchod 1,5). Do 1,1 m od hrany max. 2 barvy. Průchod u označníku 0,9 m, štítek v Braillově písmu.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk09-11",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Kolik vyhrazených stání pro ZTP musí mít parkoviště?",
+   "a": "<table><tr><th>Stání celkem</th><th>Vyhrazených</th></tr><tr><td>2–20</td><td>1</td></tr><tr><td>21–40</td><td>2</td></tr><tr><td>41–60</td><td>3</td></tr><tr><td>61–80</td><td>4</td></tr><tr><td>81–100</td><td>5</td></tr><tr><td>101–150</td><td>6</td></tr><tr><td>151–200</td><td>7</td></tr><tr><td>201–300</td><td>8</td></tr><tr><td>301–400</td><td>9</td></tr><tr><td>401–500</td><td>10</td></tr><tr><td>nad 500</td><td>2 %</td></tr></table>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk09-12",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Kolik vyhrazených stání má parkoviště se 45 stáními?",
+   "a": "<b>3</b> (rozmezí 41–60).",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk09-13",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Jaké rozměry má vyhrazené stání ZTP?",
+   "a": "Kolmé šířka ≥ <b>3500 mm</b> (vč. manipulačního prostoru 1200 mm), podélné ≥ 7000 × 3500 mm. Sklon podélně ≤ 2 %, příčně ≤ 2,5 %. Značka IP 12 + dodatková, VDZ V 10f.",
+   "img": "ztp_stani",
+   "dulezite": true
+  },
+  {
+   "id": "mk09-14",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Jaké parametry má schodiště na MK?",
+   "a": "Sklon ramene max. 28°, stupeň max. 160 mm. Madla oboustranně ve 900 mm, přesah 150 mm. Nástupní a výstupní stupeň: žlutý pruh 100 mm, max. 50 mm od hrany.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk09-15",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Jaké parametry má bezbariérová rampa?",
+   "a": "<ul><li>šířka ≥ 1500 mm</li><li>podélně max. <b>1 : 16 (6,25 %)</b>, příčně max. 1 %</li><li>do délky 3000 mm až 1 : 8 (12,5 %)</li><li>nad 9000 mm podesta ≥ 1500 mm</li><li>vodicí tyč ve výšce 250 mm</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk09-16",
+   "okruh": "chodci",
+   "otazka": "MK 9 – Bezbariérové úpravy, hmatové prvky",
+   "q": "Jaké plochy jsou před vstupem a výtahem?",
+   "a": "Před vstupem 1500 × 1500 mm (dveře ven 1500 × 2000). Vstup ≥ 1250 mm, dveře ≥ 900 mm. Před výtahem 1500 × 1500, klec ≥ 1100 × 1400. U automatů 1000 × 1200, ovládání 600–1200 mm.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk10-00",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "MK 10 – osnova odpovědi",
+   "a": "<ul><li>krátkodobé a dlouhodobé stání, princip výpočtu počtu stání</li><li>vyhrazená stání ZTP</li><li>rozměry vozidel a stání (podélné, kolmé, šikmé)</li><li>odstupy od překážek</li><li>dobíjecí body</li><li>zastávky: mys, záliv, nástupní hrana, nástupiště</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk10-01",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaký je rozdíl mezi krátkodobým a dlouhodobým stáním?",
+   "a": "<b>Krátkodobé</b> – návštěvníci (nákup, návštěva). <b>Dlouhodobé</b> – zaměstnanci a rezidenti. Hromadná garáž má více než 3 stání.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk10-02",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaký je princip výpočtu počtu parkovacích stání?",
+   "a": "<ol><li>rozlišit krátkodobá a dlouhodobá stání</li><li>základní počet podle přílohy 1 vyhl. 146/2024 Sb.</li><li>celkový = základní × procentuální korekce z územního plánu</li><li>zaokrouhlit až na konci (0,5 a víc nahoru)</li><li>z celku určit vyhrazená stání ZTP</li></ol>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk10-03",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Kde se mohou parkovací stání umístit?",
+   "a": "<table><tr><th>Řazení</th><th>Použití</th></tr><tr><td>parkovací pruh (podélné)</td><td>B a C</td></tr><tr><td>parkovací pás (šikmé, kolmé)</td><td>C, odůvodněně B</td></tr><tr><td>střední dělicí pás</td><td>C</td></tr><tr><td>samostatné plochy</td><td>podle místních podmínek, P+R</td></tr></table>Obchod nad 5000 m² a nemocnice navíc 1 % stání pro rodiče s kočárkem.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk10-04",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaké rozměry má osobní vozidlo a dodávka (ČSN 73 6056)?",
+   "a": "Osobní <b>4,75 × 1,75 m</b>, dodávka 6,00 × 2,00 m.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk10-05",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaké rozměry má podélné stání osobního auta?",
+   "a": "Šířka <b>2,00 m</b> (silný provoz +0,25). Délka <b>6,75 m</b> vpřed, 5,75 m couváním; krajní 5,25 m s volným vjezdem, 7,75 m u vysazené plochy.",
+   "img": "stani_podelne_sikme",
+   "dulezite": true
+  },
+  {
+   "id": "mk10-06",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaké rozměry má kolmé stání osobního auta?",
+   "a": "Šířka <b>2,50</b> / 2,65 / 2,80 m, délka <b>5,00 m</b>, jízdní pás 6,00 / 5,75 / 4,25 m (couvání). Širší stání = užší jízdní pás; upřednostňuje se menší stání a širší pás.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk10-07",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaké rozměry má šikmé stání?",
+   "a": "<table><tr><th>Úhel</th><th>Šířka</th><th>Délka</th><th>Jízdní pás (vpřed)</th></tr><tr><td>75°</td><td>2,50–2,80</td><td>5,30</td><td>5,00–3,25</td></tr><tr><td>60°</td><td>2,50–2,65</td><td>5,20</td><td>3,50–3,00</td></tr><tr><td>45°</td><td>2,50–2,65</td><td>4,80</td><td>3,00–2,50</td></tr></table>Převis 0,50 m, bezpečnostní odstup 0,25 m.",
+   "img": "stani_podelne_sikme",
+   "dulezite": false
+  },
+  {
+   "id": "mk10-08",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaké jsou odstupy osobního vozidla od pevné překážky?",
+   "a": "<ul><li>bok na straně řidiče <b>0,75 m</b></li><li>bok na druhé straně 0,40 m</li><li>čelo a konec 0,25 m</li><li>mezi vozidly vedle sebe 0,50 m</li></ul>",
+   "img": "stani_odstupy",
+   "dulezite": false
+  },
+  {
+   "id": "mk10-09",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jak se navrhuje stání nákladních aut a zásobování?",
+   "a": "Stání 3,50 m široké, podélné řazení nákladních zpravidla ne. Zásobování v pruhu jen na C s velmi nízkým provozem, zůstane pruh ≥ 3,0 m a chodník ≥ 1,0 m.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk10-10",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaké jsou rozměry vyhrazeného stání ZTP (G, H, J)?",
+   "a": "Jednotlivé <b>G = 3,50 m</b>, dvojité <b>H = 5,80 m</b>, manipulační plocha <b>J = 1,20 m</b>, podélné 7,0 m.",
+   "img": "ztp_GH",
+   "dulezite": false
+  },
+  {
+   "id": "mk10-11",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaké jsou požadavky na dobíjecí body (vyhl. 146/2024 Sb.)?",
+   "a": "Nebytová nová stavba s více než 10 stáními: aspoň <b>1 dobíjecí bod</b> a kabelovody pro <b>každé páté</b> stání. Bytová: kabelovody pro <b>každé</b> stání. Neplatí u změny stavby nad 7 % nákladů.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk10-12",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Co je zastávkový mys a zastávkový záliv?",
+   "a": "<b>Mys</b> – vysazená chodníková plocha přerušující parkovací pruh, slouží jako nástupiště. <b>Záliv (pruh)</b> – vozidlo zastaví mimo jízdní pruh, má délku nástupní hrany.",
+   "img": "zastavka_zaliv",
+   "dulezite": false
+  },
+  {
+   "id": "mk10-13",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaké jsou délky úseků zastávkového zálivu?",
+   "a": "Na MK (ne rychlostních): vyřazovací <b>25 m</b>, zařazovací <b>15 m</b> (stísněně 15 a 5 m). Na silnicích 50 a 50 m. R1 = R2 = 40 m, R3 = 10 m, R4 = 20 m.",
+   "img": "zastavka_zaliv",
+   "dulezite": true
+  },
+  {
+   "id": "mk10-14",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jak široký je zastávkový pruh?",
+   "a": "3,50 m na rychlostních a sběrných (min. 3,25), <b>3,25 m</b> na ostatních MK, 2,75 m stísněně.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk10-15",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jak dlouhá a vysoká je nástupní hrana zastávky MHD?",
+   "a": "Délka = <b>2 nejdelší vozidla + 1 m</b>, max. 37 m (jedna linka: 1 vozidlo). Výška <b>0,12–0,20 m</b>, často 160 mm, bezbariérová norma 200 mm. Obrubník 1000/150/300 nebo kasselský.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk10-16",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Proč se u zastávky nedává obrubník 1000/150/250?",
+   "a": "Při výšce hrany 200 mm zůstane v patce jen 50 mm a obrubník se vyvrací. Používá se 1000/150/300 nebo kasselský.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk10-17",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaké parametry má nástupiště?",
+   "a": "Příčný sklon 2 %, podélný max. 4 %, šířka ≥ <b>2,0 m</b> (stísněně 1,7 m). Pevné překážky ≥ 1,7 m od hrany (extravilán 2 m). U přechodu snížení na 0,02 m s rampou ≤ 12,5 %.",
+   "img": "rezy_zastavka",
+   "dulezite": false
+  },
+  {
+   "id": "mk10-18",
+   "okruh": "parkovani",
+   "otazka": "MK 10 – Parkování a zastávky BUS a MHD",
+   "q": "Jaké rozměry má obousměrná cyklostezka v řezu?",
+   "a": "2 × 1,00 m + bezpečnostní odstupy ≈ <b>2,50 m</b>, sklon ≥ 2 %, oddělená zeleným pásem.",
+   "img": "situace_zastavka",
+   "dulezite": false
+  },
+  {
+   "id": "mk11-00",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "MK 11 – osnova odpovědi",
+   "a": "<ul><li>proč zklidňovat, výhody a nevýhody</li><li>prvky zklidnění (psychologické, fyzické, na křižovatkách)</li><li>pěší zóna, rozptylové plochy</li><li>obytná zóna: parametry a atributy</li><li>obytná zóna vs. zóna 30, sdílená zóna</li><li>zpomalovací prahy a polštáře, značení</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk11-01",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Proč se ulice zklidňují a jaké to má nevýhody?",
+   "a": "Ulice mají být pro lidi: zúžení pruhů snižuje rychlost, zvyšuje bezpečnost, snižuje hluk a emise.<br>Nevýhody: méně parkovacích míst, menší kapacita. Obchvat může zničit podnikání (v Brně jen ~7 % tranzitních pohybů).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk11-02",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaké jsou prvky zklidnění?",
+   "a": "<ul><li><b>psychologické</b> – opakování značek, příčné čáry, odlišný kryt, brány</li><li><b>fyzicko-psychologické</b> – opticko-akustické brzdy, proužky do 15 mm, řady kostek</li><li><b>fyzické</b> – prahy, zvýšené plochy, šikany, zúžení</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk11-03",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaké prvky zklidnění se dávají na křižovatkách?",
+   "a": "<ul><li>malá okružní a miniokružní</li><li>přednost zprava</li><li>zúžení vjezdů</li><li>zvýšená plocha křižovatky</li><li>SSZ s nízkou koordinační rychlostí</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk11-04",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Co je pěší zóna a rozptylová plocha?",
+   "a": "Pěší zóna (D1) bez motorové dopravy kromě obsluhy, zpravidla v jedné úrovni, s vodicími liniemi, může jí jet tramvaj. Rozptylová plocha (nádraží, stadion) ≥ <b>0,30 m²</b>/osobu.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk11-05",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaké odstupy mají drobná zařízení (stánky, zahrádky)?",
+   "a": "Průchozí prostor ≥ 1,50 m, od HDP ≥ 1,50 m (min. 1,00, zahrádky 0,50 m), od hranice křižovatky ≥ 20 m.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk11-06",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaké parametry má obytná zóna?",
+   "a": "<ul><li>smíšený provoz v jedné úrovni, D1</li><li>rychlost <b>20 km/h</b></li><li>mez pro chodníky 500 voz./den</li><li>průjezdný prostor ≥ <b>3,5 m</b> × 4,20 m (HZS)</li><li>podélný sklon max. 8,33 %, příčný 0,5–2 %</li><li>parkování jen na vyznačených stáních, max. 20 % plochy</li><li>značky IZ 5a / IZ 5b</li></ul>",
+   "img": "obytna_zona",
+   "dulezite": true
+  },
+  {
+   "id": "mk11-07",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaká je nejmenší šířka prostoru MK v obytné zóně?",
+   "a": "Rodinné domy ≥ <b>8 m</b> (jednosměrná 6,5 m), bytové domy ≥ <b>12 m</b> (jednosměrná 10,5 m) – § 9 vyhl. 146/2024 Sb.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk11-08",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaké jsou atributy obytné zóny?",
+   "a": "<ul><li>smíšený provoz v jedné úrovni</li><li>stavební usměrnění jízdy</li><li>upravený a osvětlený vjezd</li><li>vyloučení zbytné dopravy</li><li>zeleň a možnost her</li><li>parkování jen na vyznačených místech</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk11-09",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaká je optimální velikost a napojení obytné zóny?",
+   "a": "Nejvzdálenější místo ~300 m od nadřazené komunikace (~1 min jízdy), k zastávce VHD max. 500 m. Napojení na obslužné, nikdy na rychlostní. Z MHD jen školní autobus. Pruh pro chodce ≥ 2 m, když nemohou užívat celý prostor.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk11-10",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaký je rozdíl mezi obytnou zónou a zónou 30?",
+   "a": "<table><tr><th></th><th>Obytná zóna</th><th>Zóna 30</th></tr><tr><td>rychlost</td><td>20 km/h</td><td>30 km/h</td></tr><tr><td>skupina</td><td>D1</td><td>C</td></tr><tr><td>chodci</td><td>smíšený provoz</td><td>chodníky (oddělení)</td></tr><tr><td>značky</td><td>IZ 5a / IZ 5b</td><td>IZ 8a / IZ 8b (B 20a)</td></tr><tr><td>průjezdnost</td><td>nemá být průjezdná</td><td>může být průjezdná</td></tr></table>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk11-11",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Co je sdílená zóna?",
+   "a": "Rychlost 20 km/h, prostor v jedné rovině, vjet mohou všechna vozidla (pokud značení nezakazuje). Odpovědnost přebírají uživatelé. Zásady zatím v ČSN 73 6110 nejsou.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk11-12",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaké parametry má krátký zpomalovací práh?",
+   "a": "Šířka ≥ <b>0,8 m</b>, výška <b>30–80 mm</b> (0,8 m → 50 mm, 1,0 m → 80 mm). Přes jeden pruh hrozí objetí.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk11-13",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaké parametry má dlouhý zpomalovací práh?",
+   "a": "Délka <b>5–15 m</b> vč. ramp, výška 75–150 mm, temeno ≥ 3,0 m. Rychlost nejvíc ovlivňuje <b>sklon nájezdové rampy</b>. S autobusy 1 : 20 až 1 : 40. Tvary: lichoběžníkový, stupňovitý, kruhový, vlnový.",
+   "img": "dlouhy_prah",
+   "dulezite": true
+  },
+  {
+   "id": "mk11-14",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaký sklon rampy prahu odpovídá rychlosti?",
+   "a": "30 km/h 1 : 10–1 : 20, 40 km/h 1 : 20–1 : 30, 50 km/h 1 : 30–1 : 40.",
+   "img": "dlouhy_prah",
+   "dulezite": false
+  },
+  {
+   "id": "mk11-15",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jaké rozměry má zpomalovací polštář?",
+   "a": "Šířka 1,6–1,7 m, délka 1,5–3,0 m, výška 0,08 m, od obruby min. 0,65 m.",
+   "img": "polstar",
+   "dulezite": false
+  },
+  {
+   "id": "mk11-16",
+   "okruh": "zklidneni",
+   "otazka": "MK 11 – Zklidňování, obytná zóna, zóna 30, prahy",
+   "q": "Jak se značí zpomalovací prahy a jaké mají nevýhody?",
+   "a": "V 17 trojúhelníky, A 7b ≥ 30 m před prahem (jen kde není místně obvyklý), IP 2, B 20a/IP 5.<br>Nevýhody: hluk, vibrace, odvodnění, překážka pro cyklisty, zimní údržba, opotřebení.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk12-00",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "MK 12 – osnova odpovědi",
+   "a": "<ul><li>pojmy podle zák. 361/2000 Sb.</li><li>svislé značení: druhy, velikosti, chyby</li><li>vodorovné značení: vodicí čára, podélné čáry podle rozhledu</li><li>VDZ typ I a II</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk12-01",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Jaké předpisy upravují dopravní značení?",
+   "a": "Zák. 361/2000 Sb. a vyhl. 294/2015 Sb. (změna 84/2016 Sb.). TP 65 (SDZ), TP 133 (VDZ), VL 6.1–6.4.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk12-02",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Co tvoří dopravní značení?",
+   "a": "<b>VDZ</b> (vodorovné), <b>SDZ</b> (svislé) a dopravní zařízení (zrcadla, prefabrikované prahy).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk12-03",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Jaký je rozdíl mezi „nesmět ohrozit“ a „nesmět omezit“?",
+   "a": "<b>Ohrozit</b> – jinému nesmí vzniknout žádné nebezpečí. <b>Omezit</b> – jinému nesmí být nijak překáženo.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk12-04",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Jaký je rozdíl mezi zastavením a stáním?",
+   "a": "<b>Zastavit</b> – na dobu nezbytně nutnou k nástupu nebo výkladce. <b>Stát</b> – déle než zastavení.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk12-05",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Kdo je podle zákona chodec?",
+   "a": "I osoba s kočárkem nebo vozíkem do šířky 600 mm, na lyžích či bruslích, osoba vedoucí kolo nebo motocykl do 50 cm³.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk12-06",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Co tvoří hranici křižovatky podle zákona?",
+   "a": "Příčná čára souvislá (příp. s nápisem STOP); kde není, kolmice v místě, kde začíná zakřivení okraje vozovky.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk12-07",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Jaké jsou druhy svislých značek?",
+   "a": "Výstražné, upravující přednost (P1–P6 se specifickým tvarem, poznat i zezadu), zákazové, příkazové, informativní (zónové, provozní, směrové, jiné) a dodatkové tabulky.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk12-08",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Jaké velikosti značek se používají a kde?",
+   "a": "<ul><li><b>zvětšené</b>: dálnice, silnice pro motorová vozidla, MK I. tř.</li><li><b>základní</b>: silnice I. a II. tř., významnější III. tř. a MK</li><li><b>zmenšené</b>: méně významné III. tř., MK a účelové</li></ul>",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk12-09",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Jaké jsou časté chyby svislého značení?",
+   "a": "Zakrytí zelení, příliš mnoho textu (při 50 km/h nečitelné), nevhodně osazené značky pro vozíčkáře; jen schválené značky ke schválenému účelu.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk12-10",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Kde je vodicí čára V 4 a jak je široká?",
+   "a": "Na vnitřní hraně vodicího proužku; v obci u zvýšených obrubníků nemusí. Šířka 0,25 m na rozdělených, jinak 0,125 m.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk12-11",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Kdy se použije souvislá a kdy přerušovaná podélná čára?",
+   "a": "<ul><li>rozhled &lt; 2× rozhled pro zastavení → souvislá <b>V 1a</b></li><li>rozhled &gt; 2× Dz, ale méně než pro předjíždění → <b>V 2b</b></li><li>dostatečný rozhled pro předjíždění → <b>V 2a</b></li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk12-12",
+   "okruh": "zklidneni",
+   "otazka": "MK 12 – Dopravní značení",
+   "q": "Jaký je rozdíl VDZ typu I a II?",
+   "a": "<b>Typ I</b> – bez noční viditelnosti za deště (barvy, posyp do 1 mm), silnice II., III. tř. a MK.<br><b>Typ II</b> – viditelné v noci i za deště (plasty, posyp 1–2 mm, výstupky), dálnice a silnice I. tř.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk13-00",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "MK 13 – osnova odpovědi",
+   "a": "<ul><li>pojmy: vpusti, druhy kanalizace, modrozelená infrastruktura</li><li>klasické odvodnění a jeho nevýhody</li><li>odlučovač ropných látek</li><li>retence a vsakování, propustné povrchy</li><li>souvislosti: sklony, vrstevnicový plán</li></ul>",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk13-01",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "Jaká je hlavní zásada moderního odvodnění?",
+   "a": "<b>Zadržet vodu tam, kde spadne</b> (retence, vsakování, modrozelená infrastruktura), ne ji rychle odvést do kanalizace.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk13-02",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "Jaké předpisy se týkají odvodnění MK?",
+   "a": "TP 83, ČSN EN 124 (poklopy), ČSN EN 858-2 (odlučovače), vodní zákon 254/2001 Sb., ČSN 75 6101, ČSN 75 9010 (vsakování), TNV 75 9011.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk13-03",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "Jaký je rozdíl mezi uliční a pásovou vpustí?",
+   "a": "<b>Uliční vpusť</b> – bodový vtok. <b>Pásová (liniová)</b> – žlab s mříží.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk13-04",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "Jaké jsou druhy kanalizace a co je balastní voda?",
+   "a": "Dešťová, splašková, jednotná (obě společně). Balastní voda = cizí voda v kanalizaci (spodní, drenážní).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk13-05",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "Co je modrozelená infrastruktura?",
+   "a": "Soubor vodních a zelených prvků ve městě; zlepšuje mikroklima, chrání před přívalovými dešti a tepelnými ostrovy (Kodaň, Vídeň).",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk13-06",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "Jaké nevýhody má klasické odvodnění?",
+   "a": "Drahé (vpusti, kanalizace, ČOV), voda rychle odteče z města, jednotná kanalizace a ČOV nemají kapacitu. Na Moravě jemnozrnné zeminy málo vsakují.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk13-07",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "K čemu slouží odlučovač ropných látek a kde se používá?",
+   "a": "Nádrž zachytí benzín, naftu a oleje. Čerpací stanice, myčky, opravny, šrotiště, garáže, parkoviště autobusů a větší parkoviště, vodárenské oblasti. Čistí se ~1× ročně.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk13-08",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "Kdo rozhoduje, zda parkoviště potřebuje odlučovač?",
+   "a": "<b>Vodoprávní úřad</b> (orgán životního prostředí); velikost parkoviště nikde definovaná není.",
+   "img": null,
+   "dulezite": true
+  },
+  {
+   "id": "mk13-09",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "Jak funguje retence a vsakování?",
+   "a": "Retenční nádrž vodu zadrží a regulovaně vypouští (zálivka, mytí ulic). Vsakování je dnes nejvhodnější – rozhoduje podloží a okolní zástavba (promáčení zdiva). Návrh dělá vodář s hydrotechnickým výpočtem.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk13-10",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "Jaké prvky podporují vsakování?",
+   "a": "Zásaková dlažba se spárami, štěrkový trávník, drenážní beton, zeleň a průlehy. Na stáních ZTP spáry max. 15 mm.",
+   "img": null,
+   "dulezite": false
+  },
+  {
+   "id": "mk13-11",
+   "okruh": "zklidneni",
+   "otazka": "MK 13 – Odvodnění MK",
+   "q": "Jaké souvislosti s odvodněním jsou z jiných přednášek?",
+   "a": "Podélný i výsledný sklon ≥ 0,5 %, v křižovatkách a OK výkres vrstevnic, vodicí proužek může sloužit jako odvodňovací.",
+   "img": null,
+   "dulezite": false
+  }
+ ],
+ "kviz": [
+  {
+   "id": "mk-k001",
+   "okruh": "usporadani",
+   "q": "Jaká je největší délka vozidla s přívěsem?",
+   "moznosti": [
+    "22,00 m",
+    "16,50 m",
+    "15,00 m",
+    "18,75 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Tahač s návěsem 16,5 m, s přívěsem 18,75 m."
+  },
+  {
+   "id": "mk-k002",
+   "okruh": "usporadani",
+   "q": "Jaká je největší šířka tramvaje?",
+   "moznosti": [
+    "2,60 m",
+    "2,50 m",
+    "2,65 m",
+    "2,55 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Nákladní 2,55, osobní 2,50, tramvaj 2,65 m."
+  },
+  {
+   "id": "mk-k003",
+   "okruh": "usporadani",
+   "q": "Jaká je největší výška vozidla?",
+   "moznosti": [
+    "3,80 m",
+    "4,50 m",
+    "4,20 m",
+    "4,00 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "4,20 m jen pro přepravu vozidel."
+  },
+  {
+   "id": "mk-k004",
+   "okruh": "usporadani",
+   "q": "Kolik obyvatel musí mít obec, aby mohla být městem?",
+   "moznosti": [
+    "2 000",
+    "5 000",
+    "3 000",
+    "10 000"
+   ],
+   "spravne": 2,
+   "vysvetleni": "A rozhodne předseda Poslanecké sněmovny po vyjádření vlády."
+  },
+  {
+   "id": "mk-k005",
+   "okruh": "usporadani",
+   "q": "Funkční skupina C je…",
+   "moznosti": [
+    "sběrná",
+    "rychlostní",
+    "smíšený provoz",
+    "obslužná"
+   ],
+   "spravne": 3,
+   "vysvetleni": "A rychlostní, B sběrné, C obslužné, D1 smíšený, D2 bez motorové dopravy."
+  },
+  {
+   "id": "mk-k006",
+   "okruh": "usporadani",
+   "q": "Nejmenší vzdálenost křižovatek na skupině B je…",
+   "moznosti": [
+    "50 m",
+    "300 m",
+    "1000 m",
+    "150 m (70 m)"
+   ],
+   "spravne": 3,
+   "vysvetleni": "A 1000 m, B 150 (70) m, C 50 m."
+  },
+  {
+   "id": "mk-k007",
+   "okruh": "usporadani",
+   "q": "Doprava se zdrojem i cílem uvnitř oblasti je…",
+   "moznosti": [
+    "zdrojová",
+    "cílová",
+    "vnitřní",
+    "tranzitní"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Tranzitní jde přes oblast bez zdroje i cíle."
+  },
+  {
+   "id": "mk-k008",
+   "okruh": "usporadani",
+   "q": "Kdo vlastní silnice II. a III. třídy?",
+   "moznosti": [
+    "stát",
+    "ŘSD",
+    "kraj",
+    "obec"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Stát dálnice a I. tř., kraj II. a III. tř., obec MK."
+  },
+  {
+   "id": "mk-k009",
+   "okruh": "usporadani",
+   "q": "Funkční skupina D2 zahrnuje…",
+   "moznosti": [
+    "stezky, chodníky, cyklostezky",
+    "pěší zóny",
+    "obytné zóny",
+    "průtahy silnic"
+   ],
+   "spravne": 0,
+   "vysvetleni": "D1 jsou pěší a obytné zóny."
+  },
+  {
+   "id": "mk-k010",
+   "okruh": "usporadani",
+   "q": "Doprava mezi dvěma místy téhož státu přes cizí území je…",
+   "moznosti": [
+    "zdrojová",
+    "vnitřní",
+    "peážní",
+    "tranzitní"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Peáž – průjezd přes cizí území."
+  },
+  {
+   "id": "mk-k011",
+   "okruh": "usporadani",
+   "q": "Jaká je šířka pruhu pro chodce?",
+   "moznosti": [
+    "1,00 m",
+    "0,50 m",
+    "1,50 m",
+    "0,75 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Chodník = min. 2 pruhy = 1,50 m."
+  },
+  {
+   "id": "mk-k012",
+   "okruh": "usporadani",
+   "q": "Bezpečnostní odstup jízdního pruhu k pevné překážce je běžně…",
+   "moznosti": [
+    "1,00 m",
+    "0,75 m",
+    "0,25 m",
+    "0,50 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Při ≤ 30 km/h lze 0,25 m; k zábradlí 0,25 m."
+  },
+  {
+   "id": "mk-k013",
+   "okruh": "usporadani",
+   "q": "Pruh BUS se zřizuje při…",
+   "moznosti": [
+    "každé sběrné komunikaci",
+    "více než 5 spojích/h",
+    "více než 15 spojích/h a 20 000 voz./24 h",
+    "více než 30 spojích/h"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Platí obě podmínky."
+  },
+  {
+   "id": "mk-k014",
+   "okruh": "usporadani",
+   "q": "Co v písmenném znaku MK znamená „p“?",
+   "moznosti": [
+    "přídatný pruh",
+    "průtah",
+    "pěší pruh",
+    "parkovací pruh/pás"
+   ],
+   "spravne": 3,
+   "vysvetleni": "T tramvaj, d rozdělená, b BUS, a cyklopruh, c zpevněná krajnice."
+  },
+  {
+   "id": "mk-k015",
+   "okruh": "usporadani",
+   "q": "Co v písmenném znaku MK znamená „d“?",
+   "moznosti": [
+    "směrově rozdělená",
+    "dělicí proužek",
+    "D1",
+    "dvoupruhová"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Např. MR4dc."
+  },
+  {
+   "id": "mk-k016",
+   "okruh": "usporadani",
+   "q": "Pořadí důležitosti při rekonstrukci v omezeném prostoru je…",
+   "moznosti": [
+    "cyklisté, chodci, veřejná doprava, auta",
+    "chodci, veřejná doprava, cyklisté, auta",
+    "veřejná doprava, chodci, auta, cyklisté",
+    "auta, veřejná doprava, cyklisté, chodci"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Chodci mají přednost."
+  },
+  {
+   "id": "mk-k017",
+   "okruh": "usporadani",
+   "q": "Jízdní pásy vzdálené od sebe víc než … jsou samostatné komunikace.",
+   "moznosti": [
+    "8 m",
+    "50 m",
+    "10 m",
+    "20 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Střední dělicí pás do 20 m patří do HDP."
+  },
+  {
+   "id": "mk-k018",
+   "okruh": "usporadani",
+   "q": "Nejmenší šířka nástupního ostrůvku tramvaje je…",
+   "moznosti": [
+    "2,00 m",
+    "1,50 m",
+    "2,50 m",
+    "3,00 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Se zábradlím 3,00 m."
+  },
+  {
+   "id": "mk-k019",
+   "okruh": "usporadani",
+   "q": "Jaká je šířka jízdního pruhu pro cyklisty?",
+   "moznosti": [
+    "1,50 m",
+    "1,25 m",
+    "0,75 m",
+    "1,00 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "aC = 1,00 m."
+  },
+  {
+   "id": "mk-k020",
+   "okruh": "usporadani",
+   "q": "Přejezdový obrubník má rozměry…",
+   "moznosti": [
+    "1000/150/150",
+    "1000/150/250",
+    "1000/150/300",
+    "500/250/80"
+   ],
+   "spravne": 0,
+   "vysvetleni": "250 je běžný, 300 u zastávek, 500/250/80 je přídlažba."
+  },
+  {
+   "id": "mk-k021",
+   "okruh": "usporadani",
+   "q": "Obrubník 1000/150/300 se používá…",
+   "moznosti": [
+    "u zastávek autobusů",
+    "v parcích",
+    "u sjezdů",
+    "u přechodů"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Vyšší nástupiště."
+  },
+  {
+   "id": "mk-k022",
+   "okruh": "usporadani",
+   "q": "Zkratka ACO znamená…",
+   "moznosti": [
+    "asfaltový beton pro obrusné vrstvy",
+    "asfaltový beton pro podkladní vrstvy",
+    "asfaltový koberec otevřený",
+    "asfaltový beton pro ložní vrstvy"
+   ],
+   "spravne": 0,
+   "vysvetleni": "ACL ložní, ACP podkladní."
+  },
+  {
+   "id": "mk-k023",
+   "okruh": "usporadani",
+   "q": "Zkratka ŠD znamená…",
+   "moznosti": [
+    "štěrkopísek",
+    "šedá dlažba",
+    "štěrk drcený",
+    "štěrkodrť"
+   ],
+   "spravne": 3,
+   "vysvetleni": "MZK mechanicky zpevněné kamenivo."
+  },
+  {
+   "id": "mk-k024",
+   "okruh": "usporadani",
+   "q": "Jaký sklon má zemní pláň ve vzorovém řezu?",
+   "moznosti": [
+    "nejméně 5 %",
+    "0,5 %",
+    "nejméně 3 %",
+    "nejméně 2 %"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Pláň ≥ 3 %."
+  },
+  {
+   "id": "mk-k025",
+   "okruh": "navrh",
+   "q": "Základní příčný sklon MK je…",
+   "moznosti": [
+    "3,0 %",
+    "2,5 %",
+    "2,0 %",
+    "1,5 %"
+   ],
+   "spravne": 1,
+   "vysvetleni": "2,0 % jen při rekonstrukci."
+  },
+  {
+   "id": "mk-k026",
+   "okruh": "navrh",
+   "q": "Nejmenší podélný sklon MK je…",
+   "moznosti": [
+    "0,3 %",
+    "0,1 %",
+    "0,5 %",
+    "1,0 %"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Jinak pilovité odvodňovací proužky nebo žlab."
+  },
+  {
+   "id": "mk-k027",
+   "okruh": "navrh",
+   "q": "Rozhled pro zastavení při 50 km/h je…",
+   "moznosti": [
+    "50 m",
+    "45 m",
+    "25 m",
+    "35 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "40 km/h 25 m, 60 km/h 45 m."
+  },
+  {
+   "id": "mk-k028",
+   "okruh": "navrh",
+   "q": "Výsledný sklon se počítá jako…",
+   "moznosti": [
+    "m = s + p",
+    "m = (s + p)/2",
+    "m = √(s² + p²)",
+    "m = s · p"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Odmocnina součtu čtverců."
+  },
+  {
+   "id": "mk-k029",
+   "okruh": "navrh",
+   "q": "Největší výsledný sklon na skupině C je…",
+   "moznosti": [
+    "8,33 %",
+    "9 %",
+    "15 %",
+    "12 %"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Na A a B 9 %."
+  },
+  {
+   "id": "mk-k030",
+   "okruh": "navrh",
+   "q": "Délka tečny výškového oblouku je…",
+   "moznosti": [
+    "t = R·(s1 ± s2)/200",
+    "t = R·(s1 ± s2)/100",
+    "t = (s1 ± s2)/(2R)",
+    "t = R²/200"
+   ],
+   "spravne": 0,
+   "vysvetleni": "ymax = t²/(2R)."
+  },
+  {
+   "id": "mk-k031",
+   "okruh": "navrh",
+   "q": "Nejmenší směrový poloměr pro 50 km/h je…",
+   "moznosti": [
+    "50 m",
+    "100 m",
+    "220 m",
+    "155 m"
+   ],
+   "spravne": 1,
+   "vysvetleni": "40 km/h 50 m, 60 km/h 155 m."
+  },
+  {
+   "id": "mk-k032",
+   "okruh": "navrh",
+   "q": "Největší podélný sklon pro chodce je…",
+   "moznosti": [
+    "8,33 % (1 : 12)",
+    "5 %",
+    "6,25 % (1 : 16)",
+    "12,5 % (1 : 8)"
+   ],
+   "spravne": 0,
+   "vysvetleni": "1 : 8 je pro krátké rampy."
+  },
+  {
+   "id": "mk-k033",
+   "okruh": "navrh",
+   "q": "Největší sklon vzestupnice při vn ≤ 50 km/h je…",
+   "moznosti": [
+    "1,2 %",
+    "0,7 %",
+    "2,0 %",
+    "0,5 %"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Nad 50 km/h 0,7 %."
+  },
+  {
+   "id": "mk-k034",
+   "okruh": "navrh",
+   "q": "Jaký je rozhled pro zastavení na jednopruhové obousměrné komunikaci?",
+   "moznosti": [
+    "stejný",
+    "trojnásobný",
+    "dvojnásobný",
+    "poloviční"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Rychlost ≤ 40 km/h."
+  },
+  {
+   "id": "mk-k035",
+   "okruh": "krizovatky",
+   "q": "Vrchol rozhledového trojúhelníku samostatného sjezdu je od hrany pruhu…",
+   "moznosti": [
+    "2,50 m",
+    "3,00 m",
+    "2,00 m",
+    "1,00 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "U dopravně významného sjezdu 2,50 m."
+  },
+  {
+   "id": "mk-k036",
+   "okruh": "krizovatky",
+   "q": "Jak vysoké překážky smějí být v rozhledovém trojúhelníku sjezdu?",
+   "moznosti": [
+    "nejvýše 1,0 m",
+    "nejvýše 0,5 m",
+    "nejvýše 1,2 m",
+    "nejvýše 0,7 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Ojedinělé ≤ 0,15 m široké, > 10 m od sebe."
+  },
+  {
+   "id": "mk-k037",
+   "okruh": "krizovatky",
+   "q": "Uspořádání C při posuzování rozhledů znamená…",
+   "moznosti": [
+    "Stůj, dej přednost",
+    "přednost zprava",
+    "Dej přednost v jízdě",
+    "řízení SSZ"
+   ],
+   "spravne": 1,
+   "vysvetleni": "A = Stop, B = Dej přednost."
+  },
+  {
+   "id": "mk-k038",
+   "okruh": "krizovatky",
+   "q": "Nejmenší dovolený poloměr nároží pro osobní auto je…",
+   "moznosti": [
+    "5 m",
+    "9 m",
+    "7 m",
+    "12 m"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Doporučený 6 m."
+  },
+  {
+   "id": "mk-k039",
+   "okruh": "krizovatky",
+   "q": "Vnější průměr okružního obratiště pro nákladní auta a autobusy je…",
+   "moznosti": [
+    "12 m",
+    "25 m",
+    "30 m",
+    "20 m"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Pro osobní 12 m."
+  },
+  {
+   "id": "mk-k040",
+   "okruh": "krizovatky",
+   "q": "Výhybna vzniká rozšířením o…",
+   "moznosti": [
+    "3,50 m na 25 m",
+    "3,00 m na 20 m",
+    "2,00 m na 10 m",
+    "2,75 m na 15 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Celková šířka ≥ 5,50 m."
+  },
+  {
+   "id": "mk-k041",
+   "okruh": "krizovatky",
+   "q": "Obratiště se zřizuje na slepé komunikaci delší než…",
+   "moznosti": [
+    "300 m",
+    "50 m",
+    "100 m",
+    "200 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Parkovat se na něm nesmí."
+  },
+  {
+   "id": "mk-k042",
+   "okruh": "krizovatky",
+   "q": "Která křižovatka má nejvyšší kapacitu?",
+   "moznosti": [
+    "okružní",
+    "se SSZ",
+    "mimoúrovňová",
+    "s dopravním značením"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Pořadí: zprava, značení, okružní, SSZ, MÚK."
+  },
+  {
+   "id": "mk-k043",
+   "okruh": "krizovatky",
+   "q": "Reakční doba pro rozhledy na křižovatce v intravilánu je…",
+   "moznosti": [
+    "0,5 s",
+    "1,5 s",
+    "2,0 s",
+    "1,0 s"
+   ],
+   "spravne": 3,
+   "vysvetleni": "V extravilánu 1,5 s."
+  },
+  {
+   "id": "mk-k044",
+   "okruh": "krizovatky",
+   "q": "Na které skupině se přídatné pruhy nenavrhují?",
+   "moznosti": [
+    "A",
+    "D1",
+    "B",
+    "C"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Na C jen odůvodněně."
+  },
+  {
+   "id": "mk-k045",
+   "okruh": "krizovatky",
+   "q": "Která MÚK je typická ve městech a má malý zábor?",
+   "moznosti": [
+    "čtyřlístková",
+    "kosodélná (diamant)",
+    "spirálová",
+    "hvězdicová"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Křižné body lze nahradit OK."
+  },
+  {
+   "id": "mk-k046",
+   "okruh": "krizovatky",
+   "q": "Kolik mostů má čtyřlístková MÚK?",
+   "moznosti": [
+    "6",
+    "1",
+    "5",
+    "4"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Dvojlístková 6, prstencová 5."
+  },
+  {
+   "id": "mk-k047",
+   "okruh": "krizovatky",
+   "q": "Kolik pater má hvězdicová MÚK (maltézský kříž)?",
+   "moznosti": [
+    "1",
+    "2",
+    "3",
+    "nejméně 4"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Turbínové stačí 2."
+  },
+  {
+   "id": "mk-k048",
+   "okruh": "krizovatky",
+   "q": "Úsek, kde se dva proudy téhož směru proplétají, je…",
+   "moznosti": [
+    "křižný bod",
+    "kolektorový pás",
+    "průpletový úsek",
+    "odbočovací pruh"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Jeden se připojuje, druhý odbočuje."
+  },
+  {
+   "id": "mk-k049",
+   "okruh": "krizovatky",
+   "q": "MÚK se na MK navrhuje…",
+   "moznosti": [
+    "jen na D1",
+    "na A vždy, na B odůvodněně",
+    "na B vždy",
+    "na C odůvodněně"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Na A vždy."
+  },
+  {
+   "id": "mk-k050",
+   "okruh": "krizovatky",
+   "q": "Vnější průměr MOK je…",
+   "moznosti": [
+    "23–50 m",
+    "8–12 m",
+    "25–40 m",
+    "12–23 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "JOK 23–50 m."
+  },
+  {
+   "id": "mk-k051",
+   "okruh": "krizovatky",
+   "q": "Největší odstředný příčný sklon okružního pásu je…",
+   "moznosti": [
+    "6 %",
+    "2,5 %",
+    "5 %",
+    "3,5 %"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Nakloněná rovina 5 %, rozdíl k ostrovu 6 %."
+  },
+  {
+   "id": "mk-k052",
+   "okruh": "krizovatky",
+   "q": "Rychlost průjezdu osobního auta JOK je nejvýše…",
+   "moznosti": [
+    "20 km/h",
+    "50 km/h",
+    "40–50 km/h",
+    "30–35 km/h"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Směrodatné vozidlo nejméně 20 km/h."
+  },
+  {
+   "id": "mk-k053",
+   "okruh": "krizovatky",
+   "q": "Roste kapacita OK s vnějším průměrem?",
+   "moznosti": [
+    "ne",
+    "jen u TOK",
+    "ano, s druhou mocninou",
+    "ano, lineárně"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Kapacita s průměrem neroste."
+  },
+  {
+   "id": "mk-k054",
+   "okruh": "krizovatky",
+   "q": "Zastávka BUS za výjezdem z OK musí být…",
+   "moznosti": [
+    "v zálivu",
+    "na mysu",
+    "nejméně 100 m od OK",
+    "v jízdním pruhu"
+   ],
+   "spravne": 0,
+   "vysvetleni": "U TOK před vjezdem smí být v pruhu."
+  },
+  {
+   "id": "mk-k055",
+   "okruh": "krizovatky",
+   "q": "Přechod u OK je od vnějšího okraje okružního pásu asi…",
+   "moznosti": [
+    "20 m",
+    "5,0 m",
+    "10 m",
+    "2,0 m"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Často stačí místo pro přecházení."
+  },
+  {
+   "id": "mk-k056",
+   "okruh": "krizovatky",
+   "q": "Rozdíl výšek mezi prstencem a středovým ostrovem JOK je…",
+   "moznosti": [
+    "200 mm",
+    "120 mm",
+    "80 mm",
+    "50 mm"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Prstenec 20–50 mm nad okružním pásem."
+  },
+  {
+   "id": "mk-k057",
+   "okruh": "chodci",
+   "q": "Největší délka neděleného přechodu je…",
+   "moznosti": [
+    "6,50 m",
+    "8,00 m",
+    "5,00 m",
+    "7,50 m"
+   ],
+   "spravne": 0,
+   "vysvetleni": "S linkovou dopravou 7,00 m."
+  },
+  {
+   "id": "mk-k058",
+   "okruh": "chodci",
+   "q": "Standardní šířka přechodu je…",
+   "moznosti": [
+    "3,00 m",
+    "5,00 m",
+    "2,50 m",
+    "4,00 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Minimum 3,00 m."
+  },
+  {
+   "id": "mk-k059",
+   "okruh": "chodci",
+   "q": "Obrubník u přechodu se snižuje na…",
+   "moznosti": [
+    "0,08 m",
+    "0 m",
+    "0,05 m",
+    "0,02 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "U sjezdu 0,05–0,08 m."
+  },
+  {
+   "id": "mk-k060",
+   "okruh": "chodci",
+   "q": "Rozlišitelnost přechodu při 50 km/h je…",
+   "moznosti": [
+    "60 m",
+    "100 m",
+    "35 m",
+    "50 m"
+   ],
+   "spravne": 1,
+   "vysvetleni": "40 km/h 60 m, 30 km/h 50 m."
+  },
+  {
+   "id": "mk-k061",
+   "okruh": "chodci",
+   "q": "Nejmenší šířka průchozího prostoru chodníku je…",
+   "moznosti": [
+    "1,00 m",
+    "2,00 m",
+    "0,90 m",
+    "1,50 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Bodově 0,90, stísněně 1,00 m na 50 m."
+  },
+  {
+   "id": "mk-k062",
+   "okruh": "chodci",
+   "q": "Na přechodu a jak daleko před ním se nesmí zastavit ani stát?",
+   "moznosti": [
+    "15 m",
+    "3 m",
+    "5 m",
+    "10 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Zák. 361/2000 Sb."
+  },
+  {
+   "id": "mk-k063",
+   "okruh": "chodci",
+   "q": "Šířka ostrůvku na přechodu je běžně…",
+   "moznosti": [
+    "1,50 m",
+    "2,00 m",
+    "2,50 m",
+    "3,00 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Nejméně 1,50 m."
+  },
+  {
+   "id": "mk-k064",
+   "okruh": "chodci",
+   "q": "Na místě pro přecházení má chodec…",
+   "moznosti": [
+    "přednost nemá",
+    "přednost má",
+    "přednost na ostrůvku",
+    "přednost jen ve dne"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Přechod nenahrazuje."
+  },
+  {
+   "id": "mk-k065",
+   "okruh": "chodci",
+   "q": "Šířka varovného pásu je…",
+   "moznosti": [
+    "550 mm",
+    "400 mm",
+    "300 mm",
+    "800 mm"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Signální 800–1000 mm."
+  },
+  {
+   "id": "mk-k066",
+   "okruh": "chodci",
+   "q": "Nejmenší délka signálního pásu je…",
+   "moznosti": [
+    "1000 mm",
+    "800 mm",
+    "1500 mm",
+    "2000 mm"
+   ],
+   "spravne": 2,
+   "vysvetleni": "U změn staveb 1000 mm."
+  },
+  {
+   "id": "mk-k067",
+   "okruh": "chodci",
+   "q": "Umělá vodicí linie se doplní, když přerušení přirozené je delší než…",
+   "moznosti": [
+    "2000 mm",
+    "5000 mm",
+    "8000 mm",
+    "12000 mm"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Přirozená linie např. obrubník ≥ 60 mm."
+  },
+  {
+   "id": "mk-k068",
+   "okruh": "chodci",
+   "q": "Největší podélný sklon bezbariérové rampy je…",
+   "moznosti": [
+    "1 : 20 (5 %)",
+    "1 : 12 (8,33 %)",
+    "1 : 8 (12,5 %)",
+    "1 : 16 (6,25 %)"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Do délky 3 m až 1 : 8."
+  },
+  {
+   "id": "mk-k069",
+   "okruh": "chodci",
+   "q": "Kolik vyhrazených stání má parkoviště s 90 stáními?",
+   "moznosti": [
+    "5",
+    "6",
+    "4",
+    "3"
+   ],
+   "spravne": 0,
+   "vysvetleni": "81–100 → 5."
+  },
+  {
+   "id": "mk-k070",
+   "okruh": "chodci",
+   "q": "Šířka vyhrazeného kolmého stání ZTP je…",
+   "moznosti": [
+    "2500 mm",
+    "3500 mm",
+    "3000 mm",
+    "4000 mm"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Včetně 1200 mm manipulačního prostoru."
+  },
+  {
+   "id": "mk-k071",
+   "okruh": "chodci",
+   "q": "Jaký předpis nahradil vyhl. 398/2009 Sb.?",
+   "moznosti": [
+    "zák. 361/2000 Sb.",
+    "vyhl. 294/2015 Sb.",
+    "vyhl. 104/1997 Sb.",
+    "vyhl. 146/2024 Sb."
+   ],
+   "spravne": 3,
+   "vysvetleni": "Plus ČSN 73 4001."
+  },
+  {
+   "id": "mk-k072",
+   "okruh": "chodci",
+   "q": "Vodicí pás přechodu je nutný u přechodu delšího než…",
+   "moznosti": [
+    "6,5 m",
+    "12 m",
+    "8 m",
+    "10 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Nebo šikmého či v oblouku R < 12 m."
+  },
+  {
+   "id": "mk-k073",
+   "okruh": "parkovani",
+   "q": "Rozměry podélného stání osobního auta (vjezd vpřed) jsou…",
+   "moznosti": [
+    "2,25 × 5,75 m",
+    "1,80 × 6,00 m",
+    "2,00 × 6,75 m",
+    "2,50 × 5,00 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Couváním 5,75 m."
+  },
+  {
+   "id": "mk-k074",
+   "okruh": "parkovani",
+   "q": "Rozměry kolmého stání osobního auta jsou…",
+   "moznosti": [
+    "3,50 × 5,00 m",
+    "2,50 × 5,00 m",
+    "2,25 × 4,80 m",
+    "2,00 × 6,75 m"
+   ],
+   "spravne": 1,
+   "vysvetleni": "ZTP šířka 3,50 m."
+  },
+  {
+   "id": "mk-k075",
+   "okruh": "parkovani",
+   "q": "Délka nástupní hrany zastávky MHD je…",
+   "moznosti": [
+    "3 vozidla",
+    "2 nejdelší vozidla + 1 m, max. 37 m",
+    "1 vozidlo + 5 m",
+    "vždy 37 m"
+   ],
+   "spravne": 1,
+   "vysvetleni": "U jedné linky stačí 1 vozidlo."
+  },
+  {
+   "id": "mk-k076",
+   "okruh": "parkovani",
+   "q": "Vyřazovací úsek zastávkového zálivu na MK je…",
+   "moznosti": [
+    "15 m",
+    "40 m",
+    "50 m",
+    "25 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Zařazovací 15 m."
+  },
+  {
+   "id": "mk-k077",
+   "okruh": "parkovani",
+   "q": "Nebytová stavba s více než 10 stáními musí mít…",
+   "moznosti": [
+    "kabelovody pro každé stání",
+    "nic",
+    "2 dobíjecí body",
+    "aspoň 1 dobíjecí bod a kabelovody pro každé 5. stání"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Bytová: kabelovody pro každé stání."
+  },
+  {
+   "id": "mk-k078",
+   "okruh": "parkovani",
+   "q": "Rozměry osobního vozidla podle ČSN 73 6056 jsou…",
+   "moznosti": [
+    "5,00 × 2,00 m",
+    "4,50 × 1,80 m",
+    "6,00 × 2,00 m",
+    "4,75 × 1,75 m"
+   ],
+   "spravne": 3,
+   "vysvetleni": "6,00 × 2,00 je dodávka."
+  },
+  {
+   "id": "mk-k079",
+   "okruh": "parkovani",
+   "q": "Odstup boku vozidla na straně řidiče od pevné překážky je…",
+   "moznosti": [
+    "0,75 m",
+    "0,25 m",
+    "0,40 m",
+    "0,50 m"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Druhý bok 0,40 m."
+  },
+  {
+   "id": "mk-k080",
+   "okruh": "parkovani",
+   "q": "Nejmenší šířka nástupiště zastávky je…",
+   "moznosti": [
+    "3,0 m",
+    "2,0 m",
+    "1,2 m",
+    "1,5 m"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Stísněně 1,7 m."
+  },
+  {
+   "id": "mk-k081",
+   "okruh": "zklidneni",
+   "q": "Rychlost v obytné zóně je…",
+   "moznosti": [
+    "10 km/h",
+    "20 km/h",
+    "40 km/h",
+    "30 km/h"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Je to i návrhová rychlost."
+  },
+  {
+   "id": "mk-k082",
+   "okruh": "zklidneni",
+   "q": "Obytná zóna patří do funkční skupiny…",
+   "moznosti": [
+    "D1",
+    "D2",
+    "C",
+    "B"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Zóna 30 je skupina C."
+  },
+  {
+   "id": "mk-k083",
+   "okruh": "zklidneni",
+   "q": "Značka zóny 30 je…",
+   "moznosti": [
+    "IZ 8a / IZ 8b",
+    "B 20a",
+    "IZ 5a / IZ 5b",
+    "IP 6"
+   ],
+   "spravne": 0,
+   "vysvetleni": "IZ 5a/b je obytná zóna."
+  },
+  {
+   "id": "mk-k084",
+   "okruh": "zklidneni",
+   "q": "Šířka prostoru MK v obytné zóně u rodinných domů je nejméně…",
+   "moznosti": [
+    "12 m",
+    "10,5 m",
+    "8 m",
+    "6 m"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Bytové domy 12 m."
+  },
+  {
+   "id": "mk-k085",
+   "okruh": "zklidneni",
+   "q": "Výška krátkého zpomalovacího prahu je…",
+   "moznosti": [
+    "150–200 mm",
+    "10–20 mm",
+    "30–80 mm",
+    "80–150 mm"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Dlouhý 75–150 mm."
+  },
+  {
+   "id": "mk-k086",
+   "okruh": "zklidneni",
+   "q": "Co nejvíc ovlivňuje rychlost u dlouhého prahu?",
+   "moznosti": [
+    "výška",
+    "barva",
+    "sklon nájezdové rampy",
+    "délka"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Výška a délka málo."
+  },
+  {
+   "id": "mk-k087",
+   "okruh": "zklidneni",
+   "q": "Rozptylová plocha má nejméně…",
+   "moznosti": [
+    "1,0 m² na osobu",
+    "0,30 m² na osobu",
+    "0,10 m² na osobu",
+    "0,50 m² na osobu"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Nádraží, stadion, divadlo."
+  },
+  {
+   "id": "mk-k088",
+   "okruh": "zklidneni",
+   "q": "Souvislá čára V 1a se použije, když je rozhled…",
+   "moznosti": [
+    "větší než rozhled pro předjíždění",
+    "přes 500 m",
+    "menší než rozhled pro zastavení",
+    "menší než 2× rozhled pro zastavení"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Jinak V 2b nebo V 2a."
+  },
+  {
+   "id": "mk-k089",
+   "okruh": "zklidneni",
+   "q": "VDZ viditelné v noci i za deště je…",
+   "moznosti": [
+    "typ III",
+    "typ 0",
+    "typ II",
+    "typ I"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Typ II na dálnice a silnice I. tř."
+  },
+  {
+   "id": "mk-k090",
+   "okruh": "zklidneni",
+   "q": "Šířka vodicí čáry na nerozdělené komunikaci je…",
+   "moznosti": [
+    "0,50 m",
+    "0,125 m",
+    "0,10 m",
+    "0,25 m"
+   ],
+   "spravne": 1,
+   "vysvetleni": "Na rozdělených 0,25 m."
+  },
+  {
+   "id": "mk-k091",
+   "okruh": "zklidneni",
+   "q": "Chodec je podle zákona i osoba s vozíkem do šířky…",
+   "moznosti": [
+    "400 mm",
+    "600 mm",
+    "1200 mm",
+    "900 mm"
+   ],
+   "spravne": 1,
+   "vysvetleni": "I osoba vedoucí kolo."
+  },
+  {
+   "id": "mk-k092",
+   "okruh": "zklidneni",
+   "q": "Hlavní zásada moderního odvodnění je…",
+   "moznosti": [
+    "svést ji do příkopu",
+    "odvést ji do ČOV",
+    "co nejrychleji ji odvést do kanalizace",
+    "zadržet vodu tam, kde spadne"
+   ],
+   "spravne": 3,
+   "vysvetleni": "Retence, vsakování."
+  },
+  {
+   "id": "mk-k093",
+   "okruh": "zklidneni",
+   "q": "O odlučovači ropných látek u parkoviště rozhoduje…",
+   "moznosti": [
+    "policie",
+    "stavební úřad",
+    "vodoprávní úřad",
+    "projektant"
+   ],
+   "spravne": 2,
+   "vysvetleni": "Velikost parkoviště není definována."
+  },
+  {
+   "id": "mk-k094",
+   "okruh": "zklidneni",
+   "q": "Jednotná kanalizace odvádí…",
+   "moznosti": [
+    "dešťovou i splaškovou vodu",
+    "jen splaškovou",
+    "balastní vodu",
+    "jen dešťovou"
+   ],
+   "spravne": 0,
+   "vysvetleni": "Často nemá kapacitu."
+  }
+ ]
+}

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
-<title>Železniční stavby II – kartičky</title>
-<meta name="claude:search" content="Mobilní aplikace na učení ke zkoušce z železničních staveb: kartičky otázka a odpověď s hodnocením Umím a Neumím a kvíz s výběrem ze čtyř možností a hra s padajícími kostkami, ve které mezi tahy vyskakují otázky. Také šachy proti počítači, kde před každým tahem odpovíš na otázku, a video s otázkami do plovoucího okna. Okruhy železniční spodek, svršek, výhybky a vstupní otázky, s filtry a přehledem, co už umíš. Flashcards, drill, opakování.">
+<title>Kartičky ke zkouškám – Železniční stavby II, Městské komunikace</title>
+<meta name="claude:search" content="Mobilní aplikace na učení ke zkouškám z železničních staveb (BN02) a městských komunikací: kartičky otázka a odpověď s hodnocením Umím a Neumím a kvíz s výběrem ze čtyř možností a hra s padajícími kostkami, ve které mezi tahy vyskakují otázky. Také šachy proti počítači, kde před každým tahem odpovíš na otázku, a video s otázkami do plovoucího okna. Okruhy železniční spodek, svršek, výhybky a vstupní otázky, s filtry a přehledem, co už umíš. Flashcards, drill, opakování.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -19,6 +19,8 @@ button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-
 header{background:var(--rail);color:var(--bg);padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
 header h1{font:800 22px/1.1 Archivo,sans-serif;margin:0 0 2px;letter-spacing:-.01em}
 header p{margin:0 0 8px;font-size:13px;opacity:.8}
+.subj{display:flex;gap:6px;margin:0 0 8px}.subj button{border:1px solid color-mix(in srgb,var(--bg) 45%,transparent);background:none;border-radius:999px;padding:5px 11px;min-height:32px;font:600 12.5px Inter,sans-serif;opacity:.75}.subj button[aria-pressed=true]{background:var(--bg);color:var(--rail);opacity:1;border-color:var(--bg)}
+.ans h4{font:700 16px Archivo,sans-serif;margin:16px 0 4px}
 nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 nav a{flex:1 0 auto;text-align:center;padding:10px 6px;font-size:14px !important;color:inherit;text-decoration:none;font:700 15px Archivo,sans-serif;border-bottom:4px solid transparent;opacity:.75}
 nav a[aria-current=page]{border-color:var(--acc);opacity:1}
@@ -102,8 +104,9 @@ video{display:block;width:100%;border-radius:12px;background:#000;aspect-ratio:1
 </head>
 <body>
 <header>
-  <h1>Železniční stavby II</h1>
-  <p>Teorie ke zkoušce · spodek, svršek, výhybky</p>
+  <div class="subj" role="group" aria-label="Předmět"><button id="s-zs2">Železniční stavby II</button><button id="s-mk">Městské komunikace</button></div>
+  <h1 id="h-t">Kartičky</h1>
+  <p id="h-p">Teorie ke zkoušce</p>
   <nav>
     <a href="#karticky" id="n-karticky">Kartičky</a>
     <a href="#kviz" id="n-kviz">Kvíz</a>
@@ -117,15 +120,29 @@ video{display:block;width:100%;border-radius:12px;background:#000;aspect-ratio:1
 <dialog id="dlg"><p>Opravdu smazat celý postup učení na tomto zařízení?</p><div class="row"><button class="ghost" id="d-no">Zrušit</button><button class="big b-no" id="d-yes">Smazat</button></div></dialog>
 <script>
 {
-const D = /*DATA*/null;
-const fkey = id => { const m = id.match(/^(sp|sv|vy)(\d+)/); return m ? (m[1]==='vy' ? 'vy'+(+m[2]) : m[1]+String(+m[2]).padStart(2,'0')) : ''; };
+const ALL = /*DATA*/null;
+const SUBJ = {
+  zs2: {t:'Železniční stavby II', p:'Teorie ke zkoušce · spodek, svršek, výhybky', key:'zs2-karticky-v1',
+        okr:[['vse','Vše'],['spodek','Spodek'],['svrsek','Svršek'],['vyhybky','Výhybky'],['vstupni','Vstupní']],
+        vid:[['spodek','Spodek',15],['svrsek','Svršek',16],['vyhybky','Výhybky',7],['vstupni','Vstupní',4]], vpre:'karticky_'},
+  mk: {t:'Městské komunikace', p:'Výpisky z přednášek ke zkoušce · ČSN 73 6110', key:'mk-karticky-v1',
+        okr:[['vse','Vše'],['usporadani','Uspořádání'],['navrh','Návrhové prvky'],['krizovatky','Křižovatky'],['chodci','Chodci a BBÚ'],['parkovani','Parkování'],['zklidneni','Zklidnění a další']],
+        vid:/*MKVID*/[], vpre:'karticky_mk_'}
+};
+const SK = (() => { try { const v = localStorage.getItem('karticky-predmet'); return SUBJ[v] ? v : 'zs2'; } catch(e) { return 'zs2'; } })();
+const SB = SUBJ[SK], D = ALL[SK];
+document.getElementById('h-t').textContent = SB.t; document.getElementById('h-p').textContent = SB.p;
+document.title = SB.t + ' – kartičky';
+for (const k of Object.keys(SUBJ)) { const b = document.getElementById('s-'+k); b.setAttribute('aria-pressed', k===SK); b.onclick = () => { if (k===SK) return; try { localStorage.setItem('karticky-predmet', k); } catch(e) {} location.reload(); }; }
+const fkey = id => { const m = id.match(/^(sp|sv|vy|mk)(\d+)/); return m ? (m[1]==='vy' ? 'vy'+(+m[2]) : m[1]+String(+m[2]).padStart(2,'0')) : ''; };
 const withImg = h => h.replace(/data-img="([^"]+)"/g, (_, n) => 'src="' + (D.img[n]||'') + '"');
 const BIG = D.karty.filter(k => /osnova/i.test(k.q)).map(k => ({id:'V-'+k.id, okruh:k.okruh, typ:'velka', otazka:k.otazka, q:k.otazka.replace(/^[^–]*–\s*/, ''), a:k.a, full: D.full[fkey(k.id)] || '', dulezite: !!(D.full[fkey(k.id)]||'').includes('ptase')}));
 const OBT = [['mix','Mix'],['tezke','Jen těžké a velké'],['velke','Jen velké otázky'],['lehke','Jen lehké']];
-const OKR = [['vse','Vše'],['spodek','Spodek'],['svrsek','Svršek'],['vyhybky','Výhybky'],['vstupni','Vstupní']];
-const KEY = 'zs2-karticky-v1';
+const OKR = SB.okr;
+const KEY = SB.key;
 let S = {box:{}, quiz:{}, okr:'vse', jenNe:false, jenDul:false};
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch(e) {}
+if (!OKR.some(o => o[0] === S.okr)) S.okr = 'vse';
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
 const app = document.getElementById('app');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -456,14 +473,14 @@ function vSachy(){
     <p class="meter">Síla bota v Elo je jen přibližná (Stockfish se sníženou úrovní). Bilance ${S.ch.w}–${S.ch.d}–${S.ch.l}.</p>`;
 }
 
-const VID = [['spodek','Spodek',15],['svrsek','Svršek',16],['vyhybky','Výhybky',7],['vstupni','Vstupní',4]];
+const VID = SB.vid;
 function vVideo(){
   const v = VID.find(x => x[0] === S.vid) || VID[0];
   app.innerHTML = `<p class="q" style="font-size:22px;margin:0 0 6px">Otázky v plovoucím okně</p>
   <p style="margin:0 0 10px;color:var(--mut);font-size:15px">Video, ve kterém se střídá otázka (6 s) a odpověď (9 s). Pustíš ho v okně obraz v obraze a vedle hraješ cokoli jiného.</p>
   <div class="chips">${VID.map(([k,l,m]) => `<button class="chip" id="v-${k}" aria-pressed="${k===v[0]}">${l} · ${m} min</button>`).join('')}</div>
-  <video id="vp" src="video/karticky_${v[0]}.mp4" controls playsinline loop preload="metadata"></video>
-  <div class="row"><a class="ghost" style="display:flex;align-items:center;justify-content:center;text-decoration:none;color:inherit" href="video/karticky_${v[0]}.mp4" target="_blank" rel="noopener">Otevřít samotné video</a><button class="big b-ok" id="v-pip">Plovoucí okno</button></div>
+  <video id="vp" src="video/${SB.vpre}${v[0]}.mp4" controls playsinline loop preload="metadata"></video>
+  <div class="row"><a class="ghost" style="display:flex;align-items:center;justify-content:center;text-decoration:none;color:inherit" href="video/${SB.vpre}${v[0]}.mp4" target="_blank" rel="noopener">Otevřít samotné video</a><button class="big b-ok" id="v-pip">Plovoucí okno</button></div>
   <p class="expl" id="v-msg"></p>
   <h3 style="font:700 17px Archivo,sans-serif;margin:16px 0 4px">iPhone</h3>
   <ol class="vsteps"><li>Ťukni na <b>Otevřít samotné video</b> a spusť ho.</li><li>Ťukni na ikonu obrazu v obraze (dva obdélníky) nebo za běhu přejeď na plochu.</li><li>Otevři hru. Okno s otázkami můžeš posunout a zvětšit dvěma prsty.</li></ol>

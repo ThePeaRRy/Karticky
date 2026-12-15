@@ -5,6 +5,7 @@ W,Hh=960,540
 BG=(46,58,67); INK=(238,240,240); MUT=(170,182,190); ACC=(214,55,43); CARD=(255,255,255); DARK=(22,25,27)
 def font(n,s): return ImageFont.truetype(F+n,s)
 def txt(a):
+    a=re.sub(r'</t[dh]>\s*<t[dh][^>]*>',' | ',a); a=re.sub(r'</tr>','\n',a); a=re.sub(r'<ol>','\n',a)
     a=re.sub(r'<li>','\n• ',a); a=re.sub(r'<br\s*/?>','\n',a); a=re.sub(r'</?(ul|ol)>','\n',a)
     a=re.sub(r'<[^>]+>','',a); a=html.unescape(a)
     a=re.sub(r'\n\s*\n+','\n',a).strip()
@@ -48,15 +49,25 @@ def slide(k, answer, idx, tot, label):
         for l in L: d.text((40,yy),l,font=f,fill=DARK); yy+=lh
     return im
 def main():
-    data=[]
-    for f in ['spodek','svrsek','vyhybky']: data+=json.load(open(f'/tmp/app/cards/{f}.json',encoding='utf-8'))['karty']
-    names={'spodek':'Spodek','svrsek':'Svršek','vyhybky':'Výhybky','vstupni':'Vstupní otázky'}
+    # python3 tools/video_gen.py [zs2|mk]  -> video/*.mp4 (ffmpeg + PIL, font Inter)
+    R=pathlib.Path(__file__).resolve().parent.parent; D=R/'data'
+    subj=sys.argv[1] if len(sys.argv)>1 else 'zs2'
+    if subj=='mk':
+        data=json.load(open(D/'mk.json',encoding='utf-8'))['karty']
+        names={'usporadani':'Uspořádání','navrh':'Návrhové prvky','krizovatky':'Křižovatky','chodci':'Chodci a BBÚ','parkovani':'Parkování','zklidneni':'Zklidnění a další'}
+        pre='karticky_mk_'
+    else:
+        data=[]
+        for f in ['spodek','svrsek','vyhybky']: data+=json.load(open(D/f'{f}.json',encoding='utf-8'))['karty']
+        names={'spodek':'Spodek','svrsek':'Svršek','vyhybky':'Výhybky','vstupni':'Vstupní otázky'}
+        pre='karticky_'
     QS,AS=6,9
-    out=pathlib.Path('/tmp/vid/out'); out.mkdir(exist_ok=True)
+    out=R/'video'; tmp=pathlib.Path('/tmp/vid'); tmp.mkdir(exist_ok=True)
+    meta=[]
     for okr,lab in names.items():
         K=[k for k in data if k['okruh']==okr and not k['id'].endswith('-00') and 'osnova' not in k['q'].lower()]
         random.seed(7); random.shuffle(K)
-        fr=pathlib.Path(f'/tmp/vid/fr_{okr}'); fr.mkdir(exist_ok=True)
+        fr=tmp/f'fr_{subj}_{okr}'; fr.mkdir(exist_ok=True)
         lst=[]
         for i,k in enumerate(K,1):
             a=fr/f'{i:03d}a.png'; b=fr/f'{i:03d}b.png'
@@ -64,6 +75,9 @@ def main():
             lst+= [f"file '{a}'\nduration {QS}", f"file '{b}'\nduration {AS}"]
         lst.append(f"file '{b}'")
         (fr/'list.txt').write_text('\n'.join(lst))
-        subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',str(fr/'list.txt'),'-vf','fps=5,format=yuv420p','-c:v','libx264','-preset','veryfast','-tune','stillimage','-crf','28','-movflags','+faststart',str(out/f'karticky_{okr}.mp4')],check=True)
-        print(okr,len(K),'karet', (out/f'karticky_{okr}.mp4').stat().st_size//1024,'KB', len(K)*(QS+AS)//60,'min')
+        mp4=out/f'{pre}{okr}.mp4'
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',str(fr/'list.txt'),'-vf','fps=5,format=yuv420p','-c:v','libx264','-preset','veryfast','-tune','stillimage','-crf','28','-movflags','+faststart',str(mp4)],check=True)
+        mins=round(len(K)*(QS+AS)/60); meta.append([okr,lab,mins])
+        print(okr,len(K),'karet', mp4.stat().st_size//1024,'KB', mins,'min')
+    if subj=='mk': (out/'mk_videa.json').write_text(json.dumps(meta,ensure_ascii=False),encoding='utf-8')
 main()
