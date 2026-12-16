@@ -23,7 +23,7 @@ Vlož tenhle soubor do nového chatu nebo projektu. Je v něm všechno, co je po
 - **Městské komunikace:** 239 kartiček (13 velkých otázek podle přednášek), 94 lehkých a 82 těžkých kvízových otázek, okruhy Uspořádání, Návrhové prvky, Křižovatky, Chodci a BBÚ, Parkování, Zklidnění a další; 6 videí. Zdroj: Výpisky z přednášek (PDF, 86 stran).
 - **Železniční stavby II:** 204 kartiček, 111 lehkých a 151 těžkých kvízových otázek, 34 velkých otázek s celým vypracováním
 - Záložky:
-  - **Kartičky:** režim Celé otázky nebo Malé kartičky
+  - **Kartičky:** režim Celé otázky nebo Malé kartičky; odpověď je vidět hned, tah doprava = Umím, doleva = Neumím (nebo tlačítka). U MK jsou celé otázky rozdělené na části po ~3 kartičkách (id `P-mkNN-k`)
   - **Kvíz:** obtížnost Mix, Jen těžké a velké, Jen velké, Jen lehké
   - **Kostky:** padající kostky, otázka po každém dílku („ADHD mód“)
   - **Šachy:** bot ≈ 800/1200/1500/1900 Elo přes Skill Level, výchozí 1500, otázka před každým tahem, dvojklik nezoomuje (touch-action: manipulation)

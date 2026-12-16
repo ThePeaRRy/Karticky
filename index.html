@@ -47,6 +47,10 @@ main{max-width:720px;margin:0 auto;padding:14px 16px calc(24px + env(safe-area-i
 .ans{border-top:2px dashed var(--line);padding-top:12px;font-size:16.5px}
 .ans ul{margin:4px 0;padding-left:20px}.ans li{margin:2px 0}
 .ans img{display:block;max-width:100%;margin:10px auto 0;border-radius:8px;background:#fff}
+.swipe{overflow-x:clip;margin:0 -16px;padding:0 16px}
+#kc{touch-action:pan-y;user-select:none;-webkit-user-select:none;will-change:transform}
+.stamp{position:absolute;top:14px;font:800 22px Archivo,sans-serif;padding:2px 10px;border:3px solid;border-radius:8px;pointer-events:none;z-index:2}
+.s-ok{left:14px;color:var(--ok);transform:rotate(-8deg);opacity:var(--sok,0)}.s-no{right:14px;color:var(--no);transform:rotate(8deg);opacity:var(--sno,0)}
 .hint{margin-top:auto;padding-top:16px;color:var(--mut);font-size:14px;text-align:center}
 .reveal{flex:1;border:0;background:none;text-align:left;padding:0;display:flex;flex-direction:column}
 .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:14px}
@@ -158,8 +162,17 @@ const fx = s => esc(s).replace(/&lt;(\/?)(sub|sup|b|i)&gt;/g, '<$1$2>');
 const inOkr = x => S.okr === 'vse' || x.okruh === S.okr;
 let cur = null, shown = false, qcur = null, qans = null, hist = [], qhist = [];
 
+/* Městské komunikace: velká otázka rozdělená na menší části (stejný název otázky) */
+const PARTS = (() => { if (SK !== 'mk') return []; const out = [], g = {};
+  for (const k of D.karty) { const m = k.id.match(/^(mk\d+)-(\d+)$/); if (!m || m[2] === '00') continue; (g[m[1]] = g[m[1]] || []).push(k); }
+  for (const [key, L] of Object.entries(g)) { const n = Math.max(1, Math.round(L.length / 3));
+    for (let i = 0; i < n; i++) { const P = L.slice(Math.floor(i*L.length/n), Math.floor((i+1)*L.length/n));
+      out.push({id:'P-'+key+'-'+(i+1), okruh:P[0].okruh, typ:'velka', otazka:P[0].otazka, q:P[0].otazka.replace(/^[^–]*?\s–\s/, ''), part:i+1, parts:n, a:'', dulezite:P.some(k => k.dulezite),
+        full: P.map(k => `<h4>${esc(k.q)}</h4>${k.a}` + (k.img ? `<img class="nacrt" alt="náčrt" data-img="${k.img}">` : '')).join('')}); } }
+  return out; })();
+const CELE = () => PARTS.length ? PARTS : BIG;
 function pool(){
-  if ((S.kmode||'cele') === 'cele') return BIG.filter(k => inOkr(k));
+  if ((S.kmode||'cele') === 'cele') return CELE().filter(k => inOkr(k) && (!S.jenNe || (S.box[k.id]||0) < 2) && (!S.jenDul || k.dulezite));
   return D.karty.filter(k => inOkr(k) && (!S.jenNe || (S.box[k.id]||0) < 2) && (!S.jenDul || k.dulezite));
 }
 function pick(){
@@ -177,18 +190,33 @@ function meter(list){
   return `<div class="meter"><span>Umím ${ok} z ${list.length}</span><div class="bar"><i style="width:${list.length?ok/list.length*100:0}%"></i></div></div>`;
 }
 function vKarty(){
-  if (!cur || !pool().some(k => k.id === cur.id)) { cur = pick(); shown = false; }
-  const all = (S.kmode||'cele') === 'cele' ? BIG.filter(inOkr) : D.karty.filter(inOkr);
+  if (!cur || !pool().some(k => k.id === cur.id)) cur = pick();
+  shown = true;
+  const all = (S.kmode||'cele') === 'cele' ? CELE().filter(inOkr) : D.karty.filter(inOkr);
   let h = chips() + `<div class="chips"><button class="chip" id="k-cele" aria-pressed="${(S.kmode||'cele')==='cele'}">Celé otázky</button><button class="chip" id="k-male" aria-pressed="${S.kmode==='male'}">Malé kartičky</button></div><div class="chips"><button class="chip" id="f-ne" aria-pressed="${S.jenNe}">Jen neumím</button><button class="chip" id="f-dul" aria-pressed="${S.jenDul}">Jen „na co se ptá“</button></div>` + meter(all);
   if (!cur) return app.innerHTML = h + '<p class="empty">Žádná kartička neodpovídá filtru. Všechno umíš, nebo vypni „Jen neumím“.</p>';
   const b = S.box[cur.id];
   const st = b === undefined ? 'nová' : ['neumím','neumím','umím','umím jistě'][Math.min(b,3)];
-  h += `<article class="card${cur.dulezite?' imp':''}"><div class="tag"><span>${esc(cur.typ==='velka' ? cur.otazka.split('–')[0].trim() : cur.otazka)}</span>${cur.dulezite?'<b>ptá se</b>':''}</div>
-  <div class="reveal" id="rev" role="button" tabindex="0" aria-expanded="${shown}"><p class="q">${esc(cur.q)}</p>
-  ${shown && cur.typ==='velka' ? `<div class="ans">${cur.full ? withImg(cur.full) : cur.a}</div>` : shown ? `<div class="ans">${cur.a}${cur.img && D.img[cur.img] ? `<img alt="náčrt k otázce" src="${D.img[cur.img]}">` : ''}</div>` + (/osnova/i.test(cur.q) && D.full[fkey(cur.id)] ? `<details class="full" open><summary>Celé vypracování</summary><div class="ans">${withImg(D.full[fkey(cur.id)])}</div></details>` : '') : '<span class="hint">Klepni pro odpověď</span>'}</div></article>
-  ${shown ? '<div class="row"><button class="big b-no" id="b-no">Neumím</button><button class="big b-ok" id="b-ok">Umím</button></div>' : '<div class="row"><button class="ghost" id="b-back"'+(hist.length?'':' disabled')+'>Zpět</button><button class="big b-ok" id="b-show">Ukázat odpověď</button></div>'}
-  <div class="sub"><span class="meter">Stav: ${st}</span><button class="ghost" id="b-skip">Přeskočit</button></div>`;
+  const tag = cur.typ==='velka' ? cur.otazka.split(' – ')[0].trim() + (cur.part ? ` · část ${cur.part}/${cur.parts}` : '') : cur.otazka;
+  const body = cur.typ==='velka' ? `<div class="ans">${cur.full ? withImg(cur.full) : cur.a}</div>` : `<div class="ans">${cur.a}${cur.img && D.img[cur.img] ? `<img alt="náčrt k otázce" src="${D.img[cur.img]}">` : ''}</div>` + (/osnova/i.test(cur.q) && D.full[fkey(cur.id)] ? `<details class="full" open><summary>Celé vypracování</summary><div class="ans">${withImg(D.full[fkey(cur.id)])}</div></details>` : '');
+  h += `<div class="swipe"><article class="card${cur.dulezite?' imp':''}" id="kc"><span class="stamp s-ok">UMÍM</span><span class="stamp s-no">NEUMÍM</span><div class="tag"><span>${esc(tag)}</span>${cur.dulezite?'<b>ptá se</b>':''}</div>
+  <p class="q">${esc(cur.q)}</p>${body}</article></div>
+  <div class="row"><button class="big b-no" id="b-no">← Neumím</button><button class="big b-ok" id="b-ok">Umím →</button></div>
+  <div class="sub"><button class="ghost" id="b-back"${hist.length?'':' disabled'}>Zpět</button><span class="meter">Stav: ${st} · táhni doprava/doleva</span><button class="ghost" id="b-skip">Přeskočit</button></div>`;
   app.innerHTML = h;
+  swipeInit(document.getElementById('kc'));
+}
+function swipeInit(c){
+  let x0 = null, y0 = 0, dx = 0, lock = false;
+  const set = (x, anim) => { c.style.transition = anim ? 'transform .22s ease-out' : 'none'; c.style.transform = x ? `translateX(${x}px) rotate(${x/22}deg)` : ''; c.style.setProperty('--sok', Math.max(0, Math.min(1, x/110))); c.style.setProperty('--sno', Math.max(0, Math.min(1, -x/110))); };
+  c.addEventListener('pointerdown', e => { if (e.button) return; x0 = e.clientX; y0 = e.clientY; dx = 0; lock = false; });
+  c.addEventListener('pointermove', e => { if (x0 === null) return; dx = e.clientX - x0; const dy = e.clientY - y0;
+    if (!lock) { if (Math.abs(dx) < 8) return; if (Math.abs(dy) > Math.abs(dx)) { x0 = null; return; } lock = true; try { c.setPointerCapture(e.pointerId); } catch(_) {} }
+    set(dx, false); });
+  const end = () => { if (x0 === null) return; x0 = null; if (!lock) return;
+    if (Math.abs(dx) > Math.min(110, c.clientWidth * 0.28)) { const ok = dx > 0; set((ok?1:-1) * (innerWidth + 200), true); setTimeout(() => grade(ok), 180); }
+    else set(0, true); };
+  c.addEventListener('pointerup', end); c.addEventListener('pointercancel', () => { x0 = null; set(0, true); });
 }
 function grade(ok){
   const b = S.box[cur.id] ?? 0;
@@ -2529,11 +2557,10 @@ app.addEventListener('click', e => {
   if (t.dataset.gishow) { G.show = true; return vHra(); }
   if (t.dataset.cishow) { CH.show = true; return vSachy(); }
   switch (t.id) {
-    case 'rev': case 'b-show': if (!shown) { shown = true; render(); } break;
     case 'b-ok': grade(true); break;
     case 'b-no': grade(false); break;
     case 'b-skip': next(); break;
-    case 'b-back': { const id = hist.pop(); const k = D.karty.concat(BIG).find(x => x.id === id); if (k) { cur = k; shown = false; render(); } break; }
+    case 'b-back': { const id = hist.pop(); const k = D.karty.concat(BIG, PARTS).find(x => x.id === id); if (k) { cur = k; render(); window.scrollTo(0,0); } break; }
     case 'k-cele': case 'k-male': S.kmode = t.id.slice(2); save(); cur = null; render(); break;
     case 'f-ne': S.jenNe = !S.jenNe; save(); cur = null; render(); break;
     case 'f-dul': S.jenDul = !S.jenDul; save(); cur = null; render(); break;
@@ -2550,9 +2577,8 @@ document.addEventListener('keydown', e => {
     return gDraw();
   }
   if (view() !== 'karticky' || e.target.closest('input,textarea')) return;
-  if (e.key === ' ' && !shown) { e.preventDefault(); shown = true; render(); }
-  else if (shown && (e.key === 'ArrowRight' || e.key === '2')) grade(true);
-  else if (shown && (e.key === 'ArrowLeft' || e.key === '1')) grade(false);
+  if (e.key === 'ArrowRight' || e.key === '2') grade(true);
+  else if (e.key === 'ArrowLeft' || e.key === '1') grade(false);
 });
 addEventListener('hashchange', render);
 addEventListener('resize', () => { if (view()==='hra') vHra(); });
